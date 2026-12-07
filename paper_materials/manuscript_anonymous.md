@@ -61,12 +61,12 @@ A terminal-aware crossing audit found structural deficiencies in a network with 
 
 ## References
 
-Boyce, D., Ralevic-Dekic, B., & Bar-Gera, H. (2004). Convergence of traffic assignments: How much is enough? *Journal of Transportation Engineering*, 130(1), 49–55. https://doi.org/10.1061/(ASCE)0733-947X(2004)130:1(49)
+Boyce, D., Ralevic-Dekic, B., & Bar-Gera, H. (2004). Convergence of traffic assignments: How much is enough? *Journal of Transportation Engineering, 130*(1), 49–55. https://doi.org/10.1061/(ASCE)0733-947X(2004)130:1(49)
 
 Feldman, O. (2012). The GEH measure and quality of the highway assignment models. *Proceedings of the European Transport Conference*, Glasgow, United Kingdom.
 
-Friedrich, M., & Galster, M. (2009). Methods for generating connectors in transport planning models. *Transportation Research Record*, 2132(1), 133–142. https://doi.org/10.3141/2132-15
+Friedrich, M., & Galster, M. (2009). Methods for generating connectors in transport planning models. *Transportation Research Record, 2132*(1), 133–142. https://doi.org/10.3141/2132-15
 
-Qian, Z. S., & Zhang, H. M. (2012). On centroid connectors in static traffic assignment: Their effects on flow patterns and how to optimize their selections. *Transportation Research Part B: Methodological*, 46(10), 1489–1503. https://doi.org/10.1016/j.trb.2012.07.006
+Qian, Z. S., & Zhang, H. M. (2012). On centroid connectors in static traffic assignment: Their effects on flow patterns and how to optimize their selections. *Transportation Research Part B: Methodological, 46*(10), 1489–1503. https://doi.org/10.1016/j.trb.2012.07.006
 
 Sheffi, Y. (1985). *Urban transportation networks: Equilibrium analysis with mathematical programming methods*. Prentice-Hall.

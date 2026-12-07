@@ -6,28 +6,37 @@ import zipfile
 import docx
 from docx.shared import Inches
 
-PM = pathlib.Path(r"D:\Antigravity\manhattan-ejtir\paper_materials")
+PM = pathlib.Path(__file__).resolve().parent
 DOTX = PM / "EJTIR-template.dotx"
 
 
 def open_clean_template():
-    z = zipfile.ZipFile(DOTX)
+    from lxml import etree
+    from docx.oxml import parse_xml
+    from docx.oxml.ns import qn
+    blank = io.BytesIO()
+    docx.Document().save(blank)
     buf = io.BytesIO()
-    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as oz:
-        for item in z.infolist():
-            data = z.read(item.filename)
-            if item.filename == "[Content_Types].xml":
-                data = data.replace(
-                    b"wordprocessingml.template.main+xml",
-                    b"wordprocessingml.document.main+xml",
-                )
-            oz.writestr(item, data)
-    buf.seek(0)
+    with zipfile.ZipFile(blank) as base, zipfile.ZipFile(DOTX) as template, zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as out:
+        for name in base.namelist():
+            data = base.read(name)
+            if name in ("word/styles.xml", "word/theme/theme1.xml", "word/fontTable.xml", "word/numbering.xml"):
+                data = template.read(name)
+                if name == "word/styles.xml":
+                    root = etree.fromstring(data)
+                    for lang in root.iter(qn("w:lang")):
+                        lang.set(qn("w:val"), "en-GB")
+                    data = etree.tostring(root)
+            out.writestr(name, data)
+        section = parse_xml(template.read("word/document.xml")).find(qn("w:body")).find(qn("w:sectPr"))
     doc = docx.Document(buf)
-    body = doc._body._body
-    for child in list(body):
-        if child.tag.endswith("}p") or child.tag.endswith("}tbl"):
-            body.remove(child)
+    target = doc._element.body.sectPr
+    for child in list(target):
+        target.remove(child)
+    for child in list(section):
+        if child.tag not in (qn("w:headerReference"), qn("w:footerReference")):
+            target.append(child)
+    doc.core_properties.comments = ""
     return doc
 
 
@@ -48,6 +57,8 @@ def add_p(doc, text, style):
     p = doc.add_paragraph(text)
     if style in [s.name for s in doc.styles]:
         p.style = doc.styles[style]
+    # Explicit labels also work when the template attaches list numbering to a style.
+    p._p.get_or_add_pPr().get_or_add_numPr().get_or_add_numId().val = 0
     return p
 
 
@@ -73,7 +84,7 @@ def build_manuscript():
         if not in_table:
             return
         rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in in_table if not re.fullmatch(r"[\s|:-]+", r)]
-        add_p(doc, "Table 1. Equilibrium assignment summary across morning and evening peaks.", "Table caption EJTIR")
+        add_p(doc, "Table 1. Equilibrium assignment summary across morning and evening peaks.", "Table caption EJTIR").paragraph_format.keep_with_next = True
         tbl = doc.add_table(rows=len(rows), cols=len(rows[0]))
         if "Table Grid" in [s.name for s in doc.styles]:
             tbl.style = doc.styles["Table Grid"]
@@ -81,6 +92,7 @@ def build_manuscript():
             for j, val in enumerate(row):
                 cell_p = tbl.cell(i, j).paragraphs[0]
                 cell_p.text = val
+                cell_p.paragraph_format.keep_with_next = i < len(rows) - 1
                 if "Table EJTIR" in [s.name for s in doc.styles]:
                     cell_p.style = doc.styles["Table EJTIR"]
                 if i == 0 and cell_p.runs:
@@ -118,7 +130,9 @@ def build_manuscript():
         if in_captions:
             continue
         if in_refs:
-            add_p(doc, line, "Reference EJTIR")
+            ref = add_p(doc, "", "Reference EJTIR")
+            for index, segment in enumerate(re.split(r"\*([^*]+)\*", line)):
+                ref.add_run(segment).italic = bool(index % 2)
             continue
         if line.startswith("**Keywords.**"):
             add_p(doc, line.replace("**", ""), "Abstract EJTIR - keywords")
@@ -134,6 +148,8 @@ def build_manuscript():
                         p_img = doc.add_paragraph()
                         if "Figure EJTIR" in [s.name for s in doc.styles]:
                             p_img.style = doc.styles["Figure EJTIR"]
+                        p_img.paragraph_format.keep_with_next = True
+                        p_img.paragraph_format.line_spacing = 1.0
                         p_img.alignment = 1
                         p_img.add_run().add_picture(str(fp), width=Inches(5.6))
                         add_p(doc, cap, "Figure caption EJTIR")
