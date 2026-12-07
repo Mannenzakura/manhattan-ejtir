@@ -12,7 +12,7 @@ Funding: This research received no external funding.
 Competing interests: The author declares no competing interests.
 Acknowledgements: The author thanks the OpenCity 2026 competition organisers and public municipal data providers (NYC DOT, NYSDOT, US Census Bureau, LODES) for making the underlying benchmark data publicly available.
 AI disclosure: AI coding and editing assistants (Codex / Antigravity) were used to assist with computational experiments, figure generation, literature verification, and manuscript drafting under full author supervision; the author verified all data, scripts, and claims and takes full responsibility for the final text.
-Code and data availability: Source code and reproducible scripts are archived at https://github.com/Mannenzakura/manhattan-ejtir (interactive 3D atlas: https://github.com/Mannenzakura/manhattan-viz). [PENDING ZENODO DOI: link GitHub repository on Zenodo and create a release to mint a persistent DOI before submission].
+Code and data availability: Source code and reproducible scripts are archived at https://github.com/Mannenzakura/manhattan-ejtir (release v1.0.0, Zenodo DOI: https://doi.org/10.5281/zenodo.24912242; interactive 3D atlas: https://github.com/Mannenzakura/manhattan-viz). Third-party municipal datasets (NYC DOT, NYSDOT, US Census, LODES) are subject to their original public licenses documented in the repository.
 
 ## Before submission
 - Transfer the verified draft to the mandatory EJTIR template. Resolve every citation placeholder and format references in APA style.
