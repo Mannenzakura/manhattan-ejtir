@@ -3,7 +3,7 @@ When complete zone reachability conceals river-crossing access failures in Manha
 
 Author(s), in approved order: Haoyu Wu.
 Affiliations: College of Civil and Transportation Engineering, Shenzhen University, Shenzhen, China.
-ORCID: [Optional: register at https://orcid.org and insert 16-digit ID before submission].
+ORCID: https://orcid.org/0009-0004-6507-0103.
 Corresponding author: Haoyu Wu, 2025095026@mails.szu.edu.cn (College of Civil and Transportation Engineering, Shenzhen University, Shenzhen, China).
 
 CRediT contributions: Haoyu Wu: Conceptualisation, Methodology, Software, Validation, Formal analysis, Visualisation, Writing – original draft, Writing – review & editing.
