@@ -1,0 +1,35 @@
+{
+  "seed": 20261129,
+  "criterion": "mean L1 distance of independently normalised withheld shares; equal weight folds, purposes, and sides",
+  "direct": {
+    "model": "Direct_ZeroBlend",
+    "blend": 0.0,
+    "mean_fold_share_l1": 0.6912827570489182
+  },
+  "selected_positive": {
+    "model": "LogPoisson_GLM_5",
+    "blend": 0.35,
+    "mean_fold_share_l1": 0.681299143833167
+  },
+  "cv_improved": true,
+  "n_s2_cells_excluding_all_named_gateways": 71,
+  "cv_splits": 5,
+  "models_compared": [
+    "Ridge_Base_10",
+    "KernelRidge_RBF",
+    "CART_GBDT_d2",
+    "LogPoisson_GLM_5",
+    "Stack_KRR_GBDT_Pois"
+  ],
+  "frozen_inputs_and_outputs": {
+    "protocol.md": "9407dce316edac9dea2c239bd8190b3e9798cba0c53a0394ca5ef1fd709a8a91",
+    "prepare_training.py": "d1e656eaca4ebe006945cfbaaf8b685a9a3ff51d17eeb66abe74fd09dff364b5",
+    "fit_demand.py": "7bd47851583741fe699274b570f20cce148a95796a99ef0ebfe492cf17e1ca50",
+    "ml_demand.py": "3768a4f318ebb5428f391e550000df7a02e950f9464a815e58b272e9fe2969fd",
+    "folds.csv": "212394830e35754a31c80ead76b5c8322745a7cc8ec40b7d8de46f098a176c52",
+    "features.csv": "59c36db0d77fc46c227e57193f7e37a673d9ccabb39cca453bc0295f85a82caa",
+    "cv.csv": "926f3e0c07eda2cc9e1db73513256aa5df0f833caa99e00755cbcffb7bbf9b88",
+    "ml_factors.csv": "4734c2d1ead51a129ab27640dc814e2860e42ffb82bb9ccb3ea93dacf862350c",
+    "training_inputs.json": "3926a9d15d376e7c38c4221cce2f3394c051ea9fb0fe7d9597bbe4f9cc0655e9"
+  }
+}

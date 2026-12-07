@@ -1,0 +1,23 @@
+[
+  {
+    "source": "osm_minute_6390502_sammyslaw_signs",
+    "url": "https://planet.openstreetmap.org/replication/minute/006/390/502.osc.gz",
+    "checksum": "c9322a7c0009276c824c9152a6d3b05cebe91a34de0ee7f1457e45371dfc948d",
+    "bytes": 769129,
+    "filename": "c9322a7c0009276c_osm_minute_6390502_sammyslaw_signs.osc.gz",
+    "changeset": 160312809,
+    "features": 332,
+    "timestamp_utc": "2024-12-17T17:35:07Z",
+    "utc": "2026-11-28T19:31:51.434773+00:00",
+    "checks": 3
+  },
+  {
+    "source": "osm_speed_changeset_160312809",
+    "url": "https://api.openstreetmap.org/api/0.6/changeset/160312809.json",
+    "checksum": "0f1cea9932e30786eda43ef6e0d5cf32d20bf6223600f0b2bcaa20ab25074266",
+    "bytes": 947,
+    "filename": "0f1cea9932e30786_osm_speed_changeset_160312809.json",
+    "checked_utc": "2026-11-28T19:23:05.316969+00:00",
+    "double_matched": true
+  }
+]

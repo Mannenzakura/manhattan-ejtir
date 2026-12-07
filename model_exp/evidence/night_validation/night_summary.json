@@ -1,0 +1,28 @@
+{
+  "source_rows": 68793,
+  "reader_pairs": 169,
+  "unstable_geometry_reader_pairs": 0,
+  "support": {
+    "Training corridor excluded": 53,
+    "No unique single-link geometry": 92,
+    "eligible": 23,
+    "Insufficient non-overlapping night samples": 1
+  },
+  "by_street": {
+    "49 ST": 6,
+    "57 ST": 17
+  },
+  "unique_directed_links": 23,
+  "nmae": {
+    "median_kph": 0.5201319247702361,
+    "q85_kph": 0.28999474067530756,
+    "q95_kph": 0.340127074015621
+  },
+  "source_sha256": "3cedbfba567d45a05f62f847a13fa134f9588d158a3eb4ddce33ef847e8dbf01",
+  "window_ends_per_night": {
+    "2024-10-23": 11,
+    "2024-10-30": 11,
+    "2024-11-06": 11,
+    "2024-11-13": 11
+  }
+}

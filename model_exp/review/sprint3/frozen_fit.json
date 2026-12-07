@@ -1,0 +1,30 @@
+{
+  "parameters": [
+    18.13553235718158,
+    27.132311265036957,
+    3.2745147500946854,
+    0.28090269108985216,
+    5.05422078298798
+  ],
+  "objective": 0.2956361948510208,
+  "train_nmae": {
+    "avenue": 0.18808456488623768,
+    "crosstown": 0.36902255636333936
+  },
+  "train_atr_nmae": 0.7056220047725009,
+  "relative_gap": 0.0012449794862355221,
+  "min_table_speed_kph": 15.0,
+  "max_table_speed_kph": 80.0,
+  "iterations": 6,
+  "distinct_candidates": 41,
+  "seed": 20261129,
+  "training_groups": {
+    "avenue": 9,
+    "crosstown": 11
+  },
+  "training_sha256": "8426a8073ba79c9e790625725d296710d5b71b0e8f413607905fd6d8f26da569",
+  "algorithm_sha256": "fe521436ec2f088cdf189df4d229e20e04b9d2cbbb30c29dfc736b06e6304ae7",
+  "protocol_sha256": "2ea6ded8ecb9aa050f07355076ed331b3ca0cb0d89646a93b82eb46aaf2c0d68",
+  "iterations_budget": 250,
+  "source_geometry_sha256": "75a7345def07c17a5e3efad31705f64aa8a8a670a2be0cac00bb9d2aab78aa2c"
+}

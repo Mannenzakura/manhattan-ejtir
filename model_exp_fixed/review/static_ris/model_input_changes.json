@@ -1,0 +1,5295 @@
+{
+  "prelinked_before": 1239,
+  "after": {
+    "considered": 10011,
+    "default": 9305,
+    "matched": 706,
+    "unique_fid": 118,
+    "candidate_geometries": 150
+  },
+  "field_differences": {
+    "link_id": 0,
+    "from_node_id": 0,
+    "to_node_id": 0,
+    "length_m": 0,
+    "segment_id": 0,
+    "direction": 0,
+    "source_traffic_direction": 0,
+    "street": 0,
+    "facility_type": 0,
+    "segment_travel_lanes": 0,
+    "posted_speed_mph": 0,
+    "geometry": 0,
+    "directional_lane_equivalent": 0,
+    "lanes_source": 0,
+    "speed_mph": 0,
+    "speed_source": 0,
+    "ris_objectid": 1513,
+    "ris_functional_class": 1081,
+    "scenario_factor": 657,
+    "capacity_vph": 657,
+    "free_seconds": 0,
+    "time_multiplier": 0,
+    "effective_free_seconds": 0
+  },
+  "capacity_changes": 657,
+  "gmns_controls_changed": 657,
+  "changed": [
+    {
+      "link_id": "0023095_W",
+      "street": "CEDAR STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0023119_A",
+      "street": "SOUTH STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0023153_A",
+      "street": "SOUTH STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0023232_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0023561_A",
+      "street": "LAFAYETTE STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0023569_A",
+      "street": "LAFAYETTE STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0023572_A",
+      "street": "LAFAYETTE STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0023758_A",
+      "street": "OLIVER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0024168_A",
+      "street": "RUTGERS STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0024170_A",
+      "street": "RUTGERS STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031594_A",
+      "street": "HUBERT STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0031598_A",
+      "street": "VESTRY STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0031602_A",
+      "street": "HUBERT STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031605_A",
+      "street": "HUBERT STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031752_A",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0031825_A",
+      "street": "VESTRY STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0031877_W",
+      "street": "WATTS STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0031908_W",
+      "street": "VANDAM STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0031949_W",
+      "street": "LEROY STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031959_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031969_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031978_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031986_W",
+      "street": "BETHUNE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031988_A",
+      "street": "WEST 12 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0031990_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0031998_A",
+      "street": "WEST 12 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032004_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032039_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0032083_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032097_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0032100_W",
+      "street": "WATTS STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0032108_W",
+      "street": "WATTS STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0032114_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032127_W",
+      "street": "VANDAM STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032141_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032166_A",
+      "street": "LEROY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032184_A",
+      "street": "LEROY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032244_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032249_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032253_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032257_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032260_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032264_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032268_A",
+      "street": "7 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0032298_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0032299_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032302_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0032307_A",
+      "street": "BAXTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032328_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0032364_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0032443_A",
+      "street": "7 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0032444_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032460_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032463_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032464_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032465_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0032468_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032502_W",
+      "street": "GRAND STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032569_W",
+      "street": "GREENE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032597_W",
+      "street": "GREENE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032600_W",
+      "street": "GREENE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032634_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032638_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032644_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032648_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032687_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032691_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032732_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032752_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032771_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032778_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032798_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032809_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032814_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032817_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032823_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032824_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032858_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032862_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032864_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032869_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032873_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032908_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032912_W",
+      "street": "ST MARKS PLACE",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032915_W",
+      "street": "ST MARKS PLACE",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032927_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032930_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0032933_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032937_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032982_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0032989_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033011_W",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033062_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033065_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033071_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033075_A",
+      "street": "RIVINGTON STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033094_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033099_A",
+      "street": "EAST 5 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033101_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033111_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033120_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033145_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033151_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033153_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033158_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033166_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033168_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033182_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033186_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033249_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033288_A",
+      "street": "EAST 25 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033290_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033292_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033294_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033295_A",
+      "street": "EAST 25 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033301_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033310_A",
+      "street": "EAST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033378_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033380_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033382_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033384_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033391_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033393_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033456_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033461_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033471_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033473_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033481_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033536_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033537_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0033541_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033544_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033551_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033553_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033557_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033565_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033645_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033646_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033648_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033654_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033656_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033664_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0033791_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0033801_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033845_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033851_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033894_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033921_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033933_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033935_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033937_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033944_W",
+      "street": "WEST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033947_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033950_W",
+      "street": "WEST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033951_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033956_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033960_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033967_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033973_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033977_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033979_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0033985_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034018_A",
+      "street": "EAST 31 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034042_W",
+      "street": "WEST 37 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "1573.2",
+      "new_cap": "1398.4"
+    },
+    {
+      "link_id": "0034044_A",
+      "street": "EAST 37 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0034045_W",
+      "street": "WEST 37 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "1573.2",
+      "new_cap": "1398.4"
+    },
+    {
+      "link_id": "0034059_W",
+      "street": "WEST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034067_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034078_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034084_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034092_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034104_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034106_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034118_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034120_W",
+      "street": "WEST 59 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034130_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034131_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034133_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034134_A",
+      "street": "EAST 31 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034135_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034137_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034141_A",
+      "street": "EAST 31 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034156_W",
+      "street": "EAST 38 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0034177_W",
+      "street": "EAST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034220_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034240_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034247_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0034498_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034500_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034506_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034512_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034516_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034518_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034536_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0034659_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0034660_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0034661_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0034666_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035743_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035744_A",
+      "street": "2 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035759_W",
+      "street": "EAST 36 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "2097.6",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0035765_W",
+      "street": "EAST 36 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "2097.6",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0035809_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035821_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035837_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035847_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035867_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035884_A",
+      "street": "EAST 35 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035888_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035892_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035895_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0035926_W",
+      "street": "EAST 38 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0035962_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035971_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0035974_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036015_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036068_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0036073_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0036118_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036125_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036130_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036182_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036253_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036265_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036277_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036278_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036280_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036282_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036296_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036297_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036298_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036300_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036367_W",
+      "street": "EAST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036373_W",
+      "street": "EAST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036406_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036413_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036416_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036423_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036431_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036432_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036434_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036436_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036441_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0036549_A",
+      "street": "EAST 66 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0036558_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036559_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0036562_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0037065_W",
+      "street": "WEST 66 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0037083_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037085_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037087_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037091_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037095_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037097_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037099_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037101_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037103_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037111_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037113_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037115_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037117_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037204_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037206_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037208_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037209_A",
+      "street": "WEST 82 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0037210_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037212_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037214_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037215_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037218_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037220_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037224_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037226_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037230_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037242_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037244_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037246_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037304_A",
+      "street": "WEST 82 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0037318_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037320_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037322_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037324_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037330_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037334_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037340_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037419_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037427_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037448_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037449_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037515_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037525_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037542_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037543_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037545_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037564_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037628_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037633_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037640_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037642_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037645_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037646_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037648_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037650_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037652_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037661_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0037762_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037763_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037765_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037767_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037779_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037781_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037783_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037888_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037898_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037899_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037916_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0037921_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038028_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0038035_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0038059_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0038076_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038077_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038079_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038081_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038092_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038093_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0038221_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0038223_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0038225_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0038229_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0038239_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0038496_A",
+      "street": "WEST 122 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0038612_A",
+      "street": "WEST 122 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0038646_A",
+      "street": "WEST 129 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0068335_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068337_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068353_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068354_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068355_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068358_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068367_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068368_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0068371_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0068385_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0068436_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068437_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068439_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068452_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068463_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068531_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068532_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068534_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0068537_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0069053_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069159_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069161_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069164_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069181_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069183_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069185_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069188_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0069436_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0069452_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0070613_A",
+      "street": "WEST 150 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0070830_A",
+      "street": "WEST 180 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0070922_W",
+      "street": "WEST 171 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0070964_A",
+      "street": "WEST 180 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0070977_A",
+      "street": "WEST 180 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0072414_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0106040_A",
+      "street": "WANAMAKER PLACE",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0106059_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0106943_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0108717_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0110864_W",
+      "street": "TRINITY PLACE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "1573.2",
+      "new_cap": "1922.8000000000002"
+    },
+    {
+      "link_id": "0111238_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0111239_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0115236_W",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0121303_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0121304_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0122024_A",
+      "street": "SOUTH STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0127582_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0127583_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0127584_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0127614_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0127621_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0127622_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0146054_W",
+      "street": "1 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3146.4",
+      "new_cap": "3845.6000000000004"
+    },
+    {
+      "link_id": "0164124_A",
+      "street": "HUBERT STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0164128_A",
+      "street": "VESTRY STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0164169_W",
+      "street": "CHARLES STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164181_A",
+      "street": "WEST 12 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164193_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0164228_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164236_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0164389_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164391_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164396_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164398_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164511_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164527_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164560_W",
+      "street": "WEST 27 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0164568_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164572_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0164573_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0164632_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164680_W",
+      "street": "WEST 39 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0164724_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164730_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164732_A",
+      "street": "WEST 50 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164734_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164736_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164744_W",
+      "street": "WEST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164745_W",
+      "street": "WEST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164753_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164778_A",
+      "street": "EAST 31 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164785_A",
+      "street": "EAST 31 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164806_W",
+      "street": "EAST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164816_W",
+      "street": "WEST 62 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164864_W",
+      "street": "WEST 63 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164869_W",
+      "street": "WEST 63 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0164879_W",
+      "street": "WEST 66 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165338_A",
+      "street": "EAST 37 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0165339_A",
+      "street": "EAST 37 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0165351_W",
+      "street": "EAST 41 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165358_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165365_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165376_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0165386_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165389_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165396_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165457_A",
+      "street": "EAST 45 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165461_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0165496_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0165552_W",
+      "street": "EAST 64 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0165561_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0165563_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0165888_W",
+      "street": "WEST 81 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0186653_A",
+      "street": "EAST 21 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0186660_W",
+      "street": "EAST 48 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0194975_W",
+      "street": "WEST 125 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0217376_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0217377_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0217954_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0217955_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0218226_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0218227_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0218228_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0218229_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0220962_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0220963_W",
+      "street": "8 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0222928_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0222929_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0222966_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0222967_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0225298_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0227819_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0227820_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0236880_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0236881_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0236917_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0236918_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0236929_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0236930_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0236951_A",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0236952_A",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0236971_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0236972_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0237000_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0237001_W",
+      "street": "WEST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0237359_A",
+      "street": "SOUTH STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0241894_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0250751_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0251073_A",
+      "street": "EAST 17 STREET",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "786.6",
+      "new_cap": "961.4000000000001"
+    },
+    {
+      "link_id": "0254133_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0257754_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0257755_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0260786_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0264692_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0265038_A",
+      "street": "WEST 132 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0273490_A",
+      "street": "OLIVER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0273776_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0275218_W",
+      "street": "STANTON STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0275230_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0275850_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0275851_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0276238_A",
+      "street": "WEST 36 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0276239_A",
+      "street": "WEST 36 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0277371_A",
+      "street": "EAST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0277372_A",
+      "street": "EAST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0277423_A",
+      "street": "EAST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0277424_A",
+      "street": "EAST 29 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0287635_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "0292095_A",
+      "street": "WEST 61 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0292096_A",
+      "street": "WEST 61 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0294391_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0294452_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0294468_W",
+      "street": "WEST 21 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0294517_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0294518_A",
+      "street": "WEST 24 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0294735_A",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0301932_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0301933_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0301934_A",
+      "street": "EAST 9 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0301938_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0301942_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0301943_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0310163_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310168_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310176_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310177_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310181_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310184_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310189_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0310190_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0310209_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310639_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310640_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310718_W",
+      "street": "WEST 9 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310719_W",
+      "street": "WEST 9 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310720_W",
+      "street": "WEST 9 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310785_W",
+      "street": "BETHUNE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0310786_W",
+      "street": "BETHUNE STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0312031_A",
+      "street": "BROADWAY",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "1922.8000000000002",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0312999_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313008_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313010_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313011_A",
+      "street": "HORATIO STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313114_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313119_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313120_A",
+      "street": "EAST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313247_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0313250_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0313921_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313924_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313925_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313930_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313979_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313982_A",
+      "street": "WOOSTER STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0313995_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0313998_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314045_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314064_A",
+      "street": "PERRY STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314151_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314154_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314251_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0314256_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0314351_A",
+      "street": "WEST 82 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314354_A",
+      "street": "WEST 82 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0314421_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0314424_A",
+      "street": "EAST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0315490_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0315812_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0324759_A",
+      "street": "WEST 44 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0326252_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0326253_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0326868_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0326869_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0327259_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0327260_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0327483_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0327484_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0328545_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0328964_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0328965_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0328968_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0328969_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0329499_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0329500_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0329691_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0329692_W",
+      "street": "EAST 10 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0329702_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0329703_A",
+      "street": "EAST 11 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0330146_W",
+      "street": "WEST 66 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0330147_W",
+      "street": "WEST 66 STREET",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "961.4000000000001",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0330203_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0330782_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0330783_W",
+      "street": "EAST 68 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0330787_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0330788_A",
+      "street": "EAST 67 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "0331202_A",
+      "street": "LEXINGTON AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "0331348_W",
+      "street": "WEST 60 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "1573.2",
+      "new_cap": "1398.4"
+    },
+    {
+      "link_id": "0331349_W",
+      "street": "WEST 60 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "1573.2",
+      "new_cap": "1398.4"
+    },
+    {
+      "link_id": "0331399_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0331400_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0331938_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0331940_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0331941_W",
+      "street": "EAST 20 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0333172_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0333173_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0333177_A",
+      "street": "WEST 61 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0333178_A",
+      "street": "WEST 61 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0333212_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0333213_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "0337899_A",
+      "street": "WEST 36 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "1398.4",
+      "new_cap": "1573.2"
+    },
+    {
+      "link_id": "0340810_W",
+      "street": "EAST 62 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0342588_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0342593_A",
+      "street": "WEST 54 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0343222_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0343260_W",
+      "street": "WEST 47 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0343337_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0343344_W",
+      "street": "WEST 51 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346556_A",
+      "street": "WEST 50 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346566_A",
+      "street": "WEST 50 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346568_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346572_A",
+      "street": "WEST 58 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346585_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346591_W",
+      "street": "WEST 49 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346656_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0346664_A",
+      "street": "WEST 52 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "0347726_W",
+      "street": "WEST 59 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9000721_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9000771_A",
+      "street": "EAST 5 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9000794_W",
+      "street": "EAST 6 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9000992_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9001101_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9001103_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9001727_A",
+      "street": "WEST 16 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001749_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001751_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001753_A",
+      "street": "WEST 18 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001763_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "9001773_W",
+      "street": "WEST 19 STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "9001834_W",
+      "street": "STANTON STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "9001843_W",
+      "street": "STANTON STREET",
+      "old_class": "",
+      "new_class": "17",
+      "old_cap": "786.6",
+      "new_cap": "699.2"
+    },
+    {
+      "link_id": "9001944_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001950_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9001951_A",
+      "street": "WEST 64 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9002530_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9002532_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9002535_W",
+      "street": "10 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9002824_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9002853_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9002855_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9002876_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9002879_W",
+      "street": "AMSTERDAM AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9004906_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9004908_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9005764_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9005768_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9005959_A",
+      "street": "EAST 1 STREET",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9006064_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9006066_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9006069_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9006074_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9006076_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9006132_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9006134_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9006144_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9006146_W",
+      "street": "1 AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "3845.6000000000004",
+      "new_cap": "3146.4"
+    },
+    {
+      "link_id": "9007021_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9007023_W",
+      "street": "3 AVENUE",
+      "old_class": "",
+      "new_class": "14",
+      "old_cap": "3933.0",
+      "new_cap": "4807.0"
+    },
+    {
+      "link_id": "9007769_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9007771_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9009046_W",
+      "street": "CABRINI BOULEVARD",
+      "old_class": "17",
+      "new_class": "",
+      "old_cap": "699.2",
+      "new_cap": "786.6"
+    },
+    {
+      "link_id": "9009641_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9017049_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    },
+    {
+      "link_id": "9017050_A",
+      "street": "COLUMBUS AVENUE",
+      "old_class": "14",
+      "new_class": "",
+      "old_cap": "2884.2000000000003",
+      "new_cap": "2359.8"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "excluded": "",
+  "kit_process_returncode": 1,
+  "stage1": 51.98,
+  "failed": [
+    "G7"
+  ],
+  "warned": [],
+  "V": 9.18,
+  "gate_summary": "7 of 8 passed (failed: G7)",
+  "source": {
+    "publisher": "www.nyc.gov",
+    "family": "planning_model",
+    "status": "unregistered",
+    "detail": "registered publisher nyc_dot does not publish family planning_model"
+  },
+  "recomputed": {
+    "quantity": "network_capacity",
+    "weight": 4.0,
+    "metric": "normalised_mae",
+    "evidence_source": "nycdep_shaft33b_existing_capacity",
+    "declared_value": 0.6669470142977292,
+    "recomputed_value": 0.6669470142977292,
+    "declared_minus_recomputed": 0.0,
+    "scale": "one_minus",
+    "coverage": 0.1,
+    "coverage_detail": "10 compared entities against a full-credit sample of 100",
+    "source_family": "planning_model",
+    "capability": "limited",
+    "capability_cap": 0.6,
+    "a": 0.3331,
+    "v": 0.0333,
+    "scored": true,
+    "refused": null,
+    "recompute_basis": "recomputed normalised_mae over 10 common entities",
+    "human_review": null,
+    "observed_basis": "Published HCS planning capacity, conditioned on 2004 weekday traffic inputs and signal plans; single-lane whole approaches only.",
+    "note": "Case study 2004 / 2024, one-lane approaches, local consultant engineering estimate. City DEP is publisher. No claim that NYC DOT measured capacity.",
+    "n_compared": 10,
+    "quantity_agreement": 0.3331,
+    "quantity_coverage": 0.1
+  },
+  "decision": "Review-only. Honest planning_model family does not pass G7; keep registered source pair."
+}

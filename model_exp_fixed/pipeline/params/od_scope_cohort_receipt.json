@@ -1,0 +1,23 @@
+{
+  "adjusted_common_pairs": 360,
+  "age_categories": {
+    "16-18 years": 3,
+    "19-24 years": 105,
+    "25-34 years": 601,
+    "35-54 years": 1428,
+    "55-64 years": 633,
+    "65 years or older": 117,
+    "Age not provided": 50,
+    "Younger than 16 years": 1
+  },
+  "all_eligible_records": 5197,
+  "frozen_inputs": {
+    "demand_diary_cells.csv.gz": "c1e0d59f7e5b515ed2908bf41fa9ac2ae009e1fb87bdb21b82f43b75d0832e4e",
+    "demand_lodes_workplace.csv.gz": "377c4103a49eef911533dcdb939091907ac02bfaf45542dcab1f41d834ea29ff"
+  },
+  "gaz_sha256": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b",
+  "matching_input_control_max_diff": 6.548361852765083e-11,
+  "matching_market_workplace_pairs": 363,
+  "shoreline_sha256": "73a7028d412b0bf2d78da083349dc40c9656778c3432510c1b960c74f51376fa",
+  "source_rhts_sha256": "f87c5e3953030fb66d539e2f4e36d44bd23da2b1249a6bcb9c7957a6fa9ccee4"
+}

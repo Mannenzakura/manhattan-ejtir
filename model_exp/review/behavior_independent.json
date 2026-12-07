@@ -1,0 +1,21 @@
+{
+  "identical_model_tables": 23,
+  "population": {
+    "zone": "s2:L13:89c2584c",
+    "population_ratio": 1.2499843289663386,
+    "home_trip_ratio": 1.249984328966341,
+    "other_trip_production_rows_checked": 357
+  },
+  "access_plus_three_min": {
+    "base_transit_share": 0.47259712759241307,
+    "scenario_transit_share": 0.4631146688157942,
+    "preserved_mode_support_rows": 5661,
+    "max_od_mass_diff": 4.0745362639427185e-10
+  },
+  "closure": {
+    "source_segment": "0034133_A",
+    "link": 2219,
+    "original_vph": 1477.6329303149016,
+    "other_links_differing_by_over_one_vph": 3234
+  }
+}

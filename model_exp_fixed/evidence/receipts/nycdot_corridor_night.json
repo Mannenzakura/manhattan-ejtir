@@ -1,0 +1,15 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24where=upper%28borough%29%3D%27MANHATTAN%27%20AND%20data_as_of%20%3E%3D%20%272024-10-09T02%3A00%3A00.000%27%20AND%20data_as_of%20%3C%20%272024-10-09T05%3A00%3A00.000%27&%24order=data_as_of%2Clink_id%2Cid&%24limit=50000",
+  "rowcount_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24where=upper%28borough%29%3D%27MANHATTAN%27%20AND%20data_as_of%20%3E%3D%20%272024-10-09T02%3A00%3A00.000%27%20AND%20data_as_of%20%3C%20%272024-10-09T05%3A00%3A00.000%27&%24select=count%28%2A%29%20as%20n",
+  "name": "traffic_hourly_manhattan_20241009_night",
+  "retrieved_utc": "2026-11-28T05:41:29.1644851Z",
+  "sha256": "b2da6a378a3db220dc36b1ad043a749c922c6d0f362f02b01ae03cd06dce0725",
+  "bytes": 447487,
+  "raw_rows": 936,
+  "positive_status0_rows": 208,
+  "positive_status0_unique_links": 11,
+  "window_start_local": "2024-10-09T02:00:00.000",
+  "window_end_exclusive_local": "2024-10-09T05:00:00.000",
+  "timezone": "America/New_York",
+  "http_status": 200
+}

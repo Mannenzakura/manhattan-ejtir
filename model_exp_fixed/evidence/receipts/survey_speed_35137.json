@@ -1,0 +1,14 @@
+{
+  "url": "https://planet.openstreetmap.org/replication/hour/000/035/137.osc.gz",
+  "sequence": 35137,
+  "sha256": "f26ee66d2016aa2dfc536ca87be1f0d208c8ad757a3c4ca37de8076e3fa39094",
+  "bytes": 1766513,
+  "first": "2026-11-28T08:12:42.3141249Z",
+  "repeat": "2026-11-28T08:13:30.0102933Z",
+  "repeat_sha256": "f26ee66d2016aa2dfc536ca87be1f0d208c8ad757a3c4ca37de8076e3fa39094",
+  "range_start": "2016-09-15T07:00:00Z",
+  "range_end": "2016-09-15T08:00:00Z",
+  "state_start_sha256": "5af2de4102ece94df81d38a2a51459f7f2d7fce2f7b0668918bef166ee14b218",
+  "state_end_sha256": "9f0f9cec56d6b9149bda3e54e56981401424b177b539c7ba7855b8cd0c22c4f4",
+  "replay": "No online calls. The two API renderings of changeset 42166412 contained equal edit children but distinct generator headers; only the frozen hourly archive serves as the speed observation source."
+}

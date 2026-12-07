@@ -1,0 +1,2 @@
+way_id,tags,geometry
+36807208,"{""access"":""no"",""destination"":""Port Authority Bus Terminal Rooftop Parking"",""highway"":""service"",""motor_vehicle"":""customers"",""name"":""PABT Parking Ramp"",""oneway"":""yes"",""surface"":""concrete""}","LINESTRING (-73.9947011 40.7568256, -73.9947781 40.7569178, -73.9948213 40.7569721, -73.9948454 40.7569933, -73.9948798 40.7570145, -73.995008 40.7570803)"

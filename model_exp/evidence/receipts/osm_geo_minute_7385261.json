@@ -1,0 +1,32 @@
+{
+  "url": "https://planet.openstreetmap.org/replication/minute/007/385/261.osc.gz",
+  "checksum": "65d90c8dea6a0059228ac595951373a742648a64c1ae04b5b7cc5724b6b206de",
+  "bytes": 123590,
+  "fetched_utc": "2026-11-28T16:22:44.265812+00:00",
+  "http_status": 200,
+  "repeat_verified_utc": "2026-11-28T16:22:46.756208+00:00",
+  "independent_fetches": [
+    {
+      "url": "https://planet.openstreetmap.org/replication/minute/007/385/261.osc.gz",
+      "attempt": 1,
+      "utc": "2026-11-28T16:22:44.265812+00:00",
+      "status": 200,
+      "resolved": "https://osm-planet-eu-central-1.s3.dualstack.eu-central-1.amazonaws.com/planet/replication/minute/007/385/261.osc.gz",
+      "type": "binary/octet-stream",
+      "sha256": "65d90c8dea6a0059228ac595951373a742648a64c1ae04b5b7cc5724b6b206de",
+      "bytes": 123590,
+      "seconds": 2.49
+    },
+    {
+      "url": "https://planet.openstreetmap.org/replication/minute/007/385/261.osc.gz",
+      "attempt": 2,
+      "utc": "2026-11-28T16:22:46.756208+00:00",
+      "status": 200,
+      "resolved": "https://osm-planet-eu-central-1.s3.dualstack.eu-central-1.amazonaws.com/planet/replication/minute/007/385/261.osc.gz",
+      "type": "binary/octet-stream",
+      "sha256": "65d90c8dea6a0059228ac595951373a742648a64c1ae04b5b7cc5724b6b206de",
+      "bytes": 123590,
+      "seconds": 2.18
+    }
+  ]
+}

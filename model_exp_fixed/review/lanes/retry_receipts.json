@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "utc": "2026-11-28T12:18:54.741810+00:00",
+      "url": "https://z.overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "exact": false
+    },
+    {
+      "utc": "2026-11-28T12:18:55.218193+00:00",
+      "url": "https://z.overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "exact": false
+    }
+  ],
+  [
+    {
+      "utc": "2026-11-28T12:18:54.742809+00:00",
+      "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "exact": false
+    },
+    {
+      "utc": "2026-11-28T12:18:55.185193+00:00",
+      "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "exact": false
+    }
+  ],
+  [
+    {
+      "utc": "2026-11-28T12:18:55.579881+00:00",
+      "url": "https://lz4.overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "HTTPError: HTTP Error 502: Bad Gateway",
+      "exact": false
+    },
+    {
+      "utc": "2026-11-28T12:18:56.861411+00:00",
+      "url": "https://lz4.overpass-api.de/api/interpreter?data=%5Bout%3Acsv(%3A%3Aid%2C%3A%3Aversion%2Clanes%2C%22lanes%3Aforward%22%2C%22lanes%3Abackward%22%2Coneway%3Btrue%3B%22%2C%22)%5D%5Bdate%3A%222025-01-01T21%3A21%3A00Z%22%5D%5Btimeout%3A30%5D%3Bway%5Bhighway%5D%5Blanes%5D(40.695%2C-74.025%2C40.886%2C-73.90)%3Bout%20meta%3B",
+      "failure": "HTTPError: HTTP Error 502: Bad Gateway",
+      "exact": false
+    }
+  ]
+]

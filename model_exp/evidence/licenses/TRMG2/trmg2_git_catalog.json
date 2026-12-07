@@ -1,0 +1,52 @@
+{
+  "commit": "dcf9a5af2e25bf90243b5f6d03f81a3574e280b3",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "paths": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1751426f55df0832f93381c333ac522e7929f30f",
+      "size": 1108,
+      "url": "https://api.github.com/repos/Triangle-Modeling-and-Analytics/TRMG2/git/blobs/1751426f55df0832f93381c333ac522e7929f30f"
+    },
+    {
+      "path": "docs/data/input/sensitivity/HwyCapacityImpacts.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ee28ee9c9a69bee6127f26c752aa72c1ebd5de7",
+      "size": 162,
+      "url": "https://api.github.com/repos/Triangle-Modeling-and-Analytics/TRMG2/git/blobs/4ee28ee9c9a69bee6127f26c752aa72c1ebd5de7"
+    },
+    {
+      "path": "docs/data/output/tod/capacity_period_factors.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd866b60d55468b293a25b15440c2ddaa2c9038",
+      "size": 176,
+      "url": "https://api.github.com/repos/Triangle-Modeling-and-Analytics/TRMG2/git/blobs/0fd866b60d55468b293a25b15440c2ddaa2c9038"
+    },
+    {
+      "path": "master/networks/capacity.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cda390e87e23b9cd2f2a59de3a1ac93347324c0",
+      "size": 3023,
+      "url": "https://api.github.com/repos/Triangle-Modeling-and-Analytics/TRMG2/git/blobs/9cda390e87e23b9cd2f2a59de3a1ac93347324c0"
+    },
+    {
+      "path": "master/networks/capacity_period_factors.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd866b60d55468b293a25b15440c2ddaa2c9038",
+      "size": 176,
+      "url": "https://api.github.com/repos/Triangle-Modeling-and-Analytics/TRMG2/git/blobs/0fd866b60d55468b293a25b15440c2ddaa2c9038"
+    }
+  ]
+}

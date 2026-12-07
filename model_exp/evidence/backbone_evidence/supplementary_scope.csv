@@ -1,0 +1,10 @@
+file,description,full_inventory_links,backbone_retained,backbone_omitted,usage
+evidence/conditional_signal_capacity.csv,conditional local signal-capacity calculation,18,15,3,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/trmg2_capacity_comparison.csv,transferred NC capacity class assumptions,120,118,2,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/survey_backed_posted_speed.csv,regulatory signs,7,7,0,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/atr_all_vehicle_scope_check.csv,preliminary scope screen,20,17,3,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/midtown_ezpass_observed_link_speed.csv,early reader diagnostic,27,27,0,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/five_wednesday_observed_link_speed.csv,earlier reader calendar,33,33,0,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/s4_flow/regional/state2019_corridor_holdout.csv,earlier independent state flow definitions,24,24,0,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/s4_flow/regional/state2019_spatial_holdout.csv,earlier state point exclusion,48,43,5,Supplementary full-inventory diagnostic; omitted links are outside the macro model.
+evidence/sbo_holdout/observed_speed.csv,historical training exclusion diagnostic,17,17,0,Supplementary full-inventory diagnostic; omitted links are outside the macro model.

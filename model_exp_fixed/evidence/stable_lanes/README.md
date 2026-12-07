@@ -1,0 +1,1 @@
+The 340-direction scored sample and the 2,800-direction January 2025 complement compose the original 3,140 rows exactly. See [method, direct source checks, counts and limitations](../../review/lanes/README.md). Other_dated_links.csv records the Geofabrik spatial lookup outside the minute. The official historical observed values are retained in overpass_complement.csv.

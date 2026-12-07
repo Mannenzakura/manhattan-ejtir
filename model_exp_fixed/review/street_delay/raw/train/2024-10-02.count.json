@@ -1,0 +1,8 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.json?%24where=borough%3D%27Manhattan%27+AND+%28starts_with%28link_name%2C%2723rd+%27%29+OR+starts_with%28link_name%2C%2734th+%27%29+OR+starts_with%28link_name%2C%2742nd+%27%29%29+AND+median_calculation_timestamp+%3E%3D+%272024-10-02T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-02T10%3A00%3A00%27&%24select=count%28%2A%29+as+n",
+  "final_url": "https://data.cityofnewyork.us/resource/7ank-n7rd.json?%24where=borough%3D%27Manhattan%27+AND+%28starts_with%28link_name%2C%2723rd+%27%29+OR+starts_with%28link_name%2C%2734th+%27%29+OR+starts_with%28link_name%2C%2742nd+%27%29%29+AND+median_calculation_timestamp+%3E%3D+%272024-10-02T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-02T10%3A00%3A00%27&%24select=count%28%2A%29+as+n",
+  "sha256": "a5615b08f4d9f97bd1c8c6b22b8d1cd1325261502df4c5220b779553f3c19bf1",
+  "bytes": 15,
+  "status": 200,
+  "fetched_utc": "2026-11-28T07:31:35.386040+00:00"
+}

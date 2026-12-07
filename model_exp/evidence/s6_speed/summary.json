@@ -1,0 +1,16 @@
+{
+  "source_sha256": "a24ab6c9a3f043378e20b34c34a24e6dcd11a00312e56805346f5e4ecb19af69",
+  "source_rows": 3168,
+  "dates": 8,
+  "routes": 11,
+  "geometry_complete": 11,
+  "quality_two_days": 8,
+  "strict_geographic_holdout_routes": 6,
+  "unique_directions_in_holdout": 250,
+  "independent_travel_time_equations": 6,
+  "identified_individual_link_times": 0,
+  "native_single_arc": 0,
+  "route_time_NMAE": 0.67024985633733,
+  "model_scope": "2024 weekday 7–10 AM in NYC; equal valid-date weight; direct speed is length divided by mean time. Held-out excludes all southern FDR calibration physical directions.",
+  "projection_scope": "Each corridor constrains one length-weighted sum of traversal times. The constant-speed map is an explicitly assumed visualization and sensitivity check, with one spatial cluster per measured corridor."
+}

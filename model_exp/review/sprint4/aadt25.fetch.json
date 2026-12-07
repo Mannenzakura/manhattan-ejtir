@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+    "attempt": 1,
+    "utc": "2026-11-28T16:36:55.927197+00:00",
+    "status": 200,
+    "resolved": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+    "type": "application/x-zip-compressed",
+    "sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+    "bytes": 52681556,
+    "seconds": 75.38
+  },
+  {
+    "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+    "attempt": 2,
+    "utc": "2026-11-28T16:38:11.307082+00:00",
+    "status": 200,
+    "resolved": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+    "type": "application/x-zip-compressed",
+    "sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+    "bytes": 52681556,
+    "seconds": 75.98
+  }
+]

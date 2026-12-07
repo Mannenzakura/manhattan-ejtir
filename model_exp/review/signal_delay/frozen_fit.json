@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    17.874462890624997,
+    18.472668457031247,
+    0.14993144531249997,
+    4.03195556640625
+  ],
+  "train_speed_nmae": 0.4138886299896551,
+  "train_atr_context_nmae": 0.6636728608233936,
+  "unconstrained_objective": 0.4138963524918128,
+  "speed_range_warnings": 0,
+  "loss": 0.4138963524918128,
+  "relative_gap": 0.0018031301300766838,
+  "iterations": 4,
+  "seconds": 0.998,
+  "fit_data_sha256": "d3a3e9f997a9a43c8e072d4e1d61e70d11a9ade616056a01fd71a0858bc2c9b5",
+  "atr_train_sha256": "7bae586775e7a0f7d6efe75df21dc2214412702f2f01e90501e0a4d056c07dca",
+  "geometry_sha256": "75a7345def07c17a5e3efad31705f64aa8a8a670a2be0cac00bb9d2aab78aa2c",
+  "protocol_sha256": "182b9d64474236d0edbb758e9fa3ffd1a5c0859123d94bbe53e910529c4a2bff",
+  "base_links_sha256": "9a9203418876c273b90a5cce3b8d374b70bf4a9f6a2efa289f4b8e06536405c6",
+  "UE_sha256": "777fa1303f45599ae83a4849226bcbde7eae2ce54775dae68a8f1719152f5449",
+  "seed": 20261128,
+  "distinct_evaluations": 42,
+  "budget_limited": true
+}

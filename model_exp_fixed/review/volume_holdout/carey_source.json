@@ -1,0 +1,12 @@
+{
+  "url": "https://data.ny.gov/resource/rtih-nq26.csv?%24select=date%2Chour%2Cdirection%2Cvehicle_class_category%2Csum%28traffic_count%29+as+crossings&%24where=facility_id%3D%2728%27+AND+date+%3E%3D+%272024-10-01%27+AND+date+%3C+%272024-11-01%27+AND+hour+between+6+and+10&%24group=date%2Chour%2Cdirection%2Cvehicle_class_category&%24order=date%2Chour%2Cdirection%2Cvehicle_class_category&%24limit=50000",
+  "publisher": "Metropolitan Transportation Authority",
+  "source": "Reconciled crossings 2019-2024, facility 28",
+  "license": "https://data.ny.gov/d/77gx-ii52",
+  "catalogue": "https://data.ny.gov/d/rtih-nq26",
+  "checked_at": "2026-11-28T12:43:20.180527+00:00",
+  "bytes": 83440,
+  "rows": 1205,
+  "sha256": "1b2681e2e653b9d5d54a00fd6b6a35fa3ece1f1fb6f6f971fb2e5459c3574838",
+  "repeat_sha256": "1b2681e2e653b9d5d54a00fd6b6a35fa3ece1f1fb6f6f971fb2e5459c3574838"
+}

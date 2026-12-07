@@ -1,0 +1,7 @@
+scope,metric,point_estimate,boot_p025,boot_median,boot_p975
+all_island_related,expanded_volume,9113769.23175189,8669052.58209740,9119316.65865888,9624774.98581032
+all_island_related,parent_CPC_full_union,0.92994737,0.90615010,0.92460690,0.94251048
+all_island_related,production_NMAE_sampled,0.33336248,0.32803432,0.36361914,0.40473439
+all_island_related,attraction_NMAE_sampled,0.32549061,0.30483832,0.34453951,0.38892534
+internal_to_internal,expanded_volume,5461599.97670052,5171403.19772842,5463363.19575915,5804096.55507594
+internal_to_internal,parent_CPC_full_union,0.94539856,0.91825934,0.93875792,0.95744767

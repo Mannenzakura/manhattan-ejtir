@@ -1,0 +1,29 @@
+{
+  "bus_speeds.csv": {
+    "url": "https://github.com/Triangle-Modeling-and-Analytics/TRMG2/raw/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/bus_speeds.csv",
+    "final_url": "https://raw.githubusercontent.com/Triangle-Modeling-and-Analytics/TRMG2/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/bus_speeds.csv",
+    "sha256": "e030e4368e2770cc73a6459dd6579cc592815f3648e8fa7c23f5db0493df7ab0",
+    "repeat_sha256": "e030e4368e2770cc73a6459dd6579cc592815f3648e8fa7c23f5db0493df7ab0",
+    "bytes": 1108,
+    "fetched_utc": "2026-11-28T12:17:25.223302+00:00",
+    "repeat_utc": "2026-11-28T12:17:25.868013+00:00"
+  },
+  "mta_period.csv": {
+    "url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=year%2Cmonth%2Cday_of_week%2Chour_of_day%2Croute_id%2Cdirection%2Croute_type%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croad_distance%2Caverage_travel_time%2Caverage_road_speed%2Cbus_trip_count&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8&%24order=month%2Cdirection%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croute_type&%24limit=10000",
+    "final_url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=year%2Cmonth%2Cday_of_week%2Chour_of_day%2Croute_id%2Cdirection%2Croute_type%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croad_distance%2Caverage_travel_time%2Caverage_road_speed%2Cbus_trip_count&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8&%24order=month%2Cdirection%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croute_type&%24limit=10000",
+    "sha256": "eab1ee73f7ee00f2d62db615d76be2489c68c330d9640a5dbcdb24c5ec97a900",
+    "repeat_sha256": "eab1ee73f7ee00f2d62db615d76be2489c68c330d9640a5dbcdb24c5ec97a900",
+    "bytes": 2573,
+    "fetched_utc": "2026-11-28T12:17:27.500741+00:00",
+    "repeat_utc": "2026-11-28T12:17:29.134571+00:00"
+  },
+  "mta_count.csv": {
+    "url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=count%28%2A%29+as+n&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8",
+    "final_url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=count%28%2A%29+as+n&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8",
+    "sha256": "9afb2bca7d20ddb781ac7136034e52b0624798354bbbf8a4793af208a57f8837",
+    "repeat_sha256": "9afb2bca7d20ddb781ac7136034e52b0624798354bbbf8a4793af208a57f8837",
+    "bytes": 9,
+    "fetched_utc": "2026-11-28T12:17:30.877645+00:00",
+    "repeat_utc": "2026-11-28T12:17:32.223086+00:00"
+  }
+}

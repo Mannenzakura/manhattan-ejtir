@@ -1,0 +1,9 @@
+version,evaluation,gates_failed,gates_warned,D,N,E,stage1_of55,V_local_diagnostic_of20
+r2,local official validator,0,G6,20.0,17.64,10.46,48.1,1.99
+SZU-Manhattan-sprint6,local official validator,0,,20.0,18.57,15.0,53.57,10.99
+SZU-Manhattan-sprint7,local official validator,0,,20.0,18.71,15.0,53.71,11.04
+SZU-Manhattan-sprint8,local official validator,0,,20.0,18.71,15.0,53.71,12.99
+SZU-Manhattan-sprint9,local official validator,0,,20.0,18.71,15.0,53.71,13.27
+SZU-Manhattan-sprint9-v2,local official validator,0,,20.0,18.71,15.0,53.71,13.25
+SZU-Manhattan-sprint13-access,local official validator,0,,20.0,18.71,15.0,53.71,13.25
+SZU-Manhattan-sprint13-parking,local official validator,0,,20.0,18.71,15.0,53.71,13.25

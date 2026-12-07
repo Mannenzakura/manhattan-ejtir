@@ -1,0 +1,3 @@
+# Shared one-lane service alleys
+
+All 30 source roadbeds are two-way with a single physical lane. The reference scenario allocates 300 vehicles/hour to each direction, representing a 600 vehicles/hour nominal two-way service budget under an equal directional split. The static separable assignment does not dynamically reallocate that budget under counterflow. This team-selected planning value has no matched local saturation observation. The 260 vehicles/hour case is retained in the M1 archive. This sensitivity is a comparison of two assumptions. The published FHWA general procedure uses context-specific capacity factors. [FHWA HPMS Appendix N](https://www.fhwa.dot.gov/ohim/hpmsmanl/appn7.cfm)

@@ -1,0 +1,28 @@
+{
+  "units": "wage workers (published class estimates) vs primary payroll jobs",
+  "geometry_tracts": 310,
+  "workplace_tracts_with_complete_class_estimates": 310,
+  "lots": 42065,
+  "pluto_vintages": [
+    "26v3"
+  ],
+  "reference_vintage": "2017\u201321 workplace; 2024 LODES jobs; tax-lot snapshot vintage above",
+  "floor_fallback_tracts": 0,
+  "matched_tract_ids": 310,
+  "checks": [
+    {
+      "minimum_cell_area_with_complete_tract_data": 0.9,
+      "cells": 56,
+      "model_job_mass": 0.9166338754545506,
+      "area_workers_nmae": 0.4329158310141862,
+      "floor_workers_nmae": 0.31759189191635734
+    },
+    {
+      "minimum_cell_area_with_complete_tract_data": 0.99,
+      "cells": 50,
+      "model_job_mass": 0.905003254980442,
+      "area_workers_nmae": 0.42784745179830175,
+      "floor_workers_nmae": 0.31461802499846836
+    }
+  ]
+}

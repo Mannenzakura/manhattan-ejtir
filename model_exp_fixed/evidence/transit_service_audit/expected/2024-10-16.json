@@ -1,0 +1,258 @@
+{
+  "model_boarding_keys": 605,
+  "core_island_keys": 573,
+  "journal_filter_counts": {
+    "direction_flag_disagreement": 59,
+    "eligible_stop_passages": 5563,
+    "trip_removed": 259,
+    "multiple_stops_removed_together": 87
+  },
+  "subsets": {
+    "main": {
+      "island": {
+        "keys": 538,
+        "station_passages": 5223,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9503695657716176,
+          "bias_min": -1.8748397352654858,
+          "frequencyweighted_MAE_min": 1.551405617327072,
+          "median_absolute_error_min": 0.8217329174093879
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 1.9511156614424343,
+          "bias_min": -1.8772295387705311,
+          "frequencyweighted_MAE_min": 1.5519221792085485,
+          "median_absolute_error_min": 0.8217329174093879
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.8015320373812476,
+          "bias_min": -1.768649705700124,
+          "frequencyweighted_MAE_min": 1.429625226387757,
+          "median_absolute_error_min": 0.7120439814814814
+        },
+        "integrated_abs_error_improved_keys": 397,
+        "integrated_abs_error_worse_keys": 139,
+        "baseline_frequency_mae_trains_per_hour": 1.2992565055762082,
+        "baseline_frequency_signed_bias_per_hour": 0.9349442379182156,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 151
+      },
+      "all": {
+        "keys": 568,
+        "station_passages": 5511,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9367537039091294,
+          "bias_min": -1.8652131250142376,
+          "frequencyweighted_MAE_min": 1.5501108852568461,
+          "median_absolute_error_min": 0.8291330077086658
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 1.937798962999283,
+          "bias_min": -1.8678152763839944,
+          "frequencyweighted_MAE_min": 1.5509816518586363,
+          "median_absolute_error_min": 0.8291330077086658
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.7856159037558685,
+          "bias_min": -1.7542694477047467,
+          "frequencyweighted_MAE_min": 1.424434934831474,
+          "median_absolute_error_min": 0.7120439814814814
+        },
+        "integrated_abs_error_improved_keys": 420,
+        "integrated_abs_error_worse_keys": 146,
+        "baseline_frequency_mae_trains_per_hour": 1.3028169014084507,
+        "baseline_frequency_signed_bias_per_hour": 0.9436619718309859,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 172
+      },
+      "positive_feed_keys": 591,
+      "positive_timetable_after_window": 582,
+      "island_headway": {
+        "comparable_platform_keys": 531,
+        "median_of_scheduled_platform_medians_min": 6.0,
+        "median_of_rt_platform_medians_min": 5.383333333333334,
+        "platform_median_headway_MAE_min": 1.2541588198367861,
+        "platform_median_headway_bias_min": -0.2822504708097928
+      },
+      "same_25min_halo": {
+        "keys": 537,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9161431090005185,
+          "bias_min": -1.8404726270409302,
+          "frequencyweighted_MAE_min": 1.5317078153328152,
+          "median_absolute_error_min": 0.8192894880174291
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.7672223946479069,
+          "bias_min": -1.7342788295744531,
+          "frequencyweighted_MAE_min": 1.4099089484589484,
+          "median_absolute_error_min": 0.7067592592592593
+        }
+      }
+    },
+    "last_predicted": {
+      "island": {
+        "keys": 538,
+        "station_passages": 5219,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9236934807568595,
+          "bias_min": -1.8456547910275676,
+          "frequencyweighted_MAE_min": 1.5284441913752733,
+          "median_absolute_error_min": 0.8177463624338625
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 1.9242957309092958,
+          "bias_min": -1.8480445945326127,
+          "frequencyweighted_MAE_min": 1.5288391151149403,
+          "median_absolute_error_min": 0.8177463624338625
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.775350294299876,
+          "bias_min": -1.7394647614622059,
+          "frequencyweighted_MAE_min": 1.4076095158859523,
+          "median_absolute_error_min": 0.6985972222222222
+        },
+        "integrated_abs_error_improved_keys": 400,
+        "integrated_abs_error_worse_keys": 136,
+        "baseline_frequency_mae_trains_per_hour": 1.295539033457249,
+        "baseline_frequency_signed_bias_per_hour": 0.9423791821561338,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 151
+      },
+      "all": {
+        "keys": 568,
+        "station_passages": 5509,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9131467294096272,
+          "bias_min": -1.8390187457758445,
+          "frequencyweighted_MAE_min": 1.5308322469360383,
+          "median_absolute_error_min": 0.8192569444444444
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 1.9138446847699946,
+          "bias_min": -1.8416208971456012,
+          "frequencyweighted_MAE_min": 1.5313499367136916,
+          "median_absolute_error_min": 0.8192569444444444
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.7622284983046426,
+          "bias_min": -1.728075068466354,
+          "frequencyweighted_MAE_min": 1.405718771628417,
+          "median_absolute_error_min": 0.7007361111111113
+        },
+        "integrated_abs_error_improved_keys": 424,
+        "integrated_abs_error_worse_keys": 142,
+        "baseline_frequency_mae_trains_per_hour": 1.295774647887324,
+        "baseline_frequency_signed_bias_per_hour": 0.9471830985915493,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 172
+      },
+      "positive_feed_keys": 591,
+      "positive_timetable_after_window": 582,
+      "island_headway": {
+        "comparable_platform_keys": 531,
+        "median_of_scheduled_platform_medians_min": 6.0,
+        "median_of_rt_platform_medians_min": 5.416666666666667,
+        "platform_median_headway_MAE_min": 1.2651129943502823,
+        "platform_median_headway_bias_min": -0.3155210295040804
+      },
+      "same_25min_halo": {
+        "keys": 538,
+        "baseline_half_frequency_min": {
+          "MAE_min": 1.9236934807568595,
+          "bias_min": -1.8456547910275676,
+          "frequencyweighted_MAE_min": 1.5284441913752733,
+          "median_absolute_error_min": 0.8177463624338625
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 1.775350294299876,
+          "bias_min": -1.7394647614622059,
+          "frequencyweighted_MAE_min": 1.4076095158859523,
+          "median_absolute_error_min": 0.6985972222222222
+        }
+      }
+    },
+    "clean_trips": {
+      "island": {
+        "keys": 538,
+        "station_passages": 5089,
+        "baseline_half_frequency_min": {
+          "MAE_min": 2.2026907054521896,
+          "bias_min": -2.134138570113345,
+          "frequencyweighted_MAE_min": 1.758883027871567,
+          "median_absolute_error_min": 0.9980208333333329
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 2.2050805089572356,
+          "bias_min": -2.1365283736183898,
+          "frequencyweighted_MAE_min": 1.7606440012095574,
+          "median_absolute_error_min": 0.9980208333333329
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 2.0566689212446647,
+          "bias_min": -2.027948540547983,
+          "frequencyweighted_MAE_min": 1.638790930097929,
+          "median_absolute_error_min": 0.8952638888888889
+        },
+        "integrated_abs_error_improved_keys": 394,
+        "integrated_abs_error_worse_keys": 142,
+        "baseline_frequency_mae_trains_per_hour": 1.4405204460966543,
+        "baseline_frequency_signed_bias_per_hour": 1.1840148698884758,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 151
+      },
+      "all": {
+        "keys": 568,
+        "station_passages": 5372,
+        "baseline_half_frequency_min": {
+          "MAE_min": 2.1904334117860205,
+          "bias_min": -2.125501987820706,
+          "frequencyweighted_MAE_min": 1.7567901017645726,
+          "median_absolute_error_min": 1.0031805555555553
+        },
+        "union_half_frequency_min": {
+          "MAE_min": 2.1930355631557776,
+          "bias_min": -2.1281041391904627,
+          "frequencyweighted_MAE_min": 1.7588392212686286,
+          "median_absolute_error_min": 1.0031805555555553
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 2.041763872587376,
+          "bias_min": -2.0145583105112155,
+          "frequencyweighted_MAE_min": 1.6323954310064985,
+          "median_absolute_error_min": 0.8821828703703704
+        },
+        "integrated_abs_error_improved_keys": 417,
+        "integrated_abs_error_worse_keys": 149,
+        "baseline_frequency_mae_trains_per_hour": 1.4348591549295775,
+        "baseline_frequency_signed_bias_per_hour": 1.1883802816901408,
+        "distinct_routes": 23,
+        "distinct_parent_stations": 172
+      },
+      "positive_feed_keys": 591,
+      "positive_timetable_after_window": 582,
+      "island_headway": {
+        "comparable_platform_keys": 531,
+        "median_of_scheduled_platform_medians_min": 6.0,
+        "median_of_rt_platform_medians_min": 5.5,
+        "platform_median_headway_MAE_min": 1.267435655994978,
+        "platform_median_headway_bias_min": -0.38212492153170113
+      },
+      "same_25min_halo": {
+        "keys": 532,
+        "baseline_half_frequency_min": {
+          "MAE_min": 2.161800600825373,
+          "bias_min": -2.0924753211030067,
+          "frequencyweighted_MAE_min": 1.732063443675825,
+          "median_absolute_error_min": 0.9714170875420878
+        },
+        "scheduled_wait_integrated_min": {
+          "MAE_min": 2.0166046539961013,
+          "bias_min": -1.9875603592314117,
+          "frequencyweighted_MAE_min": 1.6128229374291634,
+          "median_absolute_error_min": 0.8788842592592591
+        }
+      }
+    }
+  }
+}

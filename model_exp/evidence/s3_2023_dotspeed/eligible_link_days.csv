@@ -1,0 +1,68 @@
+day,sid,street,link_id,kph,windows,tags
+2023-04-12,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,9552,9.444301335338347,9,45
+2023-04-12,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,2672,9.777838129668554,11,152
+2023-04-12,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,9551,25.28530884,11,118
+2023-04-12,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,9591,10.934419929426918,11,72
+2023-04-12,13016,57th Street - Eastbound - 5th Ave to Madison Ave,2695,15.991717905579403,10,89
+2023-04-12,16013,57th Street - Westbound - Madison Ave to 5th Ave,2694,15.588064599203191,7,38
+2023-04-12,16019,57th Street - Westbound - 5th Ave to 6th Ave,2693,16.01809187133667,10,136
+2023-04-12,18037,49th Street - Westbound - 6th Ave to 7th Ave,2266,18.54779197557252,11,167
+2023-04-12,19016,57th Street - Eastbound - 6th Ave to 5th Ave,2692,40.1110704,9,162
+2023-04-12,39085,49th Street - Westbound - 9th Ave to 10th Ave,2093,13.53767316796339,9,53
+2023-04-12,40046,49th Street - Westbound - 1st Ave to 2nd Ave,18246,27.965042582892693,11,95
+2023-04-12,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,2736,35.20772509090909,9,83
+2023-04-12,52056,57th Street - Eastbound - Broadway to 7th Ave,2297,29.171273206153845,9,110
+2023-04-12,54058,57th Street - Westbound - 8th Ave to 9th Ave,2203,16.26514900492611,10,108
+2023-04-12,55006,57th Street - Westbound - 2nd Ave to 3rd Ave,9590,11.6842032,9,89
+2023-04-12,55203,57th St - eastbound - 2 Ave to QBB UL Entrance,2813,28.554961021276597,10,82
+2023-04-12,56052,57th Street - Westbound - 7th Ave to Broadway,2298,12.321986277133107,11,173
+2023-04-12,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),2205,7.279660348131056,8,36
+2023-05-10,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,9552,10.87021423977747,7,40
+2023-05-10,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,2672,10.42688428137931,11,167
+2023-05-10,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,9551,21.071090699999996,11,135
+2023-05-10,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,9591,13.882565525179858,10,70
+2023-05-10,12015,49th Street - Westbound - Madison Ave to 5th Ave,2574,9.185028358878506,7,52
+2023-05-10,13016,57th Street - Eastbound - 5th Ave to Madison Ave,2695,14.331039507692312,11,112
+2023-05-10,16019,57th Street - Westbound - 5th Ave to 6th Ave,2693,16.006650377142858,11,162
+2023-05-10,18037,49th Street - Westbound - 6th Ave to 7th Ave,2266,18.516381658933106,11,156
+2023-05-10,39085,49th Street - Westbound - 9th Ave to 10th Ave,2093,19.91906792727273,6,46
+2023-05-10,40046,49th Street - Westbound - 1st Ave to 2nd Ave,18246,28.367615666811282,8,99
+2023-05-10,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,2736,34.756344000000006,7,82
+2023-05-10,52056,57th Street - Eastbound - Broadway to 7th Ave,2297,31.444987701492533,10,136
+2023-05-10,54058,57th Street - Westbound - 8th Ave to 9th Ave,2203,21.34800806896552,10,108
+2023-05-10,55006,57th Street - Westbound - 2nd Ave to 3rd Ave,9590,18.33905853032105,10,96
+2023-05-10,55203,57th St - eastbound - 2 Ave to QBB UL Entrance,2813,29.5892352,7,56
+2023-05-10,56052,57th Street - Westbound - 7th Ave to Broadway,2298,11.895690211532127,11,212
+2023-05-10,58054,57th Street - Eastbound - 9th Ave to 8th Ave,2202,13.566190800000001,6,33
+2023-05-10,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),2205,11.637312768,9,46
+2023-09-13,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,9552,4.1992213208524864,9,44
+2023-09-13,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,2672,9.968833566636446,10,151
+2023-09-13,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,9551,25.527584526478147,9,145
+2023-09-13,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,9591,20.767819996412562,9,58
+2023-09-13,13016,57th Street - Eastbound - 5th Ave to Madison Ave,2695,17.36727669152543,11,148
+2023-09-13,16019,57th Street - Westbound - 5th Ave to 6th Ave,2693,16.357160969343067,11,200
+2023-09-13,18037,49th Street - Westbound - 6th Ave to 7th Ave,2266,17.561714374558303,10,154
+2023-09-13,19016,57th Street - Eastbound - 6th Ave to 5th Ave,2692,37.550789310638294,11,78
+2023-09-13,40046,49th Street - Westbound - 1st Ave to 2nd Ave,18246,26.798095947540986,11,138
+2023-09-13,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,2736,36.64632030967742,11,107
+2023-09-13,52056,57th Street - Eastbound - Broadway to 7th Ave,2297,32.13784336271186,9,140
+2023-09-13,54058,57th Street - Westbound - 8th Ave to 9th Ave,2203,19.183139645070423,11,157
+2023-09-13,56052,57th Street - Westbound - 7th Ave to Broadway,2298,11.876124931578948,11,227
+2023-09-13,58054,57th Street - Eastbound - 9th Ave to 8th Ave,2202,18.0882544,7,30
+2023-09-13,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),2205,18.899789106709264,9,60
+2023-10-11,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,9552,8.394934520300753,10,41
+2023-10-11,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,2672,10.032503124087592,10,125
+2023-10-11,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,9551,15.002408211619281,11,175
+2023-10-11,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,9591,17.32378002194514,9,65
+2023-10-11,12015,49th Street - Westbound - Madison Ave to 5th Ave,2574,14.533057809981516,7,39
+2023-10-11,13016,57th Street - Eastbound - 5th Ave to Madison Ave,2695,19.034105104643967,11,161
+2023-10-11,16013,57th Street - Westbound - Madison Ave to 5th Ave,2694,23.784828051063833,6,33
+2023-10-11,16019,57th Street - Westbound - 5th Ave to 6th Ave,2693,16.577163134364493,11,202
+2023-10-11,19016,57th Street - Eastbound - 6th Ave to 5th Ave,2692,41.31842703411371,11,149
+2023-10-11,39085,49th Street - Westbound - 9th Ave to 10th Ave,2093,6.959956675764708,6,42
+2023-10-11,40046,49th Street - Westbound - 1st Ave to 2nd Ave,18246,28.14009762253521,11,120
+2023-10-11,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,2736,32.89044382165605,10,89
+2023-10-11,52056,57th Street - Eastbound - Broadway to 7th Ave,2297,30.681759844660192,10,135
+2023-10-11,54058,57th Street - Westbound - 8th Ave to 9th Ave,2203,18.305807329774126,9,67
+2023-10-11,56052,57th Street - Westbound - 7th Ave to Broadway,2298,11.525433293535515,11,215
+2023-10-11,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),2205,14.346727543411477,9,70

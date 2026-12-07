@@ -1,0 +1,11 @@
+{
+  "source_directional_roads": 15223,
+  "series_count": 1940,
+  "contracted_member_directions": 7642,
+  "homogeneous_passive_nodes": 4741,
+  "total_macro_directions": 9521,
+  "observed_raw_directions": 3969,
+  "retained_singletons": 7581,
+  "longest_chain": 45,
+  "protected_locations_all_uncontracted": true
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 20261129,
+  "model_sha": "41b093c8b9cefd5bb2ddf59a82ff04141c8a529c0185bc67cb80a23624f343fe",
+  "model_demand_sha": "a27832b65b794cb2dd674d0bdfb3a717f880b90c1641b80b10212be211cf62d6",
+  "ATR_source_sha": "7bae586775e7a0f7d6efe75df21dc2214412702f2f01e90501e0a4d056c07dca",
+  "NBE_train_sha": "c2dc67b96549988ca30c986aaca06cece6e1f87edaf8ddf0af6bd7aa1f9a438a",
+  "FDR_links": 381,
+  "gateway_links": 295,
+  "method": "9 initial evaluations, regularised quadratic response surfaces, three seeded bounded Powell starts, simulate up to three distinct rounded proposals; score exclusively actual UE responses",
+  "bounds": [
+    0.85,
+    1.15
+  ],
+  "controls": "FDR and named physical cross-river facility free-speed ratios; integer km/h, demand and capacity fixed",
+  "objective": "ATR count NMAE + 2022 two-route FDR time NMAE + 0.02*(abs(log(FDR))+abs(log(gateway)))",
+  "training_adoption": "real UE gap <=0.01 and relative loss reduction at least 1% with neither training metric worse",
+  "holdout_gate": "compare one training-locked candidate against baseline: 26-point 2019 flow rank cannot fall; 20-direction heldout speed NMAE and 6-route 2023/24 travel-time NMAE cannot increase; unchanged demand; program never retunes from these values"
+}

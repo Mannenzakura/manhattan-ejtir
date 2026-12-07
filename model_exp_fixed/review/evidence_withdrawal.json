@@ -1,0 +1,29 @@
+{
+  "full": {
+    "machine": 53.57,
+    "gates_failed": [],
+    "D": 20.0,
+    "N": 18.57,
+    "E": 15.0,
+    "excluded_sources": [],
+    "V_diagnostic": 10.99
+  },
+  "without_population": {
+    "machine": 53.57,
+    "gates_failed": [],
+    "D": 20.0,
+    "N": 18.57,
+    "E": 15.0,
+    "excluded_sources": [],
+    "V_diagnostic": 9.55
+  },
+  "excluding_all_byte_different_sources": {
+    "machine": 53.57,
+    "gates_failed": [],
+    "D": 20.0,
+    "N": 18.57,
+    "E": 15.0,
+    "excluded_sources": [],
+    "V_diagnostic": 10.99
+  }
+}

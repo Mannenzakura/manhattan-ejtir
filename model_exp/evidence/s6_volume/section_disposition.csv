@@ -1,0 +1,569 @@
+rcsta,road,status
+40013,HENRY HUDSON PK,accepted (1 links)
+41152,DELANCEY ST,accepted (1 links)
+41165,E 17TH ST,accepted (1 links)
+41292,E 15TH ST,accepted (1 links)
+42054,E 7TH ST,accepted (1 links)
+44027,AVENUE D,accepted (1 links)
+44037,BETHUNE ST,accepted (1 links)
+44038,BRIDGE ST,accepted (1 links)
+44041,CARLISLE ST,accepted (1 links)
+44055,CHARLES ST,accepted (1 links)
+44065,DEY ST,accepted (1 links)
+44083,E 17TH ST,accepted (1 links)
+44109,E 45TH ST,accepted (1 links)
+44123,E 66TH ST,accepted (1 links)
+44137,EAST END AVE,accepted (1 links)
+44162,HUBERT ST,accepted (1 links)
+44166,JAMES ST,accepted (1 links)
+44170,JONES ST,accepted (1 links)
+44198,NAGLE AVE,accepted (1 links)
+44200,NEW ST,accepted (1 links)
+44216,PITT ST,accepted (1 links)
+44232,STANTON ST,accepted (1 links)
+44242,VESEY ST,accepted (1 links)
+44263,W 13TH ST,accepted (1 links)
+44300,W 62ND ST,accepted (1 links)
+44301,W 63RD ST,accepted (1 links)
+44318,W 87TH ST,accepted (1 links)
+44348,WHITE ST,accepted (1 links)
+44369,E 44TH ST,accepted (1 links)
+45000,CARLISLE ST,accepted (1 links)
+45002,E 62ND ST,accepted (1 links)
+45025,CORTLANDT ST,accepted (1 links)
+45027,MOSCO ST,accepted (1 links)
+46125,W 33RD ST,accepted (1 links)
+46127,W 35TH ST,accepted (1 links)
+46132,W 39TH ST,accepted (1 links)
+41002,12TH AVE,accepted (10 links)
+41183,LAFAYETTE ST,accepted (10 links)
+42078,ELIZABETH ST,accepted (10 links)
+44030,BARROW ST,accepted (10 links)
+44066,DIVISION ST,accepted (10 links)
+44199,NASSAU ST,accepted (10 links)
+44214,PIKE ST,accepted (10 links)
+46149,WADSWORTH AVE,accepted (10 links)
+40900,FDR DRIVE,accepted (11 links)
+41118,ALLEN ST,accepted (11 links)
+41149,COLUMBUS AVE,accepted (11 links)
+41229,WARREN ST,accepted (11 links)
+41250,AMSTERDAM AVE,accepted (11 links)
+44144,FRANKFORT ST,accepted (11 links)
+44187,MANHATTAN AVE,accepted (11 links)
+44330,W BROADWAY,accepted (11 links)
+44344,WATER ST,accepted (11 links)
+41153,DELANCEY ST,accepted (12 links)
+41193,PARK ROW,accepted (12 links)
+42010,LENOX AVE,accepted (12 links)
+42041,E 4TH ST,accepted (12 links)
+42079,MULBERRY ST,accepted (12 links)
+44017,5TH AVE,accepted (12 links)
+44245,W 106TH ST,accepted (12 links)
+46009,W 155TH ST,accepted (12 links)
+41132,BROADWAY,accepted (13 links)
+41133,BROADWAY,accepted (13 links)
+41156,DYCKMAN ST,accepted (13 links)
+41255,BROADWAY,accepted (13 links)
+41283,PARK AVE,accepted (13 links)
+44179,LIBERTY ST,accepted (13 links)
+44217,PITT ST,accepted (13 links)
+44221,RIVERSIDE DR,accepted (13 links)
+46101,W 57TH ST,accepted (13 links)
+41194,PEARL ST,accepted (14 links)
+42051,MERCER ST,accepted (14 links)
+42053,MOTT ST,accepted (14 links)
+44139,ELDRIDGE ST,accepted (14 links)
+44141,ESSEX ST,accepted (14 links)
+44149,FULTON ST,accepted (14 links)
+44223,RIVERSIDE DR,accepted (14 links)
+44249,W 116TH ST,accepted (14 links)
+44260,W 135TH ST,accepted (14 links)
+41210,W 14TH ST,accepted (15 links)
+42061,LAFAYETTE ST,accepted (15 links)
+44026,AVENUE B,accepted (15 links)
+44352,WILLIAM ST,accepted (15 links)
+41140,BROOME ST,accepted (16 links)
+41146,CHAMBERS ST,accepted (16 links)
+41205,VARICK ST,accepted (16 links)
+41251,BROADWAY,accepted (16 links)
+44209,PEARL ST,accepted (16 links)
+40906,FDR DRIVE,accepted (17 links)
+40916,HARLEM RIVER DR,accepted (17 links)
+41129,BOWERY,accepted (17 links)
+41130,BROADWAY,accepted (17 links)
+41135,BROADWAY,accepted (17 links)
+41274,2ND AVE,accepted (17 links)
+40907,FDR DRIVE,accepted (18 links)
+42206,ST NICHOLAS AVE,accepted (18 links)
+44025,AVENUE A,accepted (19 links)
+40921,HARLEM RIVER DR,accepted (2 links)
+41005,PARK AVE,accepted (2 links)
+41113,5TH AVE,accepted (2 links)
+41142,CATHEDRAL PKWY,accepted (2 links)
+41143,CATHEDRAL PKWY,accepted (2 links)
+41155,DYCKMAN ST,accepted (2 links)
+41187,MACOMBS DM BR,accepted (2 links)
+41188,MADISON AVE,accepted (2 links)
+41214,W 207TH ST,accepted (2 links)
+41280,FRONT ST,accepted (2 links)
+41295,STANTON ST,accepted (2 links)
+44003,GRAND ARMY PLAZA,accepted (2 links)
+44011,E 40TH ST,accepted (2 links)
+44077,E 126TH ST,accepted (2 links)
+44087,E 1ST ST,accepted (2 links)
+44115,E 5TH ST,accepted (2 links)
+44168,JAY ST,accepted (2 links)
+44176,LEONARD ST,accepted (2 links)
+44220,RIVERSIDE DR,accepted (2 links)
+44222,RIVERSIDE DR W,accepted (2 links)
+44269,W 166TH ST,accepted (2 links)
+44270,W 167TH ST,accepted (2 links)
+44296,W 59TH ST,accepted (2 links)
+44305,W 66TH ST,accepted (2 links)
+44343,WATER ST,accepted (2 links)
+44358,CEDAR ST,accepted (2 links)
+44364,W 60TH ST,accepted (2 links)
+44366,RIVERSIDE DR,accepted (2 links)
+44367,LEROY ST,accepted (2 links)
+44370,FRANKLIN ST,accepted (2 links)
+45026,CENTRE ST,accepted (2 links)
+41103,10TH AVE,accepted (20 links)
+41128,BOWERY,accepted (20 links)
+41230,WATER ST,accepted (20 links)
+40905,FDR DRIVE,accepted (21 links)
+41147,CHRYSTIE ST,accepted (21 links)
+42058,E BROADWAY,accepted (21 links)
+40012,HENRY HUDSON PK,accepted (22 links)
+42052,HENRY ST,accepted (22 links)
+44057,CHERRY ST,accepted (22 links)
+40005,BROADWAY,accepted (24 links)
+41134,BROADWAY,accepted (24 links)
+42032,W 145TH ST,accepted (24 links)
+42014,WASHINGTON ST,accepted (26 links)
+41121,AMSTERDAM AVE,accepted (28 links)
+41256,BROADWAY,accepted (29 links)
+42018,HUDSON ST,accepted (29 links)
+41164,E 138TH ST,accepted (3 links)
+41189,MADISON AVE BR,accepted (3 links)
+41236,WILLIS AVE BRG,accepted (3 links)
+41298,12TH AVE,accepted (3 links)
+44019,9TH AVE,accepted (3 links)
+44029,BARCLAY ST,accepted (3 links)
+44031,BAXTER ST,accepted (3 links)
+44035,BEEKMAN ST,accepted (3 links)
+44064,DESBROSSES ST,accepted (3 links)
+44068,DOVER ST,accepted (3 links)
+44075,E 120TH ST,accepted (3 links)
+44078,E 127TH ST,accepted (3 links)
+44122,E 65TH ST,accepted (3 links)
+44160,HESTER ST,accepted (3 links)
+44178,LEWIS ST,accepted (3 links)
+44205,OLIVER ST,accepted (3 links)
+44227,S WILLIAM ST,accepted (3 links)
+44250,W 120TH ST,accepted (3 links)
+44291,W 4TH ST,accepted (3 links)
+44325,W 97TH ST,accepted (3 links)
+44342,WATER ST,accepted (3 links)
+44355,RIVERSIDE DR E,accepted (3 links)
+46032,W 35TH ST,accepted (3 links)
+46037,W 43RD ST,accepted (3 links)
+46043,W 52ND ST,accepted (3 links)
+46044,W 53RD ST,accepted (3 links)
+46054,W 50TH ST,accepted (3 links)
+46433,W 68th St,accepted (3 links)
+48037,WASHINGTON BR,accepted (3 links)
+42017,MADISON ST,accepted (30 links)
+40011,HENRY HUDSON PK,accepted (31 links)
+41270,1ST AVE,accepted (33 links)
+42002,ST NICHOLAS AVE,accepted (34 links)
+41122,AMSTERDAM AVE,accepted (36 links)
+41275,2ND AVE,accepted (37 links)
+41150,COLUMBUS AVE,accepted (38 links)
+42004,RIVERSIDE DR,accepted (39 links)
+40008,HENRY HUDSON PK,accepted (4 links)
+41001,2ND AVE,accepted (4 links)
+41159,E 124TH ST,accepted (4 links)
+41207,W 125TH ST,accepted (4 links)
+41224,W 65TH ST,accepted (4 links)
+44113,E 57TH ST,accepted (4 links)
+44119,E 61ST ST,accepted (4 links)
+44138,EDGECOMBE AVE,accepted (4 links)
+44158,HARRISON ST,accepted (4 links)
+44173,LAIGHT ST,accepted (4 links)
+44186,MANHATTAN AVE,accepted (4 links)
+44197,N MOORE ST,accepted (4 links)
+44233,SUFFOLK ST,accepted (4 links)
+44236,THOMAS ST,accepted (4 links)
+44268,W 165TH ST,accepted (4 links)
+44271,W 168TH ST,accepted (4 links)
+44276,W 180TH ST,accepted (4 links)
+44315,W 86TH ST,accepted (4 links)
+44324,W 97TH ST,accepted (4 links)
+44328,W BROADWAY,accepted (4 links)
+46033,W 36TH ST,accepted (4 links)
+46035,W 38TH ST,accepted (4 links)
+46041,W 49TH ST,accepted (4 links)
+46045,W 58TH ST,accepted (4 links)
+46432,W 70th St,accepted (4 links)
+46436,W 64TH ST,accepted (4 links)
+42008,GREENWICH ST,accepted (42 links)
+42011,YORK AVE,accepted (42 links)
+46367,ST NICHOLAS AVE,accepted (44 links)
+41145,CENTRE ST,accepted (5 links)
+41172,E 62ND ST,accepted (5 links)
+41211,W 155TH ST,accepted (5 links)
+41226,W 66TH ST,accepted (5 links)
+41252,BROADWAY,accepted (5 links)
+42081,WASHINGTON ST,accepted (5 links)
+42201,ST NICHOLAS AVE,accepted (5 links)
+42203,LAFAYETTE ST,accepted (5 links)
+44018,8TH AVE,accepted (5 links)
+44032,BAYARD ST,accepted (5 links)
+44059,CLARKSON ST,accepted (5 links)
+44154,GREENE ST,accepted (5 links)
+44304,W 65TH ST,accepted (5 links)
+44361,RIVERSIDE DR,accepted (5 links)
+46038,W 45TH ST,accepted (5 links)
+46039,W 46TH ST,accepted (5 links)
+46040,W 48TH ST,accepted (5 links)
+46051,W 54TH ST,accepted (5 links)
+46052,W 55TH ST,accepted (5 links)
+40911,HENRY HUDSON PK,accepted (55 links)
+46087,RIVERSIDE DR,accepted (56 links)
+41003,HUDSON ST,accepted (6 links)
+41109,2ND AVE,accepted (6 links)
+41123,AMSTERDAM AVE,accepted (6 links)
+41206,W 125TH ST,accepted (6 links)
+41212,W 155TH ST,accepted (6 links)
+41213,W 181ST ST,accepted (6 links)
+41284,PARK AVE,accepted (6 links)
+44036,BEEKMAN ST,accepted (6 links)
+44039,BROAD ST,accepted (6 links)
+44063,CROSBY ST,accepted (6 links)
+44159,HESTER ST,accepted (6 links)
+44182,LUDLOW ST,accepted (6 links)
+44194,MORTON ST,accepted (6 links)
+44206,ORCHARD ST,accepted (6 links)
+44215,PINE ST,accepted (6 links)
+44229,SPRUCE ST,accepted (6 links)
+44321,W 96TH ST,accepted (6 links)
+46042,W 51ST ST,accepted (6 links)
+46053,W 56TH ST,accepted (6 links)
+46094,RIVERSIDE DR W,accepted (6 links)
+46099,W 47TH ST,accepted (6 links)
+46130,W 37TH ST,accepted (6 links)
+48082,W 86TH ST,accepted (6 links)
+42013,AUDUBON AVE,accepted (69 links)
+41004,PARK AVE,accepted (7 links)
+41163,E 135TH ST,accepted (7 links)
+41218,W 30TH ST,accepted (7 links)
+41220,W 40TH ST,accepted (7 links)
+41221,W 41ST ST,accepted (7 links)
+44001,PARK AVE,accepted (7 links)
+44070,DUANE ST,accepted (7 links)
+44146,FRONT ST,accepted (7 links)
+44163,HUDSON ST,accepted (7 links)
+44196,MURRAY ST,accepted (7 links)
+44201,NORFOLK ST,accepted (7 links)
+44219,READE ST,accepted (7 links)
+44237,THOMPSON ST,accepted (7 links)
+44362,RIVERSIDE DR,accepted (7 links)
+40076,WEST ST,accepted (71 links)
+42003,PARK AVE,accepted (77 links)
+40007,11TH AVE,accepted (8 links)
+41105,WEST ST,accepted (8 links)
+41106,W 181ST ST,accepted (8 links)
+41201,STATE ST,accepted (8 links)
+41208,W 125TH ST,accepted (8 links)
+41215,W 207TH ST,accepted (8 links)
+41227,W BROADWAY,accepted (8 links)
+42036,WADSWORTH AVE,accepted (8 links)
+44043,CATHEDRAL PKWY,accepted (8 links)
+44151,GOLD ST,accepted (8 links)
+44169,JOHN ST,accepted (8 links)
+44273,W 178TH ST,accepted (8 links)
+44333,WALL ST,accepted (8 links)
+46047,W 158TH ST,accepted (8 links)
+41138,BROOKLYN BRDGE,accepted (9 links)
+42207,ST NICHOLAS AVE,accepted (9 links)
+44073,E 105TH ST,accepted (9 links)
+41271,1ST AVE,excluded_oneway_opposite_direction_parallel_conflict
+44033,BEAVER ST,excluded_oneway_opposite_direction_parallel_conflict
+44143,FORSYTH ST,excluded_oneway_opposite_direction_parallel_conflict
+44262,W 13TH ST,excluded_oneway_opposite_direction_parallel_conflict
+44349,WHITEHALL ST,excluded_oneway_opposite_direction_parallel_conflict
+41006,LEXINGTON AVE,excluded_training_street_name
+41110,3RD AVE,excluded_training_street_name
+41111,3RD AVE,excluded_training_street_name
+41157,LEXINGTON AVE,excluded_training_street_name
+41166,E 23RD ST,excluded_training_street_name
+41167,E 34TH ST,excluded_training_street_name
+41168,E 42ND ST,excluded_training_street_name
+41184,LEXINGTON AVE,excluded_training_street_name
+41185,LEXINGTON AVE,excluded_training_street_name
+41186,LEXINGTON AVE,excluded_training_street_name
+41217,W 23RD ST,excluded_training_street_name
+41219,W 34TH ST,excluded_training_street_name
+41222,W 42ND ST,excluded_training_street_name
+41232,W 34TH ST,excluded_training_street_name
+41260,E 34TH ST,excluded_training_street_name
+44007,LEXINGTON AVE,excluded_training_street_name
+44012,3RD AVE,excluded_training_street_name
+44013,3RD AVE,excluded_training_street_name
+44014,3RD AVE,excluded_training_street_name
+44015,3RD AVE,excluded_training_street_name
+45048,LEXINGTON AVE,excluded_training_street_name
+46010,3RD AVE,excluded_training_street_name
+46031,W 34TH ST,excluded_training_street_name
+46100,W 42ND ST,excluded_training_street_name
+46126,W 34TH ST,excluded_training_street_name
+48081,3RD AVE,excluded_training_street_name
+40009,HENRY HUDSON PK,excluded_whole_rcsta_intersects_50m_training_buffer
+40010,HENRY HUDSON PK,excluded_whole_rcsta_intersects_50m_training_buffer
+40017,12TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+40901,FDR DRIVE,excluded_whole_rcsta_intersects_50m_training_buffer
+40902,FDR DRIVE,excluded_whole_rcsta_intersects_50m_training_buffer
+40903,FDR DRIVE,excluded_whole_rcsta_intersects_50m_training_buffer
+40904,FDR DRIVE,excluded_whole_rcsta_intersects_50m_training_buffer
+40915,HARLEM RIVER DR,excluded_whole_rcsta_intersects_50m_training_buffer
+41007,E 29TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41008,W 29TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41100,DYER AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41101,10TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41102,10TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41104,12TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41107,1ST AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41108,2ND AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41114,7TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41115,8TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41116,9TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41117,9TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41119,AMSTERDAM AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41120,AMSTERDAM AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41124,AVENUE C,excluded_whole_rcsta_intersects_50m_training_buffer
+41125,AV OF THE AMRCS,excluded_whole_rcsta_intersects_50m_training_buffer
+41126,AV OF THE AMRCS,excluded_whole_rcsta_intersects_50m_training_buffer
+41131,BROADWAY,excluded_whole_rcsta_intersects_50m_training_buffer
+41136,E 45TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41141,CANAL ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41144,CENTRAL PK S,excluded_whole_rcsta_intersects_50m_training_buffer
+41148,CHURCH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41154,DELANCEY ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41160,E 125TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41161,E 125TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41162,E 128TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41169,E 57TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41170,E 59TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41171,E 60TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41173,E 63RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41174,E 65TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41175,E 66TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41176,E HOUSTON ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41180,GRAND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41181,GRAND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41191,MANHATTAN BR Up,excluded_whole_rcsta_intersects_50m_training_buffer
+41209,W 125TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41223,W 57TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41228,W HOUSTON ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41231,WATTS ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41235,WILLIAMSBRG BR,excluded_whole_rcsta_intersects_50m_training_buffer
+41253,BROADWAY,excluded_whole_rcsta_intersects_50m_training_buffer
+41254,BROADWAY,excluded_whole_rcsta_intersects_50m_training_buffer
+41268,1ST AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41269,1ST AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41272,2ND AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41273,2ND AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41276,7TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41277,7TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41278,8TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41279,8TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41281,PARK AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+41287,W BROADWAY,excluded_whole_rcsta_intersects_50m_training_buffer
+41288,Manhattan Br Lo,excluded_whole_rcsta_intersects_50m_training_buffer
+41293,E 25TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41294,E 25TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+41296,1ST AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+42000,5TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+42001,MADISON AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+42005,WEST END AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+42012,SOUTH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42015,E 14TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42019,E 10TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42020,W 28TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42021,W 56TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42022,W 26TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42023,W 43RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42024,W 45TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42025,W 55TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42026,W 46TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42027,W 48TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42028,W 50TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42029,BLEECKER ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42030,W 24TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42031,E 12TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42033,W 21ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42034,W 25TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42035,W 36TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42037,W 22ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42038,E 13TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42039,W 20TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42040,W 29TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42042,E 6TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42043,SPRING ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42044,W 19TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42045,W 18TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42046,E 79TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42047,W 17TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42048,W 16TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42049,W 15TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42050,E 116TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42056,AVENUE C,excluded_whole_rcsta_intersects_50m_training_buffer
+42057,E 53RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42059,W 11TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42063,E 52ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42064,E 54TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42065,E 55TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42066,E 56TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42067,E 72ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42068,E 86TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42069,CLINTON ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42071,E 49TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42072,E 51ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42073,E 64TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42074,W 40TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42075,E 11TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42077,E 25TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+42080,E 96TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+43008,I78 Exit 1,excluded_whole_rcsta_intersects_50m_training_buffer
+43035,907L Exit 9 at,excluded_whole_rcsta_intersects_50m_training_buffer
+43050,907P exit 20 at,excluded_whole_rcsta_intersects_50m_training_buffer
+43068,907V EXIT 11a A,excluded_whole_rcsta_intersects_50m_training_buffer
+43071,907V EXIT 11a A,excluded_whole_rcsta_intersects_50m_training_buffer
+44004,AV AMRCS SPUR,excluded_whole_rcsta_intersects_50m_training_buffer
+44005,W 49TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44006,W 53RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44010,PARK AVE SOUTH,excluded_whole_rcsta_intersects_50m_training_buffer
+44016,5TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+44034,BEDFORD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44042,CARMINE ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44045,CATHERINE ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44056,CHARLTON ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44058,CHRISTOPHER ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44062,CORNELIA ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44067,DOMINICK ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44069,DOWNING ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44074,E 106TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44076,E 124TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44081,E 15TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44082,E 16TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44084,E 17TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44085,E 18TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44086,E 19TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44088,E 20TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44089,E 21ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44090,E 22ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44091,E 24TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44092,E 26TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44093,E 27TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44094,E 28TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44095,E 29TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44097,E 30TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44098,E 31ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44099,E 32ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44100,E 35TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44101,E 36TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44102,E 37TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44103,E 38TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44104,E 39TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44105,E 40TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44106,E 41ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44107,E 43RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44108,E 44TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44110,E 46TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44111,E 47TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44112,E 50TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44114,E 58TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44117,E 60TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44118,E 61ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44120,E 62ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44121,E 63RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44124,E 67TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44125,E 68TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44130,E 8TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44133,E 9TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44134,E 9TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44145,FRANKLIN ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44156,GREENWICH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+44165,JACKSON ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44171,KING ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44180,LISPENARD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44183,MACDOUGAL ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44189,MARKET ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44191,MONTGOMERY ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44207,PARK AVE SOUTH,excluded_whole_rcsta_intersects_50m_training_buffer
+44218,PRINCE ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44230,ST MARKS PL,excluded_whole_rcsta_intersects_50m_training_buffer
+44234,SULLIVAN ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44239,VANDAM ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44240,VANDERBILT AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+44247,W 10TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44248,W 10TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44252,W 124TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44255,W 12TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44264,W 13TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44266,W 14TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44280,W 27TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44281,W 30TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44282,W 32ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44283,W 35TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44284,W 37TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44285,W 38TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44286,W 39TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44287,W 3RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44288,W 41ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44289,W 44TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44290,W 47TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44292,W 51ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44293,W 52ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44294,W 54TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44295,W 58TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44306,W 72ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44307,W 72ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44319,W 8TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44320,W 96TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44327,W 9TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44329,W BROADWAY,excluded_whole_rcsta_intersects_50m_training_buffer
+44331,W WASHINGTN PL,excluded_whole_rcsta_intersects_50m_training_buffer
+44332,WALKER ST,excluded_whole_rcsta_intersects_50m_training_buffer
+44334,WANNAMAKER PL,excluded_whole_rcsta_intersects_50m_training_buffer
+44346,WAVERLY PL,excluded_whole_rcsta_intersects_50m_training_buffer
+44372,CHERRY ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45001,E 120TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45021,E 122ND ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45022,E 109TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45023,E 108TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45029,E 73RD ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45030,E 78TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45031,E 93 ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45032,E 95 ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45033,E 103 ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45034,E 102 ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45035,E 99TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45046,LAFAYETTE ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45050,WHITE ST,excluded_whole_rcsta_intersects_50m_training_buffer
+45053,W 95 ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46011,W 79TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46028,11TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+46046,11TH AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+46048,E 97TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46096,RIVERSIDE DR,excluded_whole_rcsta_intersects_50m_training_buffer
+46098,W 44TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46114,W 31ST ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46122,E 36TH ST,excluded_whole_rcsta_intersects_50m_training_buffer
+46124,2ND AVE,excluded_whole_rcsta_intersects_50m_training_buffer
+46328,PARK AVE viaduc,excluded_whole_rcsta_intersects_50m_training_buffer
+46406,907L Exit 2 at,excluded_whole_rcsta_intersects_50m_training_buffer
+46409,907L at Exit 5,excluded_whole_rcsta_intersects_50m_training_buffer
+46410,907L at Exit 5,excluded_whole_rcsta_intersects_50m_training_buffer
+46411,907L Exit 9 at,excluded_whole_rcsta_intersects_50m_training_buffer
+46430,907L at Exit 7,excluded_whole_rcsta_intersects_50m_training_buffer

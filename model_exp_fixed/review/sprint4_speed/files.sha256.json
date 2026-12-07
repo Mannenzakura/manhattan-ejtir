@@ -1,0 +1,20 @@
+{
+  "review.md": "52337baa0a2e6e1e1b66f5811587a937cc84aa4e895d0691762d3fb3cb3fe43d",
+  "protocol.md": "5862dc01a233b51051b57f2f148e32387930e46912deaec7c988f72ffaef0079",
+  "ez_protocol.md": "3b617c78835d736e3f46f83be94e25879512122ac45381b343b44d2bd6758cf8",
+  "station_protocol.md": "e71baf4003d2088c28c41d8fc1c55f4b61df61ae2b229440eee2360fa5e48baf",
+  "reference_receipts.csv": "ba4b2e04d3e2a592cea473743af85f889a74eddc53d36cd5a136de2890240c26",
+  "ez_year_comparison.csv": "6af765621ce5dd4892f0a4ebb5ef2e791947ec9f571cb2ee36227e4a1985a0a8",
+  "ez_monthly_overlap.csv": "28ddde2b56cee91f88ad92d64e7d632655a8d8b6c43e0339d0d37951d877d53c",
+  "nbe_universe.csv": "49b9e3e1c8192e152b707e648f4b4476172e53d6d0f1bd71f77495a59a742ac6",
+  "citywide_scope.csv": "d0011652dc95d53f692bbfbd3cb65f2ee9e04f84252258c800da54e8a8b30b46",
+  "station_join.csv": "046f65284400a7cd883f4d768a2d5cebe58a78e989a5cc891b7d21d7861c4d17",
+  "state_spot_speed_only.csv": "e838f7c3a337431528ecd3b935423df0efed802474a8d3f21cb1901f92528021",
+  "state_night_summary.json": "7ba6b47e5f3002344fa74a4d2da9a7e95d789717f9f48ba1855a2837c6cb6aea",
+  "short2019.receipt.json": "03ac7a5aacd3cc408d20a3e2dbc22f1bc89d5812f6a03ff9c87664194a5ac282",
+  "heldout_corridor_pairs.csv": "40189d2b9b5367b1264037fc5c75a458052a9d3475755ad9ed9bfac4b562b69d",
+  "official_G5.json": "6df963c5c7df957a0acb90fe9be629cd037cb22455881c09479f60d2944eb816",
+  "training_choice.json": "c0159f8c70b2a48ad07ac6126c082a8bfe4529c2fe94ee2288fcda72bf33f99e",
+  "model_metrics_unique.csv": "ca7514974564db5cd9d8d9f7a7eb33398b9bfd063d25752f27b7e0b4a1a13c60",
+  "annual_result.json": "3518fd04d0f05e58293f37939308e119baf73c68fd429da29ef5bbd02590045e"
+}

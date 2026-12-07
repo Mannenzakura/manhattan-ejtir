@@ -1,0 +1,39 @@
+{
+  "four_purposes": {
+    "direct_l1": 0.6912827570489182,
+    "ridge_l1": 0.6842033935720667,
+    "deployed_rule_l1": 0.6857427759381054
+  },
+  "three_adjustable_purposes": {
+    "direct_l1": 0.728127256729988,
+    "ridge_l1": 0.7207406152489045,
+    "deployed_rule_l1": 0.7207406152489045
+  },
+  "by_purpose": {
+    "home_other": {
+      "direct_l1": 0.6463812704985108,
+      "ridge_l1": 0.6347583686736309,
+      "deployed_rule_l1": 0.6347583686736309
+    },
+    "home_school": {
+      "direct_l1": 1.1059532971699915,
+      "ridge_l1": 1.096568813514204,
+      "deployed_rule_l1": 1.096568813514204
+    },
+    "home_work": {
+      "direct_l1": 0.5807492580057082,
+      "ridge_l1": 0.5745917285415534,
+      "deployed_rule_l1": 0.5807492580057082
+    },
+    "nonhome": {
+      "direct_l1": 0.4320472025214621,
+      "ridge_l1": 0.43089466355887873,
+      "deployed_rule_l1": 0.43089466355887873
+    }
+  },
+  "audit_file_mtimes_utc": {
+    "model_lock_before_scope_check.json": "2026-11-28T17:38:39.157434+00:00",
+    "audit_failure_frozen_workplaces.log": "2026-11-28T17:40:07.971601+00:00",
+    "model_lock.json": "2026-11-28T17:41:49.197883+00:00"
+  }
+}

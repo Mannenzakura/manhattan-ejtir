@@ -1,0 +1,32 @@
+{
+  "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+  "checksum": "08e1f52bbb7c2c349bbfc8c5afad0e45092139be71ba6103473ce30d7127582c",
+  "bytes": 498432060,
+  "fetched_utc": "2026-11-28T15:59:17.867089+00:00",
+  "http_status": 200,
+  "repeat_verified_utc": "2026-11-28T16:20:06.353726+00:00",
+  "independent_fetches": [
+    {
+      "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+      "attempt": 1,
+      "utc": "2026-11-28T15:59:17.867089+00:00",
+      "status": 200,
+      "resolved": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+      "type": "application/octet-stream",
+      "sha256": "08e1f52bbb7c2c349bbfc8c5afad0e45092139be71ba6103473ce30d7127582c",
+      "bytes": 498432060,
+      "seconds": 1248.48
+    },
+    {
+      "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+      "attempt": 2,
+      "utc": "2026-11-28T16:20:06.353726+00:00",
+      "status": 200,
+      "resolved": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+      "type": "application/octet-stream",
+      "sha256": "08e1f52bbb7c2c349bbfc8c5afad0e45092139be71ba6103473ce30d7127582c",
+      "bytes": 498432060,
+      "seconds": 57.53
+    }
+  ]
+}

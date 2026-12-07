@@ -1,0 +1,27 @@
+{
+  "all_directional_physical_links": {
+    "links": 112,
+    "roads": 29,
+    "road_names": 27,
+    "external_class_cells": 3,
+    "downtown_los_e_NMAE": 0.17139770067008503,
+    "urban_los_e_NMAE": 0.16286039853303075
+  },
+  "one_lane": {
+    "links": 105,
+    "roads": 27,
+    "road_names": 25,
+    "external_class_cells": 3,
+    "downtown_los_e_NMAE": 0.17329967632270016,
+    "urban_los_e_NMAE": 0.161764402336574
+  },
+  "one_lane_one_per_state_road": {
+    "links": 27,
+    "roads": 27,
+    "road_names": 25,
+    "external_class_cells": 3,
+    "downtown_los_e_NMAE": 0.1722131441552748,
+    "urban_los_e_NMAE": 0.16556184966453738
+  },
+  "formal_admission": "No independent local capacity observation per road. No agreement row installed."
+}

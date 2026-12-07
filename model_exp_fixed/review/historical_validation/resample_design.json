@@ -1,0 +1,7 @@
+{
+  "seed": 721403,
+  "reps": 2000,
+  "survey_households": 10971,
+  "residence_counties": 28,
+  "scope": "resample households within reported residence county, retain original final trip weights. Conditional resampling intervals, not official design-based confidence intervals. Original survey was designed for county-level estimation. A common index and imputed gateways are shared with the model; between-wave shifts, nonresponse, design calibration and within-tract allocation error are excluded."
+}

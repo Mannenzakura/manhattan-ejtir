@@ -1,0 +1,28 @@
+{
+  "all_directional_physical_links": {
+    "links": 120,
+    "roads": 23,
+    "road_names": 19,
+    "external_class_cells": 3,
+    "downtown_los_e_NMAE": 0.14874326750448832,
+    "urban_los_e_NMAE": 0.20005736169925598
+  },
+  "one_lane": {
+    "links": 113,
+    "roads": 21,
+    "road_names": 17,
+    "external_class_cells": 2,
+    "downtown_los_e_NMAE": 0.14882516617715258,
+    "urban_los_e_NMAE": 0.20379575237234523
+  },
+  "one_lane_one_per_state_road": {
+    "links": 21,
+    "roads": 21,
+    "road_names": 17,
+    "external_class_cells": 2,
+    "downtown_los_e_NMAE": 0.16849015317286653,
+    "urban_los_e_NMAE": 0.17630057803468208
+  },
+  "source": "nysdot_static_2025_inventory",
+  "formal_admission": "Three external NC planning classes give a conditional comparison. Local effective discharge observations remain unavailable."
+}

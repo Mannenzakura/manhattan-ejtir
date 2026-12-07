@@ -1,0 +1,14 @@
+team: SZU
+submission_id: SZU-Manhattan-sprint9-v2
+members:
+  - name: Haoyu Wu
+    role: Team Lead
+    responsibilities: End-to-end model architecture, land-use and Log-Poisson GLM demand modeling, LION B2 arterial network engineering, user-equilibrium traffic assignment, external validation, reproducibility pipeline, and technical documentation.
+  - name: Yanzhai Zhu
+    role: Team Member
+    responsibilities: Public data source provenance review, license and redistribution audit, and documentation proofreading.
+  - name: Qiaoyu Liang
+    role: Team Member
+    responsibilities: External validation review, sensitivity exhibit verification, and defense presentation preparation.
+ai_assistance: AI-assisted programming, public source research, numerical verification, and technical editing supervised and audited by the team.
+record_status: Confirmed by Team Lead Haoyu Wu on behalf of Team SZU.

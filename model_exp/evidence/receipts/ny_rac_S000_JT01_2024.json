@@ -1,0 +1,9 @@
+{
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/rac/ny_rac_S000_JT01_2024.csv.gz",
+  "checksum": "9f5b949e43a20572de64582878914f42fe82b677a95dc98db8c64533d7ba049c",
+  "bytes": 6151040,
+  "fetched_utc": "2026-11-28T05:56:29.693566+00:00",
+  "http_status": 200,
+  "etag": null,
+  "last_modified": "Wed, 14 Oct 2026 18:07:55 GMT"
+}

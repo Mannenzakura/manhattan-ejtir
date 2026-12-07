@@ -1,0 +1,10 @@
+{
+  "extract_sha256": "4f1bd165ae54c27c40ccc7fa66456ae75468a6fcb2f5ea0415e6e447984971b8",
+  "raw_pdf_sha256": "7f94dd05f867444b453561237d12fc9cc16e8c085c145d91a24186590d007e44",
+  "rows": 2229,
+  "miles": 497.4,
+  "lane_miles": 1167.13,
+  "official_county": "New York County, NY",
+  "year": 2025,
+  "extractor": "pipeline/extract_capacity_inventory.py"
+}

@@ -1,0 +1,19 @@
+{
+  "parent_edges": 15700,
+  "retained_edges": 15223,
+  "state_arterial_directions": 9581,
+  "facility_directions": 4117,
+  "mandatory_union": 13285,
+  "state_facility_union": 11737,
+  "protected_directions": 3969,
+  "access_or_continuity": 1938,
+  "positive_state_local_retained": 178,
+  "positive_state_local_removed": 9,
+  "reason_counts": {
+    "state principal/minor arterial": 9581,
+    "city highway/bridge/tunnel/ramp": 2156,
+    "directionally required access or continuity": 1938,
+    "protected directed evidence location": 1548,
+    "outside hierarchy and not required for access": 477
+  }
+}

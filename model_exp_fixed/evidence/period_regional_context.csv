@@ -1,0 +1,3 @@
+scope,model_midday_share,regional_rhts_published_midday_share,publisher_definition,interval_local
+home_work,0.12943590132285446,0.31,"work trips, RHTS Fig 1-8",10:00-16:00
+all_other_purposes,0.42198931817029184,0.42,"non-work trips, RHTS Fig 1-9",10:00-16:00

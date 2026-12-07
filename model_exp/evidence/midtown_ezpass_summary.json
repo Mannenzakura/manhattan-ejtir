@@ -1,0 +1,74 @@
+{
+  "source_records": 27540,
+  "source_reader_pairs": 180,
+  "primary_config": [
+    15,
+    3
+  ],
+  "geometry_candidates": 44,
+  "selection_status": {
+    "qualifies": 27,
+    "no single-link match": 136,
+    "one matched link; insufficient time support": 17
+  },
+  "local_snapshot_times": [
+    "2024-10-09T07:15:44",
+    "2024-10-09T07:30:47",
+    "2024-10-09T07:47:27",
+    "2024-10-09T08:02:37",
+    "2024-10-09T08:18:37",
+    "2024-10-09T08:34:36",
+    "2024-10-09T08:50:29",
+    "2024-10-09T09:06:40",
+    "2024-10-09T09:22:29",
+    "2024-10-09T09:37:36",
+    "2024-10-09T09:53:21"
+  ],
+  "configurations": {
+    "10m_3tags": {
+      "links": 18,
+      "mean_model_kph": 24.66625415328502,
+      "mean_observed_kph": 23.422692269455716,
+      "median_model_kph": 23.997847650068167,
+      "median_observed_kph": 19.95614994841427,
+      "normalised_mae": 0.31586171635201205,
+      "model_faster": 11
+    },
+    "15m_3tags": {
+      "links": 27,
+      "mean_model_kph": 23.851576842883272,
+      "mean_observed_kph": 21.358884516628585,
+      "median_model_kph": 23.0,
+      "median_observed_kph": 19.29011829406037,
+      "normalised_mae": 0.3691279151608802,
+      "model_faster": 17
+    },
+    "20m_3tags": {
+      "links": 29,
+      "mean_model_kph": 23.723881888201667,
+      "mean_observed_kph": 20.537026050642634,
+      "median_model_kph": 23.0,
+      "median_observed_kph": 18.978286614601025,
+      "normalised_mae": 0.3995952778531498,
+      "model_faster": 19
+    },
+    "15m_2tags": {
+      "links": 30,
+      "mean_model_kph": 23.53308582526161,
+      "mean_observed_kph": 20.23983702242908,
+      "median_model_kph": 23.0,
+      "median_observed_kph": 18.938486469059594,
+      "normalised_mae": 0.37409780568378165,
+      "model_faster": 20
+    },
+    "15m_5tags": {
+      "links": 23,
+      "mean_model_kph": 24.043170988632347,
+      "mean_observed_kph": 22.470895052054445,
+      "median_model_kph": 23.0,
+      "median_observed_kph": 20.117503740759496,
+      "normalised_mae": 0.3137078299728973,
+      "model_faster": 14
+    }
+  }
+}

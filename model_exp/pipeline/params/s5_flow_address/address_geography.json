@@ -1,0 +1,1476 @@
+{
+  "scope": "Entire positive and zero AADT eligible complete, disjoint county one-way sections from the S5 geometry-only crosswalk; hourly availability applied later. Stable physical road IDs frozen before checking modeled flow.",
+  "source_sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+  "geometry_rules_sha256": "b1bc0408e2cf9f2bf92accfa779a5755184a7265c527b13cea60620e38cf4bb0",
+  "geography_only": {
+    "41003": {
+      "road": "HUDSON ST",
+      "start": "CHRISTOPHER ST",
+      "finish": "8TH AVE",
+      "route": [
+        "0031966_W",
+        "0031968_W",
+        "0031970_W",
+        "0031991_W",
+        "0031993_W",
+        "0104937_W"
+      ]
+    },
+    "41218": {
+      "road": "W 30TH ST",
+      "start": "TWELFTH AVE",
+      "finish": "NINTH AVE",
+      "route": [
+        "0164570_A",
+        "0313081_A",
+        "0313083_A",
+        "0313082_A",
+        "0237006_A",
+        "0285096_A",
+        "0285095_A",
+        "0331754_A",
+        "0331753_A"
+      ]
+    },
+    "41140": {
+      "road": "BROOME ST",
+      "start": "BOWERY",
+      "finish": "WEST BROADWAY",
+      "route": [
+        "0285515_W",
+        "0032507_W",
+        "0326453_W",
+        "0326454_W",
+        "0326432_W",
+        "0326433_W",
+        "0032490_W",
+        "0032352_W",
+        "0032350_W",
+        "0032346_W",
+        "0032361_W",
+        "0032357_W",
+        "0032353_W",
+        "0325495_W",
+        "0325496_W",
+        "0032113_W"
+      ]
+    },
+    "41159": {
+      "road": "E 124TH ST",
+      "start": "1ST AVE",
+      "finish": "2ND AVE",
+      "route": [
+        "0264965_A",
+        "9001160_A",
+        "9001159_A",
+        "9001158_A",
+        "0110980_A",
+        "0110981_A"
+      ]
+    },
+    "41162": {
+      "road": "E 128TH ST",
+      "start": "THIRD AVE",
+      "finish": "SECOND AVE",
+      "route": [
+        "0069296_W"
+      ]
+    },
+    "41180": {
+      "road": "GRAND ST",
+      "start": "VARICK ST",
+      "finish": "BOWERY",
+      "route": [
+        "0110912_W",
+        "0110913_W",
+        "0031874_W",
+        "0032099_W",
+        "0032102_W",
+        "0032106_W",
+        "0032111_W",
+        "0032115_W",
+        "0032327_W",
+        "0032333_W",
+        "0032340_W",
+        "0032342_W",
+        "0032344_W",
+        "0032349_W",
+        "0032493_W",
+        "0032497_W"
+      ]
+    },
+    "44041": {
+      "road": "CARLISLE ST",
+      "start": "WEST ST",
+      "finish": "WASHINGTON ST",
+      "route": [
+        "0162317_W"
+      ]
+    },
+    "44066": {
+      "road": "DIVISION ST",
+      "start": "Ludlow St",
+      "finish": "BOWERY",
+      "route": [
+        "0024159_A",
+        "0024155_A",
+        "0024146_A",
+        "0024139_A",
+        "0023972_A",
+        "0023964_A",
+        "0237088_A",
+        "0237087_A",
+        "0162563_A",
+        "0162560_A",
+        "0238315_A",
+        "0238314_A",
+        "0340761_A",
+        "0340760_A",
+        "0251921_A"
+      ]
+    },
+    "44036": {
+      "road": "BEEKMAN ST",
+      "start": "Gold St",
+      "finish": "PARK ROW",
+      "route": [
+        "0023380_A",
+        "0257529_A",
+        "0257528_A",
+        "0023373_A",
+        "0162360_A",
+        "0162359_A",
+        "0152256_A"
+      ]
+    },
+    "44372": {
+      "road": "CHERRY ST",
+      "start": "FDR DR",
+      "finish": "JACKSON ST",
+      "route": [
+        "9009132_A",
+        "0350615_A",
+        "0350614_A",
+        "0350610_A"
+      ]
+    },
+    "42081": {
+      "road": "WASHINGTON ST",
+      "start": "HUBERT ST",
+      "finish": "CANAL ST",
+      "route": [
+        "0031587_W",
+        "0031589_W",
+        "0031591_W",
+        "0031593_W",
+        "0031622_W"
+      ]
+    },
+    "44069": {
+      "road": "DOWNING ST",
+      "start": "7TH AVE",
+      "finish": "AV OF THE AMRC",
+      "route": [
+        "0110928_W",
+        "0110929_W",
+        "0032144_W"
+      ]
+    },
+    "42075": {
+      "road": "E 11TH ST",
+      "start": "4TH AVE",
+      "finish": "AVENUE C",
+      "route": [
+        "0313924_A",
+        "0313923_A",
+        "0313921_A",
+        "0033249_A",
+        "0033120_A",
+        "0301943_A",
+        "0301942_A",
+        "0301938_A",
+        "0032930_A",
+        "0032927_A",
+        "0032779_A"
+      ]
+    },
+    "44064": {
+      "road": "DESBROSSES ST",
+      "start": "WEST ST",
+      "finish": "HUDSON ST",
+      "route": [
+        "0031827_W",
+        "0031600_W",
+        "0164130_W"
+      ]
+    },
+    "44034": {
+      "road": "BEDFORD ST",
+      "start": "AV OF THE AMRC",
+      "finish": "CHRISTOPHER ST",
+      "route": [
+        "0132737_W",
+        "0032150_W",
+        "0032145_W",
+        "0032174_W",
+        "0032167_W",
+        "0032168_W",
+        "0031952_W",
+        "0031946_W",
+        "0031948_W",
+        "0031974_W"
+      ]
+    },
+    "42060": {
+      "road": "E 3RD ST",
+      "start": "BOWERY",
+      "finish": "AVENUE D",
+      "route": [
+        "0033228_A",
+        "9003335_A",
+        "9003334_A",
+        "9003333_A",
+        "0033083_A",
+        "9006028_A",
+        "9006027_A",
+        "9006026_A",
+        "9006025_A",
+        "9006024_A",
+        "9006023_A",
+        "9006022_A",
+        "9006021_A",
+        "9006020_A",
+        "9006019_A",
+        "9006018_A",
+        "0032894_A",
+        "0275240_A"
+      ]
+    },
+    "42049": {
+      "road": "W 15TH ST",
+      "start": "ELEVENTH AVE",
+      "finish": "FIFTH AVE",
+      "route": [
+        "0309999_W",
+        "0310003_W",
+        "0310004_W",
+        "0313199_W",
+        "0313200_W",
+        "0032458_W",
+        "0271225_W",
+        "0271226_W",
+        "0271227_W",
+        "0271228_W",
+        "0236877_W",
+        "0164212_W"
+      ]
+    },
+    "44011": {
+      "road": "E 40TH ST",
+      "start": "FIFTH AVE",
+      "finish": "PARK AVE",
+      "route": [
+        "0034175_W",
+        "0164804_W",
+        "0164805_W",
+        "0165344_W"
+      ]
+    },
+    "42045": {
+      "road": "W 18TH ST",
+      "start": "ELEVENTH AVE",
+      "finish": "FIFTH AVE",
+      "route": [
+        "0236930_A",
+        "0236929_A",
+        "9001753_A",
+        "9001752_A",
+        "9001751_A",
+        "9001750_A",
+        "9001749_A",
+        "9001748_A",
+        "0032463_A",
+        "0032468_A",
+        "0032638_A",
+        "0032814_A"
+      ]
+    },
+    "42044": {
+      "road": "W 19TH ST",
+      "start": "FIFTH AVE",
+      "finish": "TENTH AVE",
+      "route": [
+        "0032817_W",
+        "0032644_W",
+        "0314151_W",
+        "0314153_W",
+        "0314154_W",
+        "0032464_W",
+        "9001762_W",
+        "9001763_W",
+        "9001766_W",
+        "9001767_W",
+        "9001768_W",
+        "9001771_W",
+        "9001773_W"
+      ]
+    },
+    "44062": {
+      "road": "CORNELIA ST",
+      "start": "BLEECKER ST",
+      "finish": "WEST 4TH ST",
+      "route": [
+        "0032198_A"
+      ]
+    },
+    "42033": {
+      "road": "W 21ST ST",
+      "start": "FIFTH AVE",
+      "finish": "TENTH AVE",
+      "route": [
+        "0032823_W",
+        "0032648_W",
+        "0294452_W",
+        "0294467_W",
+        "0294468_W",
+        "0033536_W",
+        "0033456_W"
+      ]
+    },
+    "44040": {
+      "road": "BROOME ST",
+      "start": "CHRYSTIE ST",
+      "finish": "BOWERY",
+      "route": [
+        "0032676_W",
+        "0285513_W"
+      ]
+    },
+    "44065": {
+      "road": "DEY ST",
+      "start": "CHURCH ST",
+      "finish": "BROADWAY",
+      "route": [
+        "0023229_W"
+      ]
+    },
+    "44030": {
+      "road": "BARROW ST",
+      "start": "WEST ST",
+      "finish": "SEVENTH AVE",
+      "route": [
+        "0032206_W",
+        "0031947_W",
+        "0288499_W",
+        "0110921_W",
+        "0031939_W",
+        "0031930_W",
+        "0293704_W",
+        "0293706_W",
+        "0293707_W"
+      ]
+    },
+    "41231": {
+      "road": "WATTS ST",
+      "start": "BROOME ST",
+      "finish": "VARICK ST",
+      "route": [
+        "0032108_W",
+        "0032100_W",
+        "0031877_W"
+      ]
+    },
+    "41287": {
+      "road": "W BROADWAY",
+      "start": "BEACH ST",
+      "finish": "CANAL ST",
+      "route": [
+        "0031812_W",
+        "0031819_W"
+      ]
+    },
+    "44073": {
+      "road": "E 105TH ST",
+      "start": "FDR DR",
+      "finish": "FIRST AVE",
+      "route": [
+        "0340324_A",
+        "0340323_A",
+        "9000923_A",
+        "9000920_A",
+        "9000919_A",
+        "9000917_A",
+        "9000915_A",
+        "9000907_A",
+        "9000905_A",
+        "9000903_A",
+        "9000901_A",
+        "9000900_A",
+        "9000898_A",
+        "9000896_A",
+        "9000895_A",
+        "9000891_A"
+      ]
+    },
+    "41227": {
+      "road": "W BROADWAY",
+      "start": "VARICK ST",
+      "finish": "WARREN ST",
+      "route": [
+        "0262242_A",
+        "0262241_A",
+        "0031760_A",
+        "0031559_A",
+        "0031557_A",
+        "0326413_A",
+        "0326412_A",
+        "0023252_A"
+      ]
+    },
+    "41226": {
+      "road": "W 66TH ST",
+      "start": "CP WEST",
+      "finish": "AMSTERDAM AVE",
+      "route": [
+        "0037065_W",
+        "0164879_W",
+        "0164880_W",
+        "0164873_W",
+        "0330146_W",
+        "0330147_W"
+      ]
+    },
+    "41224": {
+      "road": "W 65TH ST",
+      "start": "AMSTERDAM AVE",
+      "finish": "CP WEST",
+      "route": [
+        "0330275_A",
+        "0330274_A",
+        "0164867_A",
+        "0034467_A",
+        "0037063_A"
+      ]
+    },
+    "45023": {
+      "road": "E 108TH ST",
+      "start": "5TH AVE",
+      "finish": "3RD AVE",
+      "route": [
+        "0037948_W",
+        "9000118_W",
+        "9000119_W",
+        "9000120_W",
+        "9000121_W",
+        "9000122_W",
+        "0166130_W",
+        "0166135_W",
+        "0166136_W",
+        "0038087_W"
+      ]
+    },
+    "44222": {
+      "road": "RIVERSIDE DR W",
+      "start": "RVRSDE DR@120T",
+      "finish": "RIVERSIDE DR E",
+      "route": [
+        "0307825_A",
+        "0311387_A",
+        "0311386_A",
+        "0311871_A",
+        "0311870_A",
+        "0306227_A",
+        "0306212_A",
+        "0115314_A",
+        "0038264_A",
+        "0038254_A"
+      ]
+    },
+    "45022": {
+      "road": "E 109TH ST",
+      "start": "5TH AVE",
+      "finish": "1ST AVE",
+      "route": [
+        "0068373_A",
+        "0038094_A",
+        "0038089_A",
+        "9006598_A",
+        "9006597_A",
+        "9006596_A",
+        "0166193_A",
+        "0166142_A",
+        "0166141_A",
+        "0301993_A",
+        "0301992_A",
+        "0301982_A"
+      ]
+    },
+    "45021": {
+      "road": "E 122ND ST",
+      "start": "MADISON AVE",
+      "finish": "2ND AVE",
+      "route": [
+        "0173007_W",
+        "0173008_W",
+        "0173005_W",
+        "9000160_W",
+        "9000161_W",
+        "9000162_W",
+        "0069176_W",
+        "0287463_W"
+      ]
+    },
+    "45016": {
+      "road": "W 143RD ST",
+      "start": "RIVERSIDE DR",
+      "finish": "CONVENT AVE",
+      "route": [
+        "0038802_W",
+        "0038794_W",
+        "0302440_W",
+        "0302442_W",
+        "0302443_W",
+        "0166513_W",
+        "0166467_W",
+        "0166468_W"
+      ]
+    },
+    "44217": {
+      "road": "PITT ST",
+      "start": "WILLIAMSBURG BR",
+      "finish": "E HOUSTON ST",
+      "route": [
+        "0033053_W",
+        "0331182_W",
+        "0331183_W",
+        "0164432_W",
+        "0276515_W",
+        "0331173_W",
+        "0331174_W",
+        "9000255_W",
+        "9000256_W",
+        "9000257_W",
+        "9000258_W",
+        "9000259_W",
+        "9000260_W",
+        "9000261_W",
+        "9000262_W",
+        "9000263_W",
+        "9000264_W",
+        "9000265_W",
+        "9000266_W",
+        "0164488_W"
+      ]
+    },
+    "45009": {
+      "road": "JUMEL PL",
+      "start": "W 167TH ST",
+      "finish": "EDGECOMBE AVE",
+      "route": [
+        "0070886_W",
+        "0070911_W"
+      ]
+    },
+    "44215": {
+      "road": "PINE ST",
+      "start": "WATER ST",
+      "finish": "BROADWAY",
+      "route": [
+        "0023297_A",
+        "0023181_A",
+        "0312916_A",
+        "0312915_A",
+        "0312907_A",
+        "0023193_A"
+      ]
+    },
+    "44213": {
+      "road": "PERRY ST",
+      "start": "WEST ST",
+      "finish": "GREENWICH AVE",
+      "route": [
+        "0314070_A",
+        "0314069_A",
+        "0314065_A",
+        "0031980_A",
+        "0031990_A",
+        "0032004_A",
+        "0314064_A",
+        "0314063_A",
+        "0314045_A",
+        "0032253_A",
+        "0032260_A",
+        "0032264_A"
+      ]
+    },
+    "45000": {
+      "road": "CARLISLE ST",
+      "start": "WASHINGTON ST",
+      "finish": "GREENWICH ST",
+      "route": [
+        "0023082_W"
+      ]
+    },
+    "44358": {
+      "road": "CEDAR ST",
+      "start": "PEARL ST",
+      "finish": "WILLIAM ST",
+      "route": [
+        "0325414_W",
+        "0325415_W"
+      ]
+    },
+    "44352": {
+      "road": "WILLIAM ST",
+      "start": "S WILLIAM ST",
+      "finish": "BEEKMAN ST",
+      "route": [
+        "0110871_W",
+        "0110872_W",
+        "0023172_W",
+        "0023173_W",
+        "0023180_W",
+        "0023184_W",
+        "0023215_W",
+        "0023336_W",
+        "0023339_W",
+        "0314533_W",
+        "0314539_W",
+        "0314540_W",
+        "0294075_W",
+        "0023348_W",
+        "0257526_W",
+        "0257527_W"
+      ]
+    },
+    "44348": {
+      "road": "WHITE ST",
+      "start": "LAFAYETTE ST",
+      "finish": "BAXTER ST",
+      "route": [
+        "0032304_A",
+        "0032075_A"
+      ]
+    },
+    "44346": {
+      "road": "WAVERLY PL",
+      "start": "MACDOUGAL ST",
+      "finish": "Christopher St",
+      "route": [
+        "0032435_W",
+        "0032422_W",
+        "0032417_W",
+        "0032235_W"
+      ]
+    },
+    "44345": {
+      "road": "WATTS ST",
+      "start": "WEST ST",
+      "finish": "CANAL ST",
+      "route": [
+        "0164136_A",
+        "0031632_A",
+        "0031644_A",
+        "0164150_A"
+      ]
+    },
+    "44344": {
+      "road": "WATER ST",
+      "start": "MONTGOMERY ST",
+      "finish": "JACKSON ST",
+      "route": [
+        "0024525_W",
+        "0024533_W",
+        "0024534_W",
+        "9005937_W",
+        "9005939_W",
+        "9005940_W",
+        "9005941_W",
+        "9005942_W",
+        "9005943_W",
+        "9005944_W",
+        "9005945_W",
+        "9005946_W",
+        "9005947_W",
+        "9009660_W",
+        "9009661_W",
+        "9005949_W",
+        "9005950_W",
+        "9005951_W",
+        "9005952_W",
+        "9005953_W",
+        "9005954_W",
+        "9005955_W",
+        "9005956_W",
+        "0215267_W",
+        "0215268_W"
+      ]
+    },
+    "44329": {
+      "road": "W BROADWAY",
+      "start": "WALKER ST",
+      "finish": "VARICK ST",
+      "route": [
+        "0031805_A",
+        "0031800_A",
+        "0031798_A",
+        "0031796_A",
+        "0031767_A"
+      ]
+    },
+    "44176": {
+      "road": "LEONARD ST",
+      "start": "HUDSON ST",
+      "finish": "WEST BROADWAY",
+      "route": [
+        "0262246_A"
+      ]
+    },
+    "44173": {
+      "road": "LAIGHT ST",
+      "start": "WEST ST",
+      "finish": "HUDSON ST",
+      "route": [
+        "0031607_W",
+        "0031604_W",
+        "0031596_W",
+        "0164126_W"
+      ]
+    },
+    "44170": {
+      "road": "JONES ST",
+      "start": "BLEECKER ST",
+      "finish": "W 4TH ST",
+      "route": [
+        "0032226_A"
+      ]
+    },
+    "44168": {
+      "road": "JAY ST",
+      "start": "GREENWICH ST",
+      "finish": "HUDSON ST",
+      "route": [
+        "0031545_A",
+        "0031552_A"
+      ]
+    },
+    "44162": {
+      "road": "HUBERT ST",
+      "start": "WEST ST",
+      "finish": "HUDSON ST",
+      "route": [
+        "0164124_A",
+        "0031594_A",
+        "0031602_A",
+        "0031605_A"
+      ]
+    },
+    "44313": {
+      "road": "W 82ND ST",
+      "start": "BROADWAY",
+      "finish": "CP WEST",
+      "route": [
+        "0165889_A",
+        "0165896_A",
+        "0314354_A",
+        "0314353_A",
+        "0314351_A",
+        "0037209_A",
+        "0037304_A"
+      ]
+    },
+    "44311": {
+      "road": "W 81ST ST",
+      "start": "WEST END AVE",
+      "finish": "BROADWAY",
+      "route": [
+        "0165887_W",
+        "0165888_W"
+      ]
+    },
+    "44160": {
+      "road": "HESTER ST",
+      "start": "ALLEN ST",
+      "finish": "ESSEX ST",
+      "route": [
+        "0032660_A",
+        "0032668_A",
+        "0024364_A"
+      ]
+    },
+    "44157": {
+      "road": "GROVE ST",
+      "start": "HUDSON ST",
+      "finish": "BLEECKER ST",
+      "route": [
+        "0031964_W",
+        "0031972_W",
+        "0031975_W"
+      ]
+    },
+    "44304": {
+      "road": "W 65TH ST",
+      "start": "WEST END AVE",
+      "finish": "AMSTERDAM AVE",
+      "route": [
+        "9002565_A",
+        "9002564_A",
+        "9002563_A",
+        "9002562_A",
+        "9002554_A"
+      ]
+    },
+    "44302": {
+      "road": "W 64TH ST",
+      "start": "WEST END AVE",
+      "finish": "AMSTERDAM AVE",
+      "route": [
+        "0164872_A",
+        "0164871_A"
+      ]
+    },
+    "44154": {
+      "road": "GREENE ST",
+      "start": "CANAL ST",
+      "finish": "W HOUSTON ST",
+      "route": [
+        "0032086_W",
+        "0032112_W",
+        "0325497_W",
+        "0325498_W",
+        "0032356_W",
+        "0164230_W"
+      ]
+    },
+    "44146": {
+      "road": "FRONT ST",
+      "start": "JOHN ST",
+      "finish": "OLD SLIP",
+      "route": [
+        "0023327_A",
+        "0023322_A",
+        "0105864_A",
+        "0105865_A",
+        "0023306_A",
+        "0023280_A",
+        "0023152_A"
+      ]
+    },
+    "44370": {
+      "road": "FRANKLIN ST",
+      "start": "GREENWICH ST",
+      "finish": "VARICK ST",
+      "route": [
+        "0031578_A",
+        "0031788_A"
+      ]
+    },
+    "44291": {
+      "road": "W 4TH ST",
+      "start": "BROADWAY",
+      "finish": "WASHINGTON SQ S",
+      "route": [
+        "0032568_A",
+        "0032572_A",
+        "0032583_A"
+      ]
+    },
+    "44287": {
+      "road": "W 3RD ST",
+      "start": "AV OF THE AMRC",
+      "finish": "LAGUARDIA PL",
+      "route": [
+        "0032400_W",
+        "0032413_W",
+        "0330431_W",
+        "0330432_W",
+        "0032404_W"
+      ]
+    },
+    "44140": {
+      "road": "ERICSSON PL",
+      "start": "HUDSON ST",
+      "finish": "VARICK ST",
+      "route": [
+        "0031792_A",
+        "0031793_A"
+      ]
+    },
+    "44135": {
+      "road": "E 9TH ST",
+      "start": "AVE D",
+      "finish": "AVE B",
+      "route": [
+        "9005804_A",
+        "9005803_A",
+        "9005802_A",
+        "0301937_A",
+        "0301936_A"
+      ]
+    },
+    "44279": {
+      "road": "W 27TH ST",
+      "start": "TENTH AVE",
+      "finish": "TWELFTH AVE",
+      "route": [
+        "0236992_W",
+        "0236993_W",
+        "0164560_W"
+      ]
+    },
+    "44131": {
+      "road": "E 8TH ST",
+      "start": "AVENUE B",
+      "finish": "AVENUE D",
+      "route": [
+        "0313148_W",
+        "0313149_W",
+        "0313189_W",
+        "0313191_W",
+        "0313253_W",
+        "0313254_W",
+        "0313252_W",
+        "9005799_W",
+        "9005800_W",
+        "9005801_W"
+      ]
+    },
+    "44129": {
+      "road": "E 84TH ST",
+      "start": "FIFTH AVE",
+      "finish": "MADISON AVE",
+      "route": [
+        "0037488_W"
+      ]
+    },
+    "44126": {
+      "road": "E 71ST ST",
+      "start": "FIRST AVE",
+      "finish": "YORK AVE",
+      "route": [
+        "0036664_A"
+      ]
+    },
+    "44123": {
+      "road": "E 66TH ST",
+      "start": "YORK AVE",
+      "finish": "FIRST AVE",
+      "route": [
+        "0036556_A"
+      ]
+    },
+    "44122": {
+      "road": "E 65TH ST",
+      "start": "FIRST AVE",
+      "finish": "YORK AVE",
+      "route": [
+        "0127623_W",
+        "0330768_W",
+        "0330769_W"
+      ]
+    },
+    "44267": {
+      "road": "W 150TH ST",
+      "start": "CONVENT AVE",
+      "finish": "ST NICHOLAS PL",
+      "route": [
+        "0070613_A",
+        "0070615_A"
+      ]
+    },
+    "44116": {
+      "road": "E 5TH ST",
+      "start": "Avenue B",
+      "finish": "Avenue A",
+      "route": [
+        "0033099_A"
+      ]
+    },
+    "44115": {
+      "road": "E 5TH ST",
+      "start": "FIRST AVE",
+      "finish": "BOWERY",
+      "route": [
+        "0032905_A",
+        "0310304_A"
+      ]
+    },
+    "44257": {
+      "road": "W 132ND ST",
+      "start": "MALCOLM X BLVD",
+      "finish": "FIFTH AVE",
+      "route": [
+        "0173040_A",
+        "0173099_A",
+        "0265038_A"
+      ]
+    },
+    "44109": {
+      "road": "E 45TH ST",
+      "start": "VANDERBILT AVE",
+      "finish": "FIFTH AVE",
+      "route": [
+        "0035814_A",
+        "0034197_A"
+      ]
+    },
+    "45033": {
+      "road": "E 103 ST",
+      "start": "PARK AVE",
+      "finish": "3RD AVE",
+      "route": [
+        "0037931_A",
+        "0166122_A",
+        "0166121_A",
+        "0152165_A"
+      ]
+    },
+    "45031": {
+      "road": "E 93 ST",
+      "start": "5TH AVE",
+      "finish": "1ST AVE",
+      "route": [
+        "0293775_A",
+        "0293780_A",
+        "0293779_A",
+        "0324529_A",
+        "0324528_A",
+        "0310804_A",
+        "0310803_A",
+        "0310901_A",
+        "0310903_A",
+        "0310902_A",
+        "0166082_A",
+        "0166081_A",
+        "0166074_A",
+        "0166073_A",
+        "0301905_A",
+        "0301904_A"
+      ]
+    },
+    "44094": {
+      "road": "E 28TH ST",
+      "start": "FIFTH AVE",
+      "finish": "SECOND AVE",
+      "route": [
+        "0033890_W",
+        "0164766_W",
+        "0164767_W",
+        "0164772_W",
+        "0164773_W",
+        "0033300_W",
+        "9003367_W",
+        "9003368_W",
+        "9003369_W",
+        "9003370_W",
+        "0215688_W",
+        "0215689_W"
+      ]
+    },
+    "45027": {
+      "road": "MOSCO ST",
+      "start": "MULBERRY ST",
+      "finish": "MOTT ST",
+      "route": [
+        "0023774_A"
+      ]
+    },
+    "44236": {
+      "road": "THOMAS ST",
+      "start": "HUDSON ST",
+      "finish": "BROADWAY",
+      "route": [
+        "0031780_W",
+        "0031772_W",
+        "0031770_W",
+        "0031759_W"
+      ]
+    },
+    "44232": {
+      "road": "STANTON ST",
+      "start": "BOWERY",
+      "finish": "CHRYSTIE ST",
+      "route": [
+        "0275218_W"
+      ]
+    },
+    "44086": {
+      "road": "E 19TH ST",
+      "start": "FIFTH AVE",
+      "finish": "FIRST AVE",
+      "route": [
+        "0310118_A",
+        "0310117_A",
+        "0310115_A",
+        "0127581_A",
+        "0127580_A",
+        "0032975_A",
+        "0032969_A",
+        "0164394_A",
+        "0164393_A",
+        "0164388_A",
+        "0164387_A",
+        "0032819_A"
+      ]
+    },
+    "44229": {
+      "road": "SPRUCE ST",
+      "start": "GOLD ST",
+      "finish": "PARK ROW",
+      "route": [
+        "0273589_W",
+        "0273590_W",
+        "0310159_W",
+        "0310165_W",
+        "0310166_W",
+        "0023389_W"
+      ]
+    },
+    "44084": {
+      "road": "E 17TH ST",
+      "start": "FIRST AVE",
+      "finish": "PARK AVE S",
+      "route": [
+        "0164505_A",
+        "0033138_A",
+        "0313020_A",
+        "0313019_A",
+        "0310058_A",
+        "0310057_A",
+        "0310049_A",
+        "0032972_A",
+        "0164384_A",
+        "0164383_A"
+      ]
+    },
+    "48083": {
+      "road": "E 11TH ST",
+      "start": "FIFTH AVE",
+      "finish": "BROADWAY",
+      "route": [
+        "0313998_A",
+        "0313997_A",
+        "0313995_A",
+        "0329703_A",
+        "0329702_A"
+      ]
+    },
+    "46129": {
+      "road": "W 38TH ST",
+      "start": "10TH AVE",
+      "finish": "8TH AVE",
+      "route": [
+        "0033681_A",
+        "0033691_A",
+        "0033694_A",
+        "0033696_A",
+        "0033824_A"
+      ]
+    },
+    "46051": {
+      "road": "W 54TH ST",
+      "start": "TWELFTH AVE",
+      "finish": "BROADWAY",
+      "route": [
+        "0164753_A",
+        "0342588_A",
+        "0342587_A",
+        "0342594_A",
+        "0342593_A",
+        "0033985_A",
+        "0034104_A",
+        "0034220_A"
+      ]
+    },
+    "46044": {
+      "road": "W 53RD ST",
+      "start": "ELEVENTH AVE",
+      "finish": "BROADWAY",
+      "route": [
+        "0257799_W",
+        "0257800_W",
+        "0034102_W",
+        "0033983_W",
+        "0346752_W",
+        "0346753_W",
+        "0346769_W",
+        "0346770_W"
+      ]
+    },
+    "46042": {
+      "road": "W 51ST ST",
+      "start": "TWELFTH AVE",
+      "finish": "BROADWAY",
+      "route": [
+        "0034092_W",
+        "0217954_W",
+        "0217955_W",
+        "0033977_W",
+        "0343344_W",
+        "0343345_W",
+        "0343336_W",
+        "0343337_W",
+        "0164734_W"
+      ]
+    },
+    "46039": {
+      "road": "W 46TH ST",
+      "start": "TWELFTH AVE",
+      "finish": "10TH AVE",
+      "route": [
+        "0251631_A",
+        "0251630_A",
+        "0343506_A",
+        "0343505_A",
+        "0343510_A",
+        "0343509_A"
+      ]
+    },
+    "46038": {
+      "road": "W 45TH ST",
+      "start": "10TH AVE",
+      "finish": "12TH AVE",
+      "route": [
+        "0324756_W",
+        "0343865_W",
+        "0343866_W",
+        "0343863_W",
+        "0343864_W",
+        "0164720_W"
+      ]
+    },
+    "46035": {
+      "road": "W 38TH ST",
+      "start": "11TH AVE",
+      "finish": "10TH AVE",
+      "route": [
+        "0276251_A",
+        "0276250_A",
+        "0338363_A",
+        "0338362_A",
+        "0276233_A"
+      ]
+    },
+    "45052": {
+      "road": "W 68 ST",
+      "start": "AMSTERDAM AVE",
+      "finish": "CENTRAL PARK WEST",
+      "route": [
+        "0164878_A",
+        "0164877_A",
+        "0164884_A",
+        "0164883_A",
+        "0294140_A",
+        "0294142_A",
+        "0294141_A"
+      ]
+    },
+    "45039": {
+      "road": "BENNETT AVE",
+      "start": "W 181ST ST",
+      "finish": "BROADWAY",
+      "route": [
+        "0111248_A",
+        "0111247_A",
+        "0072447_A",
+        "0072445_A",
+        "0072442_A",
+        "0294350_A",
+        "0294349_A",
+        "0310237_A",
+        "0310236_A",
+        "0301955_A",
+        "0301954_A",
+        "0071137_A",
+        "0314536_A",
+        "0314535_A",
+        "0314531_A"
+      ]
+    },
+    "45038": {
+      "road": "W 82ND ST",
+      "start": "RIVERSIDE DR",
+      "finish": "BROADWAY",
+      "route": [
+        "0034549_A",
+        "0313037_A",
+        "0313039_A"
+      ]
+    },
+    "44145": {
+      "road": "FRANKLIN ST",
+      "start": "VARICK ST",
+      "finish": "LAFAYETTE ST",
+      "route": [
+        "0110642_A",
+        "0110641_A",
+        "0031777_A",
+        "0032049_A",
+        "0032053_A",
+        "0032060_A",
+        "0288514_A",
+        "0288513_A"
+      ]
+    },
+    "41297": {
+      "road": "W 19TH ST",
+      "start": "ELEVENTH AVE",
+      "finish": "TENTH AVE",
+      "route": [
+        "0236937_A",
+        "0236936_A"
+      ]
+    },
+    "42204": {
+      "road": "W 21ST ST",
+      "start": "ELEVENTH AVE",
+      "finish": "TENTH AVE",
+      "route": [
+        "0236952_A",
+        "0236951_A"
+      ]
+    },
+    "44367": {
+      "road": "LEROY ST",
+      "start": "7TH AVE S",
+      "finish": "BLEECKER ST",
+      "route": [
+        "0032166_A",
+        "0032184_A"
+      ]
+    },
+    "46433": {
+      "road": "W 68th St",
+      "start": "Riverside Blvd",
+      "finish": "Freedom Pl",
+      "route": [
+        "0345548_A",
+        "0345550_A",
+        "0345549_A",
+        "0195633_A"
+      ]
+    }
+  },
+  "frozen_published_coordinate_sites": [
+    {
+      "station": 41102,
+      "direction": 1,
+      "original_link_id": "0033854_W"
+    },
+    {
+      "station": 41112,
+      "direction": 1,
+      "original_link_id": "0032777_W"
+    },
+    {
+      "station": 41128,
+      "direction": 1,
+      "original_link_id": "0032481_W"
+    },
+    {
+      "station": 41160,
+      "direction": 3,
+      "original_link_id": "0173079_W"
+    },
+    {
+      "station": 41161,
+      "direction": 3,
+      "original_link_id": "0069288_W"
+    },
+    {
+      "station": 41163,
+      "direction": 3,
+      "original_link_id": "0219690_W"
+    },
+    {
+      "station": 41172,
+      "direction": 3,
+      "original_link_id": "0221034_W"
+    },
+    {
+      "station": 41173,
+      "direction": 7,
+      "original_link_id": "0036405_A"
+    },
+    {
+      "station": 41208,
+      "direction": 3,
+      "original_link_id": "0038636_A"
+    },
+    {
+      "station": 41214,
+      "direction": 3,
+      "original_link_id": "0072875_A"
+    },
+    {
+      "station": 41215,
+      "direction": 1,
+      "original_link_id": "0072744_W"
+    },
+    {
+      "station": 42016,
+      "direction": 1,
+      "original_link_id": "0038780_W"
+    },
+    {
+      "station": 42028,
+      "direction": 3,
+      "original_link_id": "0034089_A"
+    },
+    {
+      "station": 42038,
+      "direction": 7,
+      "original_link_id": "0033117_A"
+    },
+    {
+      "station": 42049,
+      "direction": 7,
+      "original_link_id": "0032458_W"
+    },
+    {
+      "station": 42058,
+      "direction": 3,
+      "original_link_id": "0023970_W"
+    },
+    {
+      "station": 44080,
+      "direction": 3,
+      "original_link_id": "0034618_W"
+    },
+    {
+      "station": 44109,
+      "direction": 7,
+      "original_link_id": "0034197_A"
+    },
+    {
+      "station": 44115,
+      "direction": 7,
+      "original_link_id": "0310304_A"
+    },
+    {
+      "station": 44149,
+      "direction": 1,
+      "original_link_id": "0110877_W"
+    },
+    {
+      "station": 44158,
+      "direction": 3,
+      "original_link_id": "0164122_A"
+    },
+    {
+      "station": 44248,
+      "direction": 3,
+      "original_link_id": "0330367_A"
+    },
+    {
+      "station": 44347,
+      "direction": 3,
+      "original_link_id": "0032599_A"
+    },
+    {
+      "station": 46101,
+      "direction": 3,
+      "original_link_id": "0310173_A"
+    }
+  ]
+}

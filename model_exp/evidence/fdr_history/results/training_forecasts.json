@@ -1,0 +1,91 @@
+{
+  "protocol_sha256": "ed882a29e892e6b5dc838c95389b1f9aa4e15546e033e34abb5af339ac44691c",
+  "frozen_chain_sha256": "0ff0fd434887a692c44f00945fafbdd6f0044cbdfc11eba08b06376537feb4e6",
+  "training_files": {
+    "2024-10-02_night": "6d1dfcd282314d11fd27e6e0586e7976c0d7ca140cda1c49da38c3617c3ef0df",
+    "2024-10-02_am": "0d3b22286ba28f3d04435ae6a415f737fed1051f6b47b75858e7e4f35a24171c",
+    "2024-10-16_night": "37d61ce271dd57f7b5bb0594133daf75577f52576df5a71c969fb3ad129bf753",
+    "2024-10-16_am": "2ba95c9118d8644c95e25a2425e79c362bc3fa60a12ee7e98d9a7a1097d2f03d"
+  },
+  "forecast": [
+    {
+      "link_id": "4616328",
+      "quality_rule": "status0_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 7.965698653198654
+    },
+    {
+      "link_id": "4616328",
+      "quality_rule": "all_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 7.955010893246188
+    },
+    {
+      "link_id": "4616329",
+      "quality_rule": "status0_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 5.479755892255892
+    },
+    {
+      "link_id": "4616329",
+      "quality_rule": "all_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 5.468600217864924
+    },
+    {
+      "link_id": "4616332",
+      "quality_rule": "status0_positive",
+      "eligible_calibration_days": 1,
+      "dates": [
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": null
+    },
+    {
+      "link_id": "4616332",
+      "quality_rule": "all_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 5.104331501831502
+    },
+    {
+      "link_id": "4616333",
+      "quality_rule": "status0_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 4.657234931009441
+    },
+    {
+      "link_id": "4616333",
+      "quality_rule": "all_positive",
+      "eligible_calibration_days": 2,
+      "dates": [
+        "2024-10-02",
+        "2024-10-16"
+      ],
+      "predicted_am_minutes": 4.613154761904762
+    }
+  ]
+}

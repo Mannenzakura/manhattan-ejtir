@@ -1,0 +1,1 @@
+The native NYC LION 24D, national Census Gazetteer and statewide NY/NJ WAC releases are recorded with official URLs, full-byte hashes and observed download receipts. Compact road controls and every workplace row required by the ninety-zone model and its New York County comparison are carried for offline use. The complete NYSDOT AADT GDB and JRC 100 m tile are carried directly.

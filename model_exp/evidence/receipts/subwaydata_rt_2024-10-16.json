@@ -1,0 +1,9 @@
+{
+  "url": "https://subwaydata.nyc/data/subwaydatanyc_2024-10-16_csv.tar.xz",
+  "final_url": "https://data.subwaydata.nyc/2024-10/subwaydatanyc_2024-10-16_csv_a22340065b16.tar.xz",
+  "sha256": "a22340065b163933cdb54b59bc6c231540bf295c0dfbe280122d5ec83cf9befb",
+  "bytes": 1436444,
+  "http_status": 200,
+  "fetched_utc": "2026-11-28T06:26:03.823329+00:00",
+  "content_type": "binary/octet-stream"
+}

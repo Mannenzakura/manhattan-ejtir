@@ -1,0 +1,19 @@
+{
+  "source": "nycdot_atr_2015_24_am_sites",
+  "url": "https://data.cityofnewyork.us/resource/7ym2-wayt.csv?%24select=yr%2Cm%2Cd%2Csegmentid%2Cdirection%2Crequestid%2Cstreet%2Cfromst%2Ctost%2Cwktgeom%2Ccount%28%2A%29+as+n%2Ccount%28distinct+%28hh%2A60%2Bmm%29%29+as+n_clock%2Csum%28vol%29+as+total%2Cmin%28vol%29+as+mn%2Ccount%28vol%29+as+n_vol&%24where=boro%3D%27Manhattan%27+AND+yr+between+2015+and+2024+AND+hh+between+7+and+9+AND+mm+in+%280%2C15%2C30%2C45%29&%24group=yr%2Cm%2Cd%2Csegmentid%2Cdirection%2Crequestid%2Cstreet%2Cfromst%2Ctost%2Cwktgeom&%24order=yr%2Cm%2Cd%2Csegmentid%2Cdirection%2Crequestid%2Cstreet%2Cfromst%2Ctost%2Cwktgeom&%24limit=50000",
+  "receipts": [
+    {
+      "utc": "2026-11-28T15:58:35.886575+00:00",
+      "status": 200,
+      "sha256": "cb6ace60bd614d5eb67d229bc5b1961685755612febc5637362404b069ef3724",
+      "bytes": 297945
+    },
+    {
+      "utc": "2026-11-28T15:58:38.621037+00:00",
+      "status": 200,
+      "sha256": "cb6ace60bd614d5eb67d229bc5b1961685755612febc5637362404b069ef3724",
+      "bytes": 297945
+    }
+  ],
+  "rows": 1797
+}

@@ -1,0 +1,29 @@
+{
+  "protocol": "Source is the other tunnel's same-direction October pooled counts; no clock shift, all test days separately normalized. MAE is mean of four absolute probability differences in percentage points; equal direction weights after mean over each direction's complete days.",
+  "october_dates_excluded": [
+    14
+  ],
+  "november_dates_excluded": [
+    5,
+    11,
+    28,
+    29
+  ],
+  "eligible_october_directions": 88,
+  "eligible_november_directions": 68,
+  "used_october_directions": 61,
+  "used_november_directions": 50,
+  "test_calendar_dates": 17,
+  "mean_daily_error_balanced_directions_pp": {
+    "frozen_OD": 9.842867408660512,
+    "half_history": 4.844804031820784,
+    "other_tunnel_history": 2.070009930968954
+  },
+  "days_beating_same_day_frozen": {
+    "half_history": 50,
+    "other_tunnel_history": 50
+  },
+  "hash_october": "af13420eeab46ba5c0b628fbaa47c13091fbe66c1b5bfbaa1094057fb2dcde05",
+  "hash_november": "c564bb4b3f24704875b7e88e437d955d8878461097ffd25966bf6fc1c37b26e5",
+  "hash_model_input": "f8fdbea42db0f145081d51fda188b4a1bc71121a65c1812074c47c4a2c23f00d"
+}

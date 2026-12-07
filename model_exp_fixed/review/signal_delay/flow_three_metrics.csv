@@ -1,0 +1,7 @@
+cohort,model,n,normalised_mae,geh_share_below_5,spearman_rank_correlation
+ATR_ten_directions,neutral,10,0.8622784576554637,0.0,0.5583242384172624
+ATR_ten_directions,fitted,10,0.7771668893570235,0.0,0.5092407888860745
+ten_physical_sites,neutral,10,0.7347724898404064,0.0,0.7598819296000807
+ten_physical_sites,fitted,10,0.6781053224423556,0.0,0.7841981513472833
+twelve_directions_ten_sites,neutral,12,0.7528634142956518,0.0,0.6972003870519587
+twelve_directions_ten_sites,fitted,12,0.7001648722776218,0.0,0.6972003870519587

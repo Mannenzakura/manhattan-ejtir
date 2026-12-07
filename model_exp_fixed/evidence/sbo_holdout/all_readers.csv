@@ -1,0 +1,75 @@
+date,reader_sid,street,source_length_m,source_geometry_vertices,matches,link_id,geometry_result,detector_windows,hours_with_coverage,tag_traversals,source_to_from_node_m,source_to_to_node_m,centerline_max_m,length_difference_fraction,observed_window_median_time_mean_s,modeled_am_time_s,observed_speed_kph,modeled_am_speed_kph
+2024-12-04,2012,49th Street - Westbound - Lexington Ave to Madison Ave,309.058,3,0,,no single-link match,10,"7,8,9",106,,,,,,,,
+2024-12-04,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,155.073,3,1,9552,one matched link; insufficient time support,0,,0,9.095,11.4696,10.5354,0.02968,,,,
+2024-12-04,3013,57th Street - Westbound - Lexington Ave to Madison Ave,311.247,3,0,,no single-link match,11,"7,8,9",109,,,,,,,,
+2024-12-04,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,152.717,2,1,2672,qualifies,11,"7,8,9",169,2.6806,0.8732,2.6806,0.01381,58.0,26.5448007,9.478985710344828,20.997467891599893
+2024-12-04,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,153.244,2,1,9551,one matched link; insufficient time support,0,,0,9.5362,9.0323,9.0319,0.0181,,,,
+2024-12-04,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,214.409,2,1,9591,qualifies,8,"7,8,9",52,13.254,9.5175,10.4948,0.03943,44.875,30.89325,17.20046001559889,24.0
+2024-12-04,12015,49th Street - Westbound - Madison Ave to 5th Ave,156.0,2,1,2574,qualifies,11,"7,8,9",64,0.5112,0.4637,0.3493,0.0036,34.2727273,26.6465143,16.386174124137934,21.0
+2024-12-04,13003,57th Street - Eastbound - Madison Ave to Lexington Ave,309.972,3,0,,no single-link match,0,,0,,,,,,,,
+2024-12-04,13016,57th Street - Eastbound - 5th Ave to Madison Ave,155.253,3,1,2695,qualifies,11,"7,8,9",146,9.5795,9.6315,9.6078,0.0006,32.8636364,26.5988571,17.006959747717847,21.0
+2024-12-04,15018,49th Street - Westbound - 5th Ave to 6th Ave,311.259,2,0,,no single-link match,10,"7,8,9",81,,,,,,,,
+2024-12-04,16013,57th Street - Westbound - Madison Ave to 5th Ave,155.262,3,1,2694,qualifies,11,"7,8,9",94,9.0666,9.111,9.094,0.00066,31.6363636,26.5988571,17.66775302068966,21.0
+2024-12-04,16019,57th Street - Westbound - 5th Ave to 6th Ave,311.24,2,1,2693,one matched link; insufficient time support,0,,0,9.111,9.3614,9.338,0.00087,,,,
+2024-12-04,18037,49th Street - Westbound - 6th Ave to 7th Ave,276.109,2,1,2266,qualifies,11,"7,8,9",219,0.366,2.8976,0.366,0.00785,84.3181818,37.9305692,11.788596624905662,26.0
+2024-12-04,19016,57th Street - Eastbound - 6th Ave to 5th Ave,311.975,2,1,2692,one matched link; insufficient time support,0,,0,9.7704,9.5795,9.7463,0.00148,,,,
+2024-12-04,19056,57th Street - Westbound - 6th Ave to 7th Ave,273.884,2,0,,no single-link match,0,,0,,,,,,,,
+2024-12-04,37038,49th Street - Westbound - 7th Ave to 8th Ave,269.87,2,0,,no single-link match,10,"7,8,9",140,,,,,,,,
+2024-12-04,38039,49th Street - Westbound - 8th Ave to 9th Ave,277.917,2,0,,no single-link match,10,"7,8,9",149,,,,,,,,
+2024-12-04,39085,49th Street - Westbound - 9th Ave to 10th Ave,273.887,2,1,2093,qualifies,11,"7,8,9",101,0.3325,0.6177,0.3322,0.00066,95.4090909,36.4941333,10.334380644497383,26.999999999999996
+2024-12-04,40046,49th Street - Westbound - 1st Ave to 2nd Ave,227.039,2,1,18246,one matched link; insufficient time support,0,,0,3.7792,0.1759,0.1332,0.01554,,,,
+2024-12-04,41203,57th St - westbound - 1 Ave to QBB UL Entrance,150.09,2,1,2857,one matched link; insufficient time support,0,,0,3.1181,4.782,4.782,0.01544,,,,
+2024-12-04,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,215.158,2,1,2736,one matched link; insufficient time support,0,,0,0.1759,1.5019,1.5019,0.0045,,,,
+2024-12-04,52054,57th Street - Westbound - Broadway to 8th Ave,91.538,2,0,,no single-link match,10,"7,8,9",110,,,,,,,,
+2024-12-04,52056,57th Street - Eastbound - Broadway to 7th Ave,175.568,2,1,2297,qualifies,11,"7,8,9",117,9.6581,9.5772,9.5771,0.00307,18.2727273,28.6409455,34.58948647164179,22.0
+2024-12-04,54052,57th Street - Eastbound - 8th Ave to Broadway,99.048,2,0,,no single-link match,9,"7,8,9",65,,,,,,,,
+2024-12-04,54058,57th Street - Westbound - 8th Ave to 9th Ave,275.152,2,1,2203,qualifies,11,"7,8,9",94,9.5733,9.9934,9.932,0.00297,88.8181818,42.9392348,11.15253154390993,22.999999996546247
+2024-12-04,55006,57th Street - Westbound - 2nd Ave to 3rd Ave,214.21,2,1,9590,one matched link; insufficient time support,1,8,4,9.1876,12.8255,9.5096,0.03854,,,,
+2024-12-04,55203,57th St - eastbound - 2 Ave to QBB UL Entrance,74.56,2,1,2813,qualifies,11,"7,8,9",146,5.3261,2.1664,5.3261,0.02329,8.5454545,6.86673,31.41045712340426,40.0
+2024-12-04,56019,57th Street - Eastbound - 7th Ave to 6th Ave,273.345,2,0,,no single-link match,0,,0,,,,,,,,
+2024-12-04,56052,57th Street - Westbound - 7th Ave to Broadway,182.341,2,1,2298,qualifies,11,"7,8,9",169,9.5916,12.8446,9.6145,0.0401,51.7272727,28.6409455,12.690129979613358,22.0
+2024-12-04,58054,57th Street - Eastbound - 9th Ave to 8th Ave,271.324,2,1,2202,qualifies,8,"7,8,9",41,11.0933,10.1009,11.0932,0.01109,63.4375,42.9392348,15.39729241536946,23.0
+2024-12-04,58077,57th Street - Westbound - 9th Ave (Columbus Ave) to 10th Ave (Amsterdam Ave),274.808,2,1,2206,one matched link; insufficient time support,3,"7,8,9",9,9.8277,8.2458,9.7775,0.00128,,,,
+2024-12-04,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),273.872,2,1,2205,qualifies,10,"7,8,9",79,9.4646,9.7138,9.7115,0.00213,172.9,42.9583304,5.70236551995373,23.0
+2024-12-04,77081,57th Street - Westbound - 10th Ave (Amsterdam Ave) to 11th Ave,274.411,2,0,,no single-link match,5,"7,8,9",19,,,,,,,,
+2024-12-04,81077,57th Street - Eastbound - 11th Ave to 10th Ave (Amsterdam Ave),274.603,2,0,,no single-link match,1,9,5,,,,,,,,
+2024-12-04,85116,49th Street - Westbound - 10th Ave to 11th Ave,275.356,2,0,,no single-link match,10,"7,8,9",111,,,,,,,,
+2024-12-04,203041,57th St - eastbound - QBB UL Entrance to 1 Ave,147.109,2,1,2858,qualifies,6,"7,8,9",23,9.4661,9.5854,9.5293,0.03602,15.4166667,26.1269143,34.35186286702703,21.0
+2024-12-04,203055,57th St - westbound - QBB UL Entrance to 2 Ave,73.021,2,1,2812,qualifies,9,"7,8,9",52,5.059,4.5348,5.059,0.04486,309.9444444,15.2594,0.8481370591145369,18.0
+2024-12-11,2012,49th Street - Westbound - Lexington Ave to Madison Ave,309.058,3,0,,no single-link match,10,"7,8,9",100,,,,,,,,
+2024-12-11,3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,155.073,3,1,9552,one matched link; insufficient time support,4,"7,8,9",22,9.095,11.4696,10.5354,0.02968,,,,
+2024-12-11,3013,57th Street - Westbound - Lexington Ave to Madison Ave,311.247,3,0,,no single-link match,11,"7,8,9",122,,,,,,,,
+2024-12-11,5002,49th Street - Westbound - 3rd Ave to Lexington Ave,152.717,2,1,2672,qualifies,11,"7,8,9",180,2.6806,0.8732,2.6806,0.01381,59.3181818,26.5448007,9.268341583448276,20.997467891599893
+2024-12-11,6003,57th Street - Westbound - 3rd Ave to Lexington Ave,153.244,2,1,9551,one matched link; insufficient time support,0,,0,9.5362,9.0323,9.0319,0.0181,,,,
+2024-12-11,6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,214.409,2,1,9591,qualifies,6,"7,8,9",33,13.254,9.5175,10.4948,0.03943,31.8333333,30.89325,24.24724533612566,24.0
+2024-12-11,12015,49th Street - Westbound - Madison Ave to 5th Ave,156.0,2,1,2574,qualifies,9,"7,8,9",55,0.5112,0.4637,0.3493,0.0036,28.5555556,26.6465143,19.666886736186772,21.0
+2024-12-11,13003,57th Street - Eastbound - Madison Ave to Lexington Ave,309.972,3,0,,no single-link match,2,"7,9",7,,,,,,,,
+2024-12-11,13016,57th Street - Eastbound - 5th Ave to Madison Ave,155.253,3,1,2695,qualifies,11,"7,8,9",162,9.5795,9.6315,9.6078,0.0006,31.1363636,26.5988571,17.95041152934307,21.0
+2024-12-11,15018,49th Street - Westbound - 5th Ave to 6th Ave,311.259,2,0,,no single-link match,11,"7,8,9",96,,,,,,,,
+2024-12-11,16013,57th Street - Westbound - Madison Ave to 5th Ave,155.262,3,1,2694,qualifies,9,"7,8,9",64,9.0666,9.111,9.094,0.00066,28.1666667,26.5988571,19.844146480473377,21.0
+2024-12-11,16019,57th Street - Westbound - 5th Ave to 6th Ave,311.24,2,1,2693,qualifies,11,"7,8,9",162,9.111,9.3614,9.338,0.00087,68.2272727,46.7268,16.42254602318454,24.0
+2024-12-11,18037,49th Street - Westbound - 6th Ave to 7th Ave,276.109,2,1,2266,qualifies,11,"7,8,9",151,0.366,2.8976,0.366,0.00785,91.9545455,37.9305692,10.80961282214533,26.0
+2024-12-11,19016,57th Street - Eastbound - 6th Ave to 5th Ave,311.975,2,1,2692,qualifies,10,"7,8,9",173,9.7704,9.5795,9.7463,0.00148,28.35,41.5349333,39.615871999999996,27.0
+2024-12-11,19056,57th Street - Westbound - 6th Ave to 7th Ave,273.884,2,0,,no single-link match,11,"7,8,9",268,,,,,,,,
+2024-12-11,37038,49th Street - Westbound - 7th Ave to 8th Ave,269.87,2,0,,no single-link match,11,"7,8,9",145,,,,,,,,
+2024-12-11,38039,49th Street - Westbound - 8th Ave to 9th Ave,277.917,2,0,,no single-link match,11,"7,8,9",143,,,,,,,,
+2024-12-11,39085,49th Street - Westbound - 9th Ave to 10th Ave,273.887,2,1,2093,qualifies,10,"7,8,9",76,0.3325,0.6177,0.3322,0.00066,31.8,36.4941333,31.0060963018868,26.999999999999996
+2024-12-11,40046,49th Street - Westbound - 1st Ave to 2nd Ave,227.039,2,1,18246,one matched link; insufficient time support,0,,0,3.7792,0.1759,0.1332,0.01554,,,,
+2024-12-11,41203,57th St - westbound - 1 Ave to QBB UL Entrance,150.09,2,1,2857,one matched link; insufficient time support,1,7,3,3.1181,4.782,4.782,0.01544,,,,
+2024-12-11,46005,49th Street - Westbound - 2nd Ave to 3rd Ave,215.158,2,1,2736,one matched link; insufficient time support,0,,0,0.1759,1.5019,1.5019,0.0045,,,,
+2024-12-11,52054,57th Street - Westbound - Broadway to 8th Ave,91.538,2,0,,no single-link match,11,"7,8,9",143,,,,,,,,
+2024-12-11,52056,57th Street - Eastbound - Broadway to 7th Ave,175.568,2,1,2297,qualifies,10,"7,8,9",112,9.6581,9.5772,9.5771,0.00307,18.45,28.6409455,34.25714107317073,22.0
+2024-12-11,54052,57th Street - Eastbound - 8th Ave to Broadway,99.048,2,0,,no single-link match,10,"7,8,9",61,,,,,,,,
+2024-12-11,54058,57th Street - Westbound - 8th Ave to 9th Ave,275.152,2,1,2203,qualifies,11,"7,8,9",93,9.5733,9.9934,9.932,0.00297,43.8181818,42.9392348,22.60585750705394,22.999999996546247
+2024-12-11,55006,57th Street - Westbound - 2nd Ave to 3rd Ave,214.21,2,1,9590,one matched link; insufficient time support,0,,0,9.1876,12.8255,9.5096,0.03854,,,,
+2024-12-11,55203,57th St - eastbound - 2 Ave to QBB UL Entrance,74.56,2,1,2813,qualifies,11,"7,8,9",145,5.3261,2.1664,5.3261,0.02329,8.7727273,6.86673,30.59671471088083,40.0
+2024-12-11,56019,57th Street - Eastbound - 7th Ave to 6th Ave,273.345,2,0,,no single-link match,10,"7,8,9",148,,,,,,,,
+2024-12-11,56052,57th Street - Westbound - 7th Ave to Broadway,182.341,2,1,2298,qualifies,11,"7,8,9",189,9.5916,12.8446,9.6145,0.0401,50.5909091,28.6409455,12.97517333045822,22.0
+2024-12-11,58054,57th Street - Eastbound - 9th Ave to 8th Ave,271.324,2,1,2202,qualifies,8,"7,8,9",38,11.0933,10.1009,11.0932,0.01109,31.875,42.9392348,30.643630983529413,23.0
+2024-12-11,58077,57th Street - Westbound - 9th Ave (Columbus Ave) to 10th Ave (Amsterdam Ave),274.808,2,1,2206,one matched link; insufficient time support,3,"7,8,9",10,9.8277,8.2458,9.7775,0.00128,,,,
+2024-12-11,77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),273.872,2,1,2205,qualifies,10,"7,8,9",80,9.4646,9.7138,9.7115,0.00213,115.6,42.9583304,8.528884069204151,23.0
+2024-12-11,77081,57th Street - Westbound - 10th Ave (Amsterdam Ave) to 11th Ave,274.411,2,0,,no single-link match,8,"7,8,9",43,,,,,,,,
+2024-12-11,81077,57th Street - Eastbound - 11th Ave to 10th Ave (Amsterdam Ave),274.603,2,0,,no single-link match,3,"7,8",12,,,,,,,,
+2024-12-11,85116,49th Street - Westbound - 10th Ave to 11th Ave,275.356,2,0,,no single-link match,8,"7,8,9",89,,,,,,,,
+2024-12-11,203041,57th St - eastbound - QBB UL Entrance to 1 Ave,147.109,2,1,2858,one matched link; insufficient time support,5,"7,8",21,9.4661,9.5854,9.5293,0.03602,,,,
+2024-12-11,203055,57th St - westbound - QBB UL Entrance to 2 Ave,73.021,2,1,2812,qualifies,6,"7,8,9",31,5.059,4.5348,5.059,0.04486,386.5,15.2594,0.6801432589909445,18.0

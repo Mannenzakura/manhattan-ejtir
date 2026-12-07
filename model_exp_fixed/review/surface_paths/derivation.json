@@ -1,0 +1,10 @@
+{
+  "lion_sha": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+  "eligible_unique": 1164,
+  "endpoint_exclusions": {},
+  "max_accepted_endpoint_offset_m": 0.0001274789582199464,
+  "path_segments": 1067,
+  "walk_segments": 1066,
+  "bike_segments": 5,
+  "walkable_bridges": 13
+}

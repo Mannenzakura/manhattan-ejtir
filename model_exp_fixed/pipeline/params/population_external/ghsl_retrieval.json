@@ -1,0 +1,15 @@
+{
+  "source_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C12.zip",
+  "archive_filename": "GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C12.zip",
+  "archive_sha256": "a9094b758b38b041783cc913b80e145dc76b53049075e4975ba51287bb3f4577",
+  "archive_bytes": 66297215,
+  "crop_pixel_window_col_row_width_height": [
+    7948,
+    1116,
+    214,
+    235
+  ],
+  "crop_sha256": "86d710709a4fbe5444a7171ca33391c63a622a2f70f3ea297843333a846eb088",
+  "crop_bytes": 155980,
+  "crop_identical_to_original_grid_window": true
+}

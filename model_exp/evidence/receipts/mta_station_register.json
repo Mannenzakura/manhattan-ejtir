@@ -1,0 +1,7 @@
+{
+  "url": "https://data.ny.gov/resource/39hk-dx4f.csv?%24select=gtfs_stop_id%2Cstop_name%2Cstation_id%2Ccomplex_id%2Cborough%2Cgtfs_latitude%2Cgtfs_longitude&%24order=gtfs_stop_id&%24limit=5000",
+  "checksum": "186746f1ad7fb4f89502243c38e9fe15cd871a4b29d52348424e35773abe70f8",
+  "bytes": 30556,
+  "fetched_utc": "2026-11-28T05:48:11.857979+00:00",
+  "http_status": 200
+}

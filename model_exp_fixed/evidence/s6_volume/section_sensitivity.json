@@ -1,0 +1,35 @@
+{
+  "2024_published_all_b2": {
+    "macro_observed_entities": 2681,
+    "independent_state_sections": 288,
+    "oneway_entities": 801,
+    "twoway_entities": 1880,
+    "rank_external_attribute_vs_AM": 0.61548218,
+    "one_per_section_midpoint_rank": 0.53086646,
+    "equal_section_length_weighted_mean_rank": 0.57154419,
+    "mass_share": 0.28152151,
+    "modeled_zero": 905
+  },
+  "2024_actual_only_ae_A": {
+    "macro_observed_entities": 1065,
+    "independent_state_sections": 87,
+    "oneway_entities": 275,
+    "twoway_entities": 790,
+    "rank_external_attribute_vs_AM": 0.7699044,
+    "one_per_section_midpoint_rank": 0.65346353,
+    "equal_section_length_weighted_mean_rank": 0.6506716,
+    "mass_share": 0.17620427,
+    "modeled_zero": 351
+  },
+  "2024_oneway_only": {
+    "macro_observed_entities": 801,
+    "independent_state_sections": 126,
+    "oneway_entities": 801,
+    "twoway_entities": 0,
+    "rank_external_attribute_vs_AM": 0.64064575,
+    "one_per_section_midpoint_rank": 0.38162559,
+    "equal_section_length_weighted_mean_rank": 0.44716376,
+    "mass_share": 0.06107971,
+    "modeled_zero": 284
+  }
+}

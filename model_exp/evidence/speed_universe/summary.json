@@ -1,0 +1,63 @@
+{
+  "source_rows": 138060,
+  "raw_reader_days": 900,
+  "eligible_link_days": 120,
+  "qualifying_unique_links": 33,
+  "stable_link_days": 120,
+  "excluded_reader_identity_changes": [],
+  "covered_hours": "07:00 to 10:00, New York local",
+  "day_coverage": {
+    "1": 5,
+    "2": 3,
+    "3": 6,
+    "4": 4,
+    "5": 15
+  },
+  "sensitivity": [
+    {
+      "min_days": 1,
+      "links": 33,
+      "observed_mean_kph": 17.787987365457198,
+      "bias_kph": 5.514809492979727,
+      "mae_kph": 8.663921259777092,
+      "normalised_mae": 0.48706585415063364,
+      "model_faster": 27
+    },
+    {
+      "min_days": 2,
+      "links": 28,
+      "observed_mean_kph": 19.664933410812036,
+      "bias_kph": 3.9419442591111222,
+      "mae_kph": 7.653397412836588,
+      "normalised_mae": 0.3891901006198501,
+      "model_faster": 22
+    },
+    {
+      "min_days": 3,
+      "links": 25,
+      "observed_mean_kph": 19.546507054810164,
+      "bias_kph": 3.973326008258456,
+      "mae_kph": 7.4747284267279035,
+      "normalised_mae": 0.3824073736431831,
+      "model_faster": 20
+    },
+    {
+      "min_days": 4,
+      "links": 19,
+      "observed_mean_kph": 18.896224990334133,
+      "bias_kph": 5.366797627457369,
+      "mae_kph": 8.66485614508924,
+      "normalised_mae": 0.45854958593695405,
+      "model_faster": 16
+    },
+    {
+      "min_days": 5,
+      "links": 15,
+      "observed_mean_kph": 21.10838169164082,
+      "bias_kph": 3.6916157647884225,
+      "mae_kph": 7.869156553788794,
+      "normalised_mae": 0.3727977193488536,
+      "model_faster": 12
+    }
+  ]
+}

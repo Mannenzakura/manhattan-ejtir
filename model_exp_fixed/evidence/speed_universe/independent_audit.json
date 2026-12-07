@@ -1,0 +1,14 @@
+{
+  "full_source_rows": 138060,
+  "previously_acquired_raw_rows_identical_by_date": {
+    "2024-10-02": 9180,
+    "2024-10-09": 27540,
+    "2024-10-16": 9240,
+    "2024-11-06": 5661,
+    "2024-11-13": 5698
+  },
+  "old_october_9_links_exactly_reproduced": 27,
+  "raw_independent_link_day_speed_recalculations": 120,
+  "independent_unique_link_harmonic_means": 33,
+  "max_allowed_numerical_error_kmh": 1e-10
+}

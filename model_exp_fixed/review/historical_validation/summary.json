@@ -1,0 +1,70 @@
+{
+  "survey_rows": 88188,
+  "mapped_hhs": 2938,
+  "nonempty_tract_codes": 4453,
+  "shapefile_matched": 4453,
+  "unmatched_tracts": [],
+  "filter_counts": {},
+  "rows_by_assignment": [
+    {
+      "no_ny_county_endpoint": 73673,
+      "mapped": 14077,
+      "no_located_island_endpoint": 123,
+      "off_island_county_or_unsupported_market": 262,
+      "tract_unlocated": 53
+    },
+    {
+      "no_ny_county_endpoint": 73673,
+      "mapped": 14168,
+      "no_located_island_endpoint": 77,
+      "off_island_county_or_unsupported_market": 217,
+      "tract_unlocated": 53
+    },
+    {
+      "no_ny_county_endpoint": 73673,
+      "mapped": 14165,
+      "no_located_island_endpoint": 78,
+      "off_island_county_or_unsupported_market": 219,
+      "tract_unlocated": 53
+    }
+  ],
+  "weights_by_assignment": [
+    {
+      "no_ny_county_endpoint": 50196723.01488628,
+      "mapped": 9113769.231751973,
+      "no_located_island_endpoint": 100367.74398719535,
+      "off_island_county_or_unsupported_market": 144643.42035316234,
+      "tract_unlocated": 31433.47917789951
+    },
+    {
+      "no_ny_county_endpoint": 50196723.01488628,
+      "mapped": 9180328.770816505,
+      "no_located_island_endpoint": 62486.098103146556,
+      "off_island_county_or_unsupported_market": 115965.52717266021,
+      "tract_unlocated": 31433.47917789951
+    },
+    {
+      "no_ny_county_endpoint": 50196723.01488628,
+      "mapped": 9178780.202143237,
+      "no_located_island_endpoint": 63002.28766090215,
+      "off_island_county_or_unsupported_market": 116997.90628817138,
+      "tract_unlocated": 31433.47917789951
+    }
+  ],
+  "coordinate_rule_labels": [
+    "largest component inside point",
+    "area centroid",
+    "dominant S2 when at least half of tract in covered island; centroid to gateway"
+  ],
+  "distinct_parents": 7,
+  "input_sha256": {
+    "TRIP_6DR_PUD.sav": "044106f03f8ca439b1e1f61440dec2e84230eb95bc1da1c5604ce6c1a79567fa",
+    "tr09_d90_shp.zip": "f418ac957b5766942402e5e26e2f1afd1570c85682050922ba03b2500aaf30fd",
+    "tr34_d90_shp.zip": "90b202904f61a134ca24c2b653e13c64b64faedf0697e6ac363d0357957f8f15",
+    "tr36_d90_shp.zip": "74b4ab0cc87ee519d90200885f029e101513432b6ec98013a234d8863a0d42f8",
+    "tr42_d90_shp.zip": "e717b9cda7915cb709dfdc3dfc93a5fe001f16fc04aef3bf11926d6498596dc1",
+    "manhattan_zone_definition.csv": "a1b1926822bd83f087a8b665360f4ea783f03ef8f35127542ac2395cbc5d4236",
+    "study_areas.json": "c3525ae657d0ab292248d2ad02ffc7e7dd47a73ec02bbd357b1229371e55eadb",
+    "manhattan_boundary.geojson": "73a7028d412b0bf2d78da083349dc40c9656778c3432510c1b960c74f51376fa"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "score_source_sha256": "9a51012f73d78f1a20e8f4ae24ca3b16f8dfe2a42470b0bbc36593477f909c94",
+  "model_flow_sha256": "a69dfcf3a351f6793973e827b4287e8f603f067a84914185bd3dddfb8aa54c6e",
+  "observations_sha256": "fc040f3cb37b96828ce59dd5663652976826c058f2d890d04e97c246732c2cdb",
+  "overlapping_selection_streets": [
+    "8 AVENUE",
+    "AMSTERDAM AVENUE",
+    "WALKER STREET"
+  ],
+  "selection_site_ids": [
+    954
+  ],
+  "rejected_candidate_speed_training_ids": [
+    2823
+  ],
+  "used_classifier_counts_for_estimation": false,
+  "applied_test": "Post-freeze design sensitivity. Same traffic assignment and source observations everywhere.",
+  "cases": [
+    {
+      "cohort": "registered_35",
+      "sites": 35,
+      "rho": 0.06332607490384867,
+      "NMAE": 0.772223000149235,
+      "GEH_share_below5": 0.14285714285714285,
+      "mass_share": 0.0006849980004437987,
+      "official_reported_mass_share": 0.000685,
+      "coverage_unrounded": 0.0034249900022189934,
+      "coverage_validator_row": 0.0034,
+      "contribution_points20_unrounded_metrics": 0.0004566129966851638,
+      "contribution_points20_validator_arithmetic": 0.00045309473684210515,
+      "V_diagnostic_display": 8.98,
+      "removed_ids": []
+    },
+    {
+      "cohort": "exclude_adoption_screen_site",
+      "sites": 34,
+      "rho": 0.036213527489311975,
+      "NMAE": 0.7687746317393669,
+      "GEH_share_below5": 0.14705882352941177,
+      "mass_share": 0.0006849980004437988,
+      "official_reported_mass_share": 0.000685,
+      "coverage_unrounded": 0.003424990002218994,
+      "coverage_validator_row": 0.0034,
+      "contribution_points20_unrounded_metrics": 0.00026111783072837097,
+      "contribution_points20_validator_arithmetic": 0.0002591157894736842,
+      "V_diagnostic_display": 8.98,
+      "removed_ids": [
+        954
+      ]
+    },
+    {
+      "cohort": "exclude_three_adoption_screen_streets",
+      "sites": 32,
+      "rho": 0.03816745196244712,
+      "NMAE": 0.7555511261884276,
+      "GEH_share_below5": 0.15625,
+      "mass_share": 0.0006835626430500615,
+      "official_reported_mass_share": 0.000684,
+      "coverage_unrounded": 0.0034178132152503076,
+      "coverage_validator_row": 0.0034,
+      "contribution_points20_unrounded_metrics": 0.000274629940441438,
+      "contribution_points20_validator_arithmetic": 0.0002734315789473684,
+      "V_diagnostic_display": 8.98,
+      "removed_ids": [
+        954,
+        1883,
+        4099
+      ]
+    },
+    {
+      "cohort": "exclude_both_exact_site_overlaps",
+      "sites": 33,
+      "rho": 0.025080820752066513,
+      "NMAE": 0.7645577384017259,
+      "GEH_share_below5": 0.15151515151515152,
+      "mass_share": 0.0006849980004437988,
+      "official_reported_mass_share": 0.000685,
+      "coverage_unrounded": 0.003424990002218994,
+      "coverage_validator_row": 0.0034,
+      "contribution_points20_unrounded_metrics": 0.00018084539015426204,
+      "contribution_points20_validator_arithmetic": 0.00017966315789473683,
+      "V_diagnostic_display": 8.98,
+      "removed_ids": [
+        954,
+        2823
+      ]
+    },
+    {
+      "cohort": "exclude_known_overlap_axes",
+      "sites": 30,
+      "rho": -0.008386735139979312,
+      "NMAE": 0.7726856216853605,
+      "GEH_share_below5": 0.13333333333333333,
+      "mass_share": 0.0005919488812865733,
+      "official_reported_mass_share": 0.000592,
+      "coverage_unrounded": 0.002959744406432866,
+      "coverage_validator_row": 0.003,
+      "contribution_points20_unrounded_metrics": 0.0,
+      "contribution_points20_validator_arithmetic": 0.0,
+      "V_diagnostic_display": 8.98,
+      "removed_ids": [
+        954,
+        1883,
+        2820,
+        2823,
+        4099
+      ]
+    }
+  ]
+}

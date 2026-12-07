@@ -1,0 +1,16 @@
+{
+  "pairs": 8100,
+  "zones": 90,
+  "supported": 40,
+  "inventory": 468,
+  "unsupported": [
+    [
+      "3 AVENUE BRIDGE",
+      "outbound"
+    ],
+    [
+      "WILLIS AVENUE BRIDGE",
+      "inbound"
+    ]
+  ]
+}

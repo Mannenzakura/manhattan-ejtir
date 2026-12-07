@@ -1,0 +1,21 @@
+{
+  "geometry": {
+    "lion": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+    "aps": "a5aca5385829df16fabbb90edb316dc06ee32a8a8c75d2247e3705f4e2de230f",
+    "geometry": "75a7345def07c17a5e3efad31705f64aa8a8a670a2be0cac00bb9d2aab78aa2c",
+    "links": 1645,
+    "confirmed": 181
+  },
+  "split": {
+    "atr_raw_sha": "67e42b0a78c313e6bf9be4fe8b29744591a408a997c228dd8e78122e8fb8ba11",
+    "atr_groups": {
+      "train": 10,
+      "test": 10
+    },
+    "fit_speed_rows": 20,
+    "hold_speed_rows": 29,
+    "train_links": 11,
+    "test_links": 15,
+    "protocol_sha": "182b9d64474236d0edbb758e9fa3ffd1a5c0859123d94bbe53e910529c4a2bff"
+  }
+}

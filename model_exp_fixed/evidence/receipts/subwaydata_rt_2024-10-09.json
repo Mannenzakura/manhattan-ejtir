@@ -1,0 +1,13 @@
+{
+  "url": "https://subwaydata.nyc/data/subwaydatanyc_2024-10-09_csv.tar.xz",
+  "final_url": "https://data.subwaydata.nyc/2024-10/subwaydatanyc_2024-10-09_csv_3a9a05519549.tar.xz",
+  "http_status": 200,
+  "sha256": "3a9a055195496acee9dbfe90e3e300cb0656c3ef626149d27bfc750c18bad344",
+  "bytes": 1454192,
+  "fetched_utc": "2026-11-28T06:22:24.945003+00:00",
+  "schema": "https://subwaydata.nyc/data-schema",
+  "methodology": "https://subwaydata.nyc/how-it-works",
+  "dates": "2024-10-09",
+  "measurement": "MTA GTFS-RT last predicted stop and time first marked past by archive",
+  "license": "Subway Data NYC requests citation for public projects; data licence not expressly identified here. Original MTA data terms and public redistribution scope must be considered separately. Do not inject archive as a second static schedule."
+}

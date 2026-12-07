@@ -1,0 +1,131 @@
+corridor,borough,name,scope,matched_inside_m,any_complete
+4329472,Manhattan,LINCOLN TUNNEL E SOUTH TUBE - NJ - NY,intersects island,563.85,True
+4329473,Manhattan,LINCOLN TUNNEL E CENTER TUBE NJ - NY,intersects island,643.34,True
+4329483,Staten Island,WSE S TYRELLAN AVENUE - 440 S FRANCIS STREET,no demonstrated intersection; prefix incomplete,0.0,False
+4329499,Staten Island,MLK N WALKER STREET - NJ ROUTE 169,outside island,0.0,True
+4329507,Manhattan,LINCOLN TUNNEL W NORTH TUBE NY - NJ,intersects island,644.9,True
+4329508,Manhattan,LINCOLN TUNNEL W CENTER TUBE NY - NJ,intersects island,646.24,True
+4362244,Queens,CVE NB LIE - WILLETS PT BLVD,no demonstrated intersection; prefix incomplete,0.0,False
+4362247,Queens,CIP NB GCP - TNB,no demonstrated intersection; prefix incomplete,0.0,True
+4362249,Queens,LIE WB LITTLE NECK PKWY - NB CIP,outside island,0.0,True
+4362250,Queens,CVE NB GCP - WILLETS PT BLVD,no demonstrated intersection; prefix incomplete,0.0,True
+4362251,Queens,LIE WB LITTLE NECK PKWY - NB CVE,outside island,0.0,True
+4362252,Queens,CIP N LIE ramp - TNB,no demonstrated intersection; prefix incomplete,0.0,True
+4362314,Queens,TNB S Qns Anchorage - CIP S @ TNB,no demonstrated intersection; prefix incomplete,0.0,True
+4362342,Queens,LIE E 84TH ST - 108TH ST,no demonstrated intersection; prefix incomplete,0.0,True
+4456450,Manhattan,FDR N - TBB E 116TH STREET - MANHATTAN TRUSS,intersects island,3605.97,False
+4456452,Manhattan,TBB W - FDR S MANHATTAN TRUSS - E116TH STREET,intersects island,1142.67,False
+4456476,Queens,TBB N QUEENS ANCHORAGE - MANHATTAN LIFT SPAN,intersects island,228.9,True
+4456477,Queens,MDE S TBB EXIT RAMP - QUEENS ANCHORAGE,outside island,0.0,True
+4456478,Queens,BE S TBB EXIT RAMP - QUEENS ANCHORAGE,outside island,0.0,True
+4456479,Queens,BE S TBB EXIT RAMP - MANHATTAN LIFT SPAN,intersects island,224.42,True
+4456481,Queens,TBB S MANHATTAN LIFT SPAN - QUEENS ANCHORAGE,intersects island,221.86,True
+4456483,Queens,CIP N ramp to TNB - TNB Queens Anchorage,outside island,0.0,True
+4456494,Manhattan,West St S Spring St - BBT Manhattan Portal outbound,intersects island,2864.01,True
+4456496,Bronx,BWB S Toll Plaza - Queens Anchorage,outside island,0.0,True
+4456497,Queens,BWB N Queens Anchorage - Toll Plaza,outside island,0.0,True
+4456498,Bronx,HRP S Lafayette Ave - BWB S Toll Plaza,no demonstrated intersection; prefix incomplete,0.0,True
+4456500,Queens,Whitestone Expwy N Exit 14 (Linden Pl) - BWB N Queens Anchorage,outside island,0.0,True
+4456501,Manhattan,BBT W Toll Plaza - Manhattan Portal,intersects island,554.88,True
+4456502,Manhattan,BBT E Manhattan Portal - Toll Plaza,intersects island,562.82,True
+4456505,Queens,TNB N Queens Anchorage - Toll Plaza,outside island,0.0,True
+4456506,Queens,TNB S Toll Plaza - Queens Anchorage,no demonstrated intersection; prefix incomplete,0.0,True
+4456510,Queens,QMT W Toll Plaza - Manhattan Side,intersects island,524.42,True
+4456511,Manhattan,QMT E Manhattan Side - Toll Plaza,intersects island,361.35,True
+4575278,Bronx,MDE N VAN CORTLAND PARK - NYST N EXIT 1 (MP.48),no demonstrated intersection; prefix incomplete,0.0,True
+4616192,Staten Island,SIE E CLOVE ROAD - FINGERBOARD ROAD,outside island,0.0,True
+4616193,Staten Island,SIE E BRADLEY AVENUE - CLOVE ROAD,no demonstrated intersection; prefix incomplete,0.0,True
+4616194,,SIE E WOOLEY AVENUE - BRADLEY AVENUE,unresolved geometry,0,False
+4616195,Staten Island,SIE E RICHMOND AVENUE - WOOLEY AVENUE,outside island,0.0,True
+4616196,Staten Island,MLK S - SIE E WALKER STREET - WOOLEY AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616197,Staten Island,SIE E SOUTH AVENUE - RICHMOND AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616198,Staten Island,WSE N-SIE E SOUTH AVENUE - SOUTH AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616199,Staten Island,SIE W - WSE S SOUTH AVENUE - SOUTH AVENUE,outside island,0.0,True
+4616200,Staten Island,WSE S SOUTH AVENUE - VICTORY BOULEVARD,no demonstrated intersection; prefix incomplete,0.0,True
+4616201,Staten Island,WSE S VICTORY BOULEVARD - ARDEN AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616202,Staten Island,WSE S ARDEN AVENUE - BLOOMINGDALE ROAD,no demonstrated intersection; prefix incomplete,0.0,True
+4616203,Staten Island,WSE S BLLOMINGDALE ROAD - TYRELLAN AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616206,Staten Island,SIE W FINGERBOARD ROAD - CLOVE ROAD,no demonstrated intersection; prefix incomplete,0.0,True
+4616208,,SIE W BRADLEY AVENUE - WOOLEY AVENUE,unresolved geometry,0,False
+4616209,Staten Island,SIE W WOOLEY AVENUE - RICHMOND AVENUE,outside island,0.0,True
+4616210,Staten Island,MLK S - SIE W WALKER STREET - RICHMOND AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616211,Staten Island,SIE W RICHMOND AVENUE - SOUTH AVENUE,outside island,0.0,True
+4616212,Staten Island,WSE N VICTORY BLVD - SOUTH AVENUE,outside island,0.0,True
+4616213,Staten Island,WSE N ARDEN AVENUE - VICTORY BLVD,outside island,0.0,True
+4616214,Staten Island,WSE N BLOOMUINGDALE ROAD - ARDEN AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616215,Staten Island,WSE N TYRELLAN AVENUE - BLOOMINGDALE ROAD,no demonstrated intersection; prefix incomplete,0.0,True
+4616216,Staten Island,SIE E-MLK N RICHMOND AVENUE - WALKER STREET,no demonstrated intersection; prefix incomplete,0.0,True
+4616217,Staten Island,SIE W - MLK N WOOLEY AVENUE - WLAKER STREET,outside island,0.0,True
+4616220,Brooklyn,GOW N 92ND STREET - 7TH AVENUE,outside island,0.0,True
+4616223,Brooklyn,GOW N 9TH STREET - ATLANTIC AVENUE,no demonstrated intersection; prefix incomplete,0.0,False
+4616225,Queens,TBB N QUEENS ANCHORAGE - BE N,outside island,0.0,True
+4616226,Brooklyn,GOW S 7TH AVENUE - 92ND STREET,outside island,0.0,True
+4616228,Bronx,I-87 NYST S Exit 1 - MDE S Van Cortlandt Park,outside island,0.0,True
+4616229,Brooklyn,BQE S - GOW S ALTANTIC AVENUE - 9TH STREET,no demonstrated intersection; prefix incomplete,0.0,False
+4616232,Brooklyn,BQE S 46TH STREET - LEONARD STREET,no demonstrated intersection; prefix incomplete,0.0,True
+4616235,Brooklyn,BQE N LEONARD STREET - 46TH STREET,no demonstrated intersection; prefix incomplete,0.0,False
+4616239,Queens,Whitestone Expwy S Exit 14 (Linden Pl) - VWE S MP8.65 (Exit 13 Northern Blvd),outside island,0.0,True
+4616241,Queens,VWE S MP8.65 (Exit 13 Northern Blvd) - MP6.39 (Exit 11 Jewel Ave),no demonstrated intersection; prefix incomplete,0.0,True
+4616246,Bronx,BE N STRATFORD AVENUE - CASTLE HILL AVE,outside island,0.0,True
+4616247,Bronx,BE N Castle Hill Avenue - Griswold Ave,outside island,0.0,True
+4616250,Bronx,HRP N LAFAYETTE AVENUE - E TREMONT AVENUE,outside island,0.0,True
+4616252,Bronx,BRP N WATSON AVENUE - FORDHAM ROAD,no demonstrated intersection; prefix incomplete,0.0,True
+4616253,Bronx,CBE E TAYLOR AVENUE - CASTLE HILL AVENUE,no demonstrated intersection; prefix incomplete,0.0,False
+4616255,Bronx,MDE N RFK Bridge - 142nd St,no demonstrated intersection; prefix incomplete,0.0,True
+4616257,Brooklyn,BQE N ATLANTIC AVENUE - LEONARD STREET,outside island,0.0,True
+4616259,Queens,VWE S MP6.39 (Exit 11 Jewel Ave) - MP4.63 (Exit 6 Jamaica Ave),no demonstrated intersection; prefix incomplete,0.0,True
+4616260,Bronx,BE S CASTLE HILL AVENUE - STRATFORD AVENUE,outside island,0.0,True
+4616261,Bronx,BE S Griswold - Castle Hill Avenue,outside island,0.0,True
+4616266,Bronx,BRP S FORDHAM ROAD - WATSON AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616267,Bronx,CBE W CASTLE HILL AVENUE - TAYLOR AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616271,Brooklyn,BQE S LEONARD STREET - ATLANTIC AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616272,Queens,VWE S MP4.63 (Exit 6 Jamaica Ave) - MP2.66 (Exit 2 Roackaway Blvd),outside island,0.0,True
+4616276,Queens,VWE S MP2.66 (Exit 2 Rockaway Blvd) - Belt Pkwy E 182nd St,no demonstrated intersection; prefix incomplete,0.0,True
+4616281,Staten Island,440 N FRANCIS STREET - WSE N TYRELLAN AVE,no demonstrated intersection; prefix incomplete,0.0,True
+4616282,Staten Island,ROUTE 169 S - MLK WALKER STREET,no demonstrated intersection; prefix incomplete,0.0,True
+4616297,Bronx,CBE E CASTLE HILL AVE - BE N WATERBURY AVE,outside island,0.0,True
+4616298,Queens,VWE N MP4.63 (Exit 6 - Jamaica Ave) - MP6.39 (Exit 11 Jewel Ave),no demonstrated intersection; prefix incomplete,0.0,True
+4616299,Queens,VWE N MP6.39 (Exit 11 Jewel Ave) - MP8.65 (Exit 13 Northern Blvd),no demonstrated intersection; prefix incomplete,0.0,True
+4616300,Queens,VWE N MP8.64 (Exit 13 Northern Blvd) - Whitestone Expwy Exit 14 (Linden Pl),outside island,0.0,True
+4616305,Bronx,BWB N Toll Plaza - HRP N Lafayatte Ave,outside island,0.0,True
+4616309,Bronx,CBE E AMSTERDAM AVE(U/LVL) - MORRIS AVE,intersects island,244.29,True
+4616310,Bronx,CBE AMSTERDAM AVE (L/LVL) - MORRIS AVE,no demonstrated intersection; prefix incomplete,0.0,False
+4616312,Queens,BWB S Queens Anchorage - WSE S Exit 14 (Linden Pl),no demonstrated intersection; prefix incomplete,0.0,True
+4616318,Brooklyn,GOW N 7TH AVENUE - 9TH STREET,no demonstrated intersection; prefix incomplete,0.0,True
+4616319,Brooklyn,GOW S 9TH STREET - 7TH AVENUE,no demonstrated intersection; prefix incomplete,0.0,True
+4616320,Queens,CIP N TNB - Whitestone Expwy S Exit 14 (Linden Pl),no demonstrated intersection; prefix incomplete,0.0,True
+4616323,Manhattan,12th Ave S 57th St - 45th St,intersects island,1015.11,True
+4616324,Manhattan,12th ave @ 45th - 11 ave ganservoort st,intersects island,3024.9,True
+4616325,Manhattan,11th ave s ganservoort - west st @ spring st,intersects island,1463.04,True
+4616328,Manhattan,FDR N Catherine Slip - 25th St,intersects island,4504.92,True
+4616329,Manhattan,FDR N 25th - 63rd St,intersects island,3201.4,True
+4616332,Manhattan,FDR S 63rd - 25th St,intersects island,3075.97,True
+4616333,Manhattan,FDR S 25th St - Catherine Slip,intersects island,4501.49,True
+4616337,Manhattan,11th ave n ganservoort - 12th ave @ 40th st,intersects island,2391.7,True
+4616338,Manhattan,12th Ave N 40th - 57th St,intersects island,1395.65,True
+4616339,Manhattan,BQE N Atlantic Ave - BKN Bridge Manhattan Side,intersects island,315.87,True
+4616340,Manhattan,BQE N Atlantic Ave - MAN Bridge Manhattan Side,intersects island,11220.02,False
+4616341,Manhattan,FDR S Catherine Slip - BKN Bridge Manhattan Side,intersects island,319.29,True
+4616342,Manhattan,BKN Bridge Manhattan Side - FDR N Catherine Slip,intersects island,322.6,True
+4616346,Manhattan,Westside Hwy S GWB - 57th St,intersects island,9805.64,True
+4616350,Queens,CIP S LIE - Hempstead Tpk,no demonstrated intersection; prefix incomplete,0.0,True
+4616351,Queens,CIP N Hempstead Tpk - LIE,outside island,0.0,True
+4616352,Queens,CIP S Hempstead Tpk - Laurelton Pkwy @ SSP,no demonstrated intersection; prefix incomplete,0.0,True
+4616353,Queens,Laurelton Pkwy N @ SSP - CIP N Hempstead Tpk,outside island,0.0,True
+4616354,Queens,Laurelton Pkwy S @ SSP - Belt Pkwy W 182nd St,outside island,0.0,True
+4616355,Queens,Belt Pkwy E 182nd St - Laurelton Pkwy N @ SSP,outside island,0.0,True
+4616356,Queens,Belt Pkwy W 182nd St - JFK Expressway,outside island,0.0,True
+4616357,Queens,Belt Pkwy W JFK Expressway - VWE N Jamaica Ave,no demonstrated intersection; prefix incomplete,0.0,True
+4616364,Queens,LIE W 108TH ST - 84TH ST,no demonstrated intersection; prefix incomplete,0.0,True
+4620298,Manhattan,GWB E LOWER LEVEL PLAZA - CBE E LOWER LEVEL AMSTERDAM AVE,intersects island,1343.55,True
+4620310,Bronx,CBE W U/LEV AMSTERDAM AVE - I95 S EXP LNS,intersects island,1342.57,True
+4620314,Bronx,MDE S HARLEM RIVER PARK - GWB W AMSTERDAM AVENUE UPPER LEVEL,outside island,0.0,True
+4620315,Bronx,CBE W L/LE V AMSTERDAM AVE - I 95 S LOC LNS,intersects island,1347.17,True
+4620330,Bronx,MDE S HARLEM RIVER PARK - GWB W AMSTERDAM AVENUE LOWER LEVEL,no demonstrated intersection; prefix incomplete,0.0,True
+4620331,Bronx,CBE W MORRIS AVE - GWB W AMSTERDAM AVE (U/LVL),intersects island,241.9,True
+4620332,Bronx,CBE W MORRIS AVE - GWB W AMSTERDAM AVE (L/LVL),intersects island,243.63,False
+4620343,Manhattan,Westside Hwy N 57th St - GWB,intersects island,9810.6,True
+4763649,Brooklyn,VNB W BROOKLYN GANTRY UPPER LEVEL - SI GANTRY UPPER LEVEL,outside island,0.0,True
+4763652,Brooklyn,VNB E SI GANTRY UPPER LEVEL - BROOKLYN GANTRY UPPER LEVEL,outside island,0.0,True
+4763655,Brooklyn,GOW S VNB W 92ND STREET - BKLYN GANTRY UPPER LEVEL,outside island,0.0,True
+4763657,Brooklyn,GOW S VNB W 92ND STREET - BKLYN GANTRY LOWER LEVEL,outside island,0.0,True

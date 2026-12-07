@@ -1,0 +1,74 @@
+{
+  "file_sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+  "borough_sha256": "be770a4463b68c2bacc0b0443380fe77936be0fb9c1835b5e9de53ff21effc34",
+  "AADT_2024": {
+    "statewide": {
+      "AVG_SPEED": 3081,
+      "PERC_SPEED_50": 3081,
+      "PERC_SPEED_85": 3079,
+      "SPEED_LIMIT": 29863,
+      "SPEED_COUNT_YR": 27586
+    },
+    "county_geometry_fips": {
+      "AVG_SPEED": 0,
+      "PERC_SPEED_50": 0,
+      "PERC_SPEED_85": 0,
+      "SPEED_LIMIT": 694,
+      "SPEED_COUNT_YR": 24
+    },
+    "other_county_key": {
+      "AVG_SPEED": 0,
+      "PERC_SPEED_50": 0,
+      "PERC_SPEED_85": 0,
+      "SPEED_LIMIT": 694,
+      "SPEED_COUNT_YR": 24
+    },
+    "county_rows_exclusive_or": 0,
+    "county_rows_fips": 892,
+    "county_rows_other": 892,
+    "alternative_key": "RC_STATION starts 04_",
+    "positive_summary_geometries_touching_manhattan": 0,
+    "speed_years": {
+      "2022": 17,
+      "2020": 3,
+      "2021": 3,
+      "2017": 1
+    },
+    "recorded_year_covered_by_2022_raw_screen": 17
+  },
+  "AADT_2025": {
+    "statewide": {
+      "AVG_SPEED": 3973,
+      "PERC_SPEED_50": 3973,
+      "PERC_SPEED_85": 3973,
+      "SPEED_LIMIT": 29950,
+      "SPEED_COUNT_YR": 28117
+    },
+    "county_geometry_fips": {
+      "AVG_SPEED": 0,
+      "PERC_SPEED_50": 0,
+      "PERC_SPEED_85": 0,
+      "SPEED_LIMIT": 698,
+      "SPEED_COUNT_YR": 24
+    },
+    "other_county_key": {
+      "AVG_SPEED": 0,
+      "PERC_SPEED_50": 0,
+      "PERC_SPEED_85": 0,
+      "SPEED_LIMIT": 698,
+      "SPEED_COUNT_YR": 24
+    },
+    "county_rows_exclusive_or": 0,
+    "county_rows_fips": 894,
+    "county_rows_other": 894,
+    "alternative_key": "COUNTY_FIPS=61",
+    "positive_summary_geometries_touching_manhattan": 0,
+    "speed_years": {
+      "2022": 17,
+      "2020": 3,
+      "2021": 3,
+      "2017": 1
+    },
+    "recorded_year_covered_by_2022_raw_screen": 17
+  }
+}

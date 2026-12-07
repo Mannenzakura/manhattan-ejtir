@@ -1,0 +1,2986 @@
+{
+  "model_id": "SZU_Manhattan_survey_LODES_AM",
+  "validator_version": "opencity-2.0-v4.0.1",
+  "inventory": {
+    "zones": 90,
+    "nodes": 5882,
+    "links": 8407,
+    "network_km": 969.56,
+    "purposes": 4,
+    "modes": 5,
+    "periods": 4,
+    "population_source": "2020_Census_PL94_block_internal_point",
+    "employment_source": "2024_LODES_JT01_WAC_block_internal_point",
+    "network_source": "LION",
+    "daily_person_trips": 9917123.17723772,
+    "trips_per_capita": 4.8,
+    "mode_share": "auto 11.2% for_hire 3.6% other 0.4% transit 47.3% walk_bike 37.5%",
+    "assigned_period_mode": "AM / auto",
+    "vehicle_km_travelled": 419922.6012502103,
+    "links_over_capacity": 94
+  },
+  "gates": [
+    {
+      "gate": "G0",
+      "title": "Every field is a legal value of its own field",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "all_fields_in_domain",
+          "status": "PASS",
+          "detail": "33 fields within their declared domains",
+          "value": 33
+        }
+      ],
+      "fields_checked": 33,
+      "fields_failed": 0
+    },
+    {
+      "gate": "G1",
+      "title": "Zone system exists and connects to the network",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "zone_count",
+          "status": "PASS",
+          "detail": "zones (contextual: below 20 is small, not invalid)",
+          "value": 90
+        },
+        {
+          "check": "unique_zone_id",
+          "status": "PASS",
+          "detail": "duplicate zone_id values",
+          "value": 0
+        },
+        {
+          "check": "unique_node_id",
+          "status": "PASS",
+          "detail": "duplicate node_id values",
+          "value": 0
+        },
+        {
+          "check": "unique_link_id",
+          "status": "PASS",
+          "detail": "duplicate link_id values",
+          "value": 0
+        },
+        {
+          "check": "zone_id_is_s2_cell",
+          "status": "PASS",
+          "detail": "zone_id must be s2:L<level>:<token>; local numbering is not comparable across submissions",
+          "value": 0
+        },
+        {
+          "check": "submitted_definition_matches_frozen",
+          "status": "PASS",
+          "detail": "core cells on which the submitted zone_definition.csv and the organizer's frozen set disagree",
+          "value": 0
+        },
+        {
+          "check": "zones_in_frozen_definition",
+          "status": "PASS",
+          "detail": "zones in zone.csv that are not in zone_definition.csv",
+          "value": 0
+        },
+        {
+          "check": "core_cells_modelled",
+          "status": "PASS",
+          "detail": "core cells of the frozen set with no zone in zone.csv (a coverage finding, not a veto)",
+          "value": 0
+        },
+        {
+          "check": "tokens_contain_their_centres",
+          "status": "PASS",
+          "detail": "zone_definition rows whose token does not contain its own centre",
+          "value": 0
+        },
+        {
+          "check": "centroid_resolves",
+          "status": "PASS",
+          "detail": "zone centroids that are not nodes of the network",
+          "value": 0
+        },
+        {
+          "check": "network_connectivity",
+          "status": "PASS",
+          "detail": "share of road-link endpoint nodes on the largest connected component of the undirected road network",
+          "value": 1.0
+        },
+        {
+          "check": "isolated_nodes",
+          "status": "PASS",
+          "detail": "node.csv rows that no road link touches (not in the connectivity denominator; reported)",
+          "value": 0
+        },
+        {
+          "check": "zone_connections_reach_the_main_component",
+          "status": "PASS",
+          "detail": "zones connected only to nodes off the largest connected component",
+          "value": []
+        },
+        {
+          "check": "centroid_on_main_component",
+          "status": "PASS",
+          "detail": "zone centroids not on the largest component",
+          "value": 0
+        },
+        {
+          "check": "link_endpoints_resolve",
+          "status": "PASS",
+          "detail": "link endpoints that are not in node.csv",
+          "value": 0
+        },
+        {
+          "check": "every_zone_connects_to_the_network",
+          "status": "PASS",
+          "detail": "zones with no usable connection to any mode network",
+          "value": []
+        },
+        {
+          "check": "connector_nodes_resolve",
+          "status": "PASS",
+          "detail": "connector records naming a node that is not in node.csv",
+          "value": 0
+        },
+        {
+          "check": "connector_links_resolve",
+          "status": "PASS",
+          "detail": "connector records naming a link that is not in link.csv",
+          "value": 0
+        },
+        {
+          "check": "connectors_are_bidirectional",
+          "status": "PASS",
+          "detail": "zones whose explicit connectors run in one direction only; the zone can originate trips or receive them, not both",
+          "value": []
+        }
+      ],
+      "connectivity_share": 1.0
+    },
+    {
+      "gate": "G2",
+      "title": "Productions and attractions are declared and balanced",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "trip_generation_schema",
+          "status": "PASS",
+          "detail": "missing columns in trip_generation.csv",
+          "value": []
+        },
+        {
+          "check": "pa_balanced",
+          "status": "PASS",
+          "detail": "worst post-balance |P-A|/P over purposes, percent",
+          "value": 0.0
+        },
+        {
+          "check": "residual_explained",
+          "status": "PASS",
+          "detail": "residual below the explanation threshold",
+          "value": 0.0
+        },
+        {
+          "check": "trips_per_capita_plausible",
+          "status": "PASS",
+          "detail": "daily person trips per resident (contextual range)",
+          "value": 4.8
+        }
+      ],
+      "per_purpose": [
+        {
+          "purpose": "home_other",
+          "productions": 3368475.22,
+          "attractions": 3368475.22,
+          "post_balance_pct": 0.0,
+          "unbalanced_residual_pct": 0.0
+        },
+        {
+          "purpose": "home_school",
+          "productions": 457475.62,
+          "attractions": 457475.62,
+          "post_balance_pct": 0.0,
+          "unbalanced_residual_pct": 0.0
+        },
+        {
+          "purpose": "home_work",
+          "productions": 2395239.2,
+          "attractions": 2395239.2,
+          "post_balance_pct": 0.0,
+          "unbalanced_residual_pct": 0.0
+        },
+        {
+          "purpose": "nonhome",
+          "productions": 3695933.14,
+          "attractions": 3695933.14,
+          "post_balance_pct": 0.0,
+          "unbalanced_residual_pct": 0.0
+        }
+      ]
+    },
+    {
+      "gate": "G3",
+      "title": "The OD matrix reproduces the productions and attractions",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "od_rows_equal_productions",
+          "status": "PASS",
+          "detail": "max relative error of sum_j T_ij against P_i",
+          "value": 5.943691643394537e-15
+        },
+        {
+          "check": "od_cols_equal_attractions",
+          "status": "PASS",
+          "detail": "max relative error of sum_i T_ij against A_j",
+          "value": 4.710617089918623e-15
+        },
+        {
+          "check": "od_total_equals_production_total",
+          "status": "PASS",
+          "detail": "relative error of the OD grand total against sum_i P_i",
+          "value": 0.0
+        },
+        {
+          "check": "od_non_negative",
+          "status": "PASS",
+          "detail": "negative OD cells",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "gate": "G4",
+      "title": "Mode split and the P-A to O-D conversion close",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "modes_sum_to_od",
+          "status": "PASS",
+          "detail": "max relative error of sum_m T_ij^m against T_ij",
+          "value": 8.051424990697094e-15
+        },
+        {
+          "check": "declared_alpha_sums_to_one",
+          "status": "PASS",
+          "detail": "max |sum_tau alpha[p,tau] - 1| over purposes, against the convention declared in config.json",
+          "value": 3.885780586188048e-15
+        },
+        {
+          "check": "declared_pa_fac_in_range",
+          "status": "PASS",
+          "detail": "pa_fac values outside [0,1]",
+          "value": []
+        },
+        {
+          "check": "pa_to_od_identity",
+          "status": "PASS",
+          "detail": "max relative error of sum_tau T_od[i,j,tau] against w*T_pa[i,j] + (1-w)*T_pa[j,i]",
+          "value": 2.989047164197832e-13
+        },
+        {
+          "check": "period_total_equals_daily_total",
+          "status": "PASS",
+          "detail": "relative error of the period grand total against the daily total",
+          "value": 1.5025689333021044e-15
+        },
+        {
+          "check": "at_least_two_modes",
+          "status": "PASS",
+          "detail": "a single-mode model cannot answer a mode-share question",
+          "value": [
+            "auto",
+            "for_hire",
+            "other",
+            "transit",
+            "walk_bike"
+          ]
+        }
+      ]
+    },
+    {
+      "gate": "G5",
+      "title": "Assignment closes: OD -> path -> link -> time",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "FTT-1 od_equals_path_sum",
+          "status": "PASS",
+          "detail": "max relative error of sum_p f_p against q_od",
+          "value": 1.1796119636642288e-14
+        },
+        {
+          "check": "FTT-1b path_probabilities_sum_to_one",
+          "status": "PASS",
+          "detail": "max |sum_p b_odp - 1|",
+          "value": 2.220446049250313e-16
+        },
+        {
+          "check": "FTT-2a incidence_paths_resolve",
+          "status": "PASS",
+          "detail": "rows of path_link.csv whose path_id is not in path_flow.csv",
+          "value": 0
+        },
+        {
+          "check": "FTT-2b link_flow_equals_incidence_times_path_flow",
+          "status": "PASS",
+          "detail": "max relative error of A^T f_P against the submitted f_L (largest absolute discrepancy 0.000000 veh/h)",
+          "value": 3.929394693196297e-16
+        },
+        {
+          "check": "FTT-3 link_time_equals_vdf",
+          "status": "PASS",
+          "detail": "max relative error of t_L against the declared phi(f_L)",
+          "value": 4.356994143604942e-14
+        },
+        {
+          "check": "FTT-4 path_time_equals_sum_of_link_times",
+          "status": "PASS",
+          "detail": "max relative error of A t_L against the submitted t_P",
+          "value": 1.5604109287512297e-15
+        },
+        {
+          "check": "FTT-5 od_time_equals_B_times_path_time",
+          "status": "PASS",
+          "detail": "max relative error of B t_P against the submitted t_OD",
+          "value": 5.717473465541687e-16
+        },
+        {
+          "check": "path_flow_total_equals_od_total",
+          "status": "PASS",
+          "detail": "relative error of sum_p f_p against sum_od q_od",
+          "value": 1.3346232415759667e-16
+        },
+        {
+          "check": "flows_non_negative",
+          "status": "PASS",
+          "detail": "negative path or link flows",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "gate": "G6",
+      "title": "Network attributes are coded, not defaulted",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "attribute_sources_declared",
+          "status": "PASS",
+          "detail": "missing source columns on link.csv",
+          "value": []
+        },
+        {
+          "check": "attribute_source_coverage",
+          "status": "PASS",
+          "detail": "share of road links (connectors excluded) whose lanes, capacity and free speed all name a source",
+          "value": 1.0
+        },
+        {
+          "check": "attributes_coded_not_defaulted",
+          "status": "PASS",
+          "detail": "homogeneous attributes combined with weak provenance or no facility differentiation (capacity share 0.277, lane share 0.357, source coverage 1.000, distinct facility medians 5)",
+          "value": {
+            "modal_capacity_share": 0.2767,
+            "modal_lane_share": 0.3573,
+            "source_coverage": 1.0,
+            "distinct_facility_medians": 5
+          }
+        },
+        {
+          "check": "free_speed_in_range",
+          "status": "PASS",
+          "detail": "road links with free speed outside [15, 140] km/h (contextual; 0 connectors excluded)",
+          "value": 0
+        },
+        {
+          "check": "capacity_per_lane_in_range",
+          "status": "PASS",
+          "detail": "road links with capacity per lane outside [300, 2600] (contextual; 0 connectors excluded)",
+          "value": 0
+        }
+      ],
+      "qaqc_flags": [],
+      "profile": {
+        "links": 7965,
+        "modal_capacity_share": 0.2767,
+        "modal_lane_share": 0.3573,
+        "attribute_source_coverage": 1.0,
+        "distinct_capacity_values": 33,
+        "distinct_lane_values": 9,
+        "capacity_by_facility_median": {
+          "bridge": 3500.0,
+          "highway": 5240.0,
+          "ramp": 1490.0,
+          "street": 1570.0,
+          "tunnel": 3500.0,
+          "u_turn": 1050.0
+        }
+      }
+    },
+    {
+      "gate": "G7",
+      "title": "Evidence is sufficient and independent",
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "evidence_matrix_present",
+          "status": "PASS",
+          "detail": "evidence_matrix.csv supplied",
+          "value": 13
+        },
+        {
+          "check": "two_independent_source_families",
+          "status": "PASS",
+          "detail": "distinct source families across the whole submission",
+          "value": [
+            "census",
+            "employment",
+            "employment_od",
+            "gridded_population",
+            "planning_model",
+            "poi_register",
+            "probe_speed",
+            "road_map",
+            "roadway_inventory",
+            "traffic_count",
+            "transit_schedule",
+            "travel_survey"
+          ]
+        },
+        {
+          "check": "required_quantities_have_a_source",
+          "status": "PASS",
+          "detail": "quantities with no named primary source",
+          "value": []
+        },
+        {
+          "check": "high_weight_quantities_have_two_families",
+          "status": "PASS",
+          "detail": "quantities that require two independent families but do not have them",
+          "value": []
+        },
+        {
+          "check": "evidence_minimum_to_rank",
+          "status": "PASS",
+          "detail": "Stage-1 evidence completeness E (carried sources) must reach 0.35",
+          "value": 1.0
+        },
+        {
+          "check": "evidence_sources_resolve_to_manifest",
+          "status": "PASS",
+          "detail": "evidence sources not found as a layer in connection_manifest.json",
+          "value": []
+        },
+        {
+          "check": "carried_files_match_declared_checksums",
+          "status": "PASS",
+          "detail": "manifest layers whose carried file or fetch record does not hash to the declared checksum",
+          "value": []
+        },
+        {
+          "check": "sources_carried_or_recorded",
+          "status": "PASS",
+          "detail": "manifest layers that are cited only (earn no Stage-1 evidence credit until verified at Stage 2)",
+          "value": []
+        },
+        {
+          "check": "validation_evidence_corroborates",
+          "status": "PASS",
+          "detail": "quantities where independent evidence was obtained and compared but did NOT corroborate the model. This does not fail the gate - agreement is scored by the external-validation component, not by G7 - but it must not be read as a pass",
+          "value": []
+        }
+      ]
+    }
+  ],
+  "gate_summary": "8 of 8 passed",
+  "gates_failed": [],
+  "gates_warned": [],
+  "evidence": {
+    "evidence_score": 1.0,
+    "evidence_score_declared": 1.0,
+    "evidence_score_note": "evidence_score credits carried or recorded sources only (Stage 1); evidence_score_declared is what the matrix claims and is verified at Stage 2",
+    "provenance": {
+      "pl2020_ny_p00": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "zonal demography": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_ny_p01": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_ny_p02": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_ny_p03": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_ny_p04": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_ny_p05": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_nj_p00": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "pl2020_nj_p01": {
+        "publisher": "services.arcgis.com",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "publisher services.arcgis.com is not in the registry; verified at Stage 2 only"
+      },
+      "ny_wac_S000_JT01_2024": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_ny_wac_S000_JT01_2024.json (2026-11-28T16:33:45.304027+00:00)"
+      },
+      "residence/workplace employed persons": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/nj_rac_S000_JT01_2024.json (2026-11-28T05:56:19.650692+00:00)"
+      },
+      "ny_rac_S000_JT01_2024": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/ny_rac_S000_JT01_2024.json (2026-11-28T05:56:29.693566+00:00)"
+      },
+      "nj_wac_S000_JT01_2024": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_nj_wac_S000_JT01_2024.json (2026-11-28T16:33:43.382146+00:00)"
+      },
+      "nj_rac_S000_JT01_2024": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/nj_rac_S000_JT01_2024.json (2026-11-28T05:56:19.650692+00:00)"
+      },
+      "lodes_od_main": {
+        "publisher": "us_census_bureau",
+        "family": "employment_od",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/lodes_od_main.json (2026-11-28T07:32:44.544187+00:00)"
+      },
+      "home/work OD exposure": {
+        "publisher": "us_census_bureau",
+        "family": "employment_od",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3fcf62d381583b92_ny_od_aux_JT01_2024.csv.gz"
+      },
+      "lodes_od_aux": {
+        "publisher": "us_census_bureau",
+        "family": "employment_od",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3fcf62d381583b92_ny_od_aux_JT01_2024.csv.gz"
+      },
+      "lodes_xwalk": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/lodes_xwalk.json (2026-11-28T05:56:28.540590+00:00)"
+      },
+      "Census geography linkage": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/lodes_xwalk.json (2026-11-28T05:56:28.540590+00:00)"
+      },
+      "rhts_gazetteer": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/14956bea3747eb01_tracts36_2010.tsv"
+      },
+      "2010 tract internal points": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/14956bea3747eb01_tracts36_2010.tsv"
+      },
+      "rhts_gazetteer_us": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_rhts_gazetteer_us.json (2026-11-28T16:34:05.335727+00:00)"
+      },
+      "2010 regional tract internal points": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_rhts_gazetteer_us.json (2026-11-28T16:34:05.335727+00:00)"
+      },
+      "rhts_diary": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/rhts_diary.json (2026-11-28T05:01:49.028370+00:00)"
+      },
+      "regional diary for daily person OD, purposes, modes, periods": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/rhts_diary.json (2026-11-28T05:01:49.028370+00:00)"
+      },
+      "rhts_published_charts": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c66bf34131b89571_Executive_Summary_2014.pdf"
+      },
+      "regional household generation, geographic destinations, mode and departure-time controls": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c66bf34131b89571_Executive_Summary_2014.pdf"
+      },
+      "rhts_user_manual": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/2b42f736e294dec7_Users_Manual.pdf"
+      },
+      "public data use terms and diary definitions": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/2b42f736e294dec7_Users_Manual.pdf"
+      },
+      "trb365": {
+        "publisher": "trb",
+        "family": "published_rate",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/trb365.json (2026-11-28T05:10:39.598598+00:00)"
+      },
+      "signalized capacity conditional comparison": {
+        "publisher": "trb",
+        "family": "published_rate",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/trb365.json (2026-11-28T05:10:39.598598+00:00)"
+      },
+      "nyc_lion": {
+        "publisher": "nyc_dot",
+        "family": "roadway_inventory",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_nyc_lion.json (2026-11-28T16:34:26.541576+00:00)"
+      },
+      "directed road geometry, declared speed, and through lanes": {
+        "publisher": "nyc_dot",
+        "family": "roadway_inventory",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/s6_nyc_lion.json (2026-11-28T16:34:26.541576+00:00)"
+      },
+      "nysdot_lhi": {
+        "publisher": "nysdot",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7f94dd05f867444b_nysdot_local_streets_2025.pdf"
+      },
+      "capacity construction inventory": {
+        "publisher": "nysdot",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7f94dd05f867444b_nysdot_local_streets_2025.pdf"
+      },
+      "nysdot_static_2025_inventory": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/60e06be25df42d68_nysdot_2024_25_aadt.gdb.zip"
+      },
+      "NYSDOT 2024\u201325 statewide annual average daily traffic and road classes; use of 2024 assigned section AADT and 2025 structural fields separately documented": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/60e06be25df42d68_nysdot_2024_25_aadt.gdb.zip"
+      },
+      "fhwa_hpms": {
+        "publisher": "www.fhwa.dot.gov",
+        "family": "published_rate",
+        "status": "unregistered",
+        "detail": "registered publisher fhwa does not publish family published_rate"
+      },
+      "baseline design reference": {
+        "publisher": "www.fhwa.dot.gov",
+        "family": "published_rate",
+        "status": "unregistered",
+        "detail": "registered publisher fhwa does not publish family published_rate"
+      },
+      "geography_nyc_boroughs": {
+        "publisher": "nyc_open_data",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/be770a4463b68c2b_nyc_boroughs.geojson"
+      },
+      "physical extent / bridge extension": {
+        "publisher": "maps.nj.gov",
+        "family": "roadway_inventory",
+        "status": "unregistered",
+        "detail": "publisher maps.nj.gov is not in the registry; verified at Stage 2 only"
+      },
+      "geography_nj_land": {
+        "publisher": "maps.nj.gov",
+        "family": "roadway_inventory",
+        "status": "unregistered",
+        "detail": "publisher maps.nj.gov is not in the registry; verified at Stage 2 only"
+      },
+      "panynj_speed": {
+        "publisher": "www.panynj.gov",
+        "family": "roadway_inventory",
+        "status": "unregistered",
+        "detail": "publisher www.panynj.gov is not in the registry; verified at Stage 2 only"
+      },
+      "six crossing terminal speed attributes": {
+        "publisher": "www.panynj.gov",
+        "family": "roadway_inventory",
+        "status": "unregistered",
+        "detail": "publisher www.panynj.gov is not in the registry; verified at Stage 2 only"
+      },
+      "cms_cms2024_trips": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/96a83ce24991726a_cms2024_trips.csv"
+      },
+      "citywide linked-diary contextual crosscheck": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/96a83ce24991726a_cms2024_trips.csv"
+      },
+      "cms_cms2024_days": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/5451467595db7944_cms2024_days.csv"
+      },
+      "CMS survey day weights": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/5451467595db7944_cms2024_days.csv"
+      },
+      "mta_gtfs": {
+        "publisher": "mta_nyc",
+        "family": "transit_schedule",
+        "status": "carried",
+        "detail": "carried as evidence/sources/acb122715bd90aea_gtfs_subway.zip"
+      },
+      "MTA station identities and transfer minima": {
+        "publisher": "mta_nyc",
+        "family": "transit_schedule",
+        "status": "carried",
+        "detail": "carried as evidence/sources/acb122715bd90aea_gtfs_subway.zip"
+      },
+      "mta_oct_schedule": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "archived MTA scheduled stop records": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_station_register": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "MTA station complex registry": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "nyc_bike_routes": {
+        "publisher": "nyc_open_data",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/6406b321aa49d31e_bike_routes_boro1.geojson"
+      },
+      "designated bicycle facilities, combined with connection-eligible LION streets": {
+        "publisher": "nyc_open_data",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/6406b321aa49d31e_bike_routes_boro1.geojson"
+      },
+      "census_county": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/abcc8720d669e793_census_county_2024.csv"
+      },
+      "county-level population control": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/abcc8720d669e793_census_county_2024.csv"
+      },
+      "nyc_aps": {
+        "publisher": "nyc_open_data",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/a5aca5385829df16_aps_2023.csv"
+      },
+      "physical signal installation check": {
+        "publisher": "nyc_open_data",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/a5aca5385829df16_aps_2023.csv"
+      },
+      "atr_reserved": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/67e42b0a78c313e6_atr_weekday_am_2014_2026.csv"
+      },
+      "independent all-vehicle AM traffic context": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/67e42b0a78c313e6_atr_weekday_am_2014_2026.csv"
+      },
+      "census_tigerweb_2020": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/fc0ca19393ab35c4_tigerweb_census2020_blocks.pjson"
+      },
+      "2020 population and census block internal points": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/fc0ca19393ab35c4_tigerweb_census2020_blocks.pjson"
+      },
+      "jrc_ghs_pop_2020": {
+        "publisher": "ghsl",
+        "family": "gridded_population",
+        "status": "carried",
+        "detail": "carried as evidence/sources/a9094b758b38b041_GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C12.zip"
+      },
+      "independent 2020 resident population estimate": {
+        "publisher": "ghsl",
+        "family": "gridded_population",
+        "status": "carried",
+        "detail": "carried as evidence/sources/a9094b758b38b041_GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C12.zip"
+      },
+      "osm_speed_changeset_139868192": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/changeset_139868192.json"
+      },
+      "speed-tag edit history": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_5672991_26.json"
+      },
+      "osm_speed_changeset_42166412": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/changeset_42166412.json"
+      },
+      "osm_speed_way_167922070_3": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_167922070_3.json"
+      },
+      "osm_speed_way_167922070_4": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_167922070_4.json"
+      },
+      "osm_speed_way_5672036_15": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_5672036_15.json"
+      },
+      "osm_speed_way_5672036_16": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_5672036_16.json"
+      },
+      "osm_speed_way_5672991_25": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_5672991_25.json"
+      },
+      "osm_speed_way_5672991_26": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/way_5672991_26.json"
+      },
+      "nycdot_corridor_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/bb907d7b1257ac68_traffic_hourly_manhattan_20241009_am.csv"
+      },
+      "observed FDR corridor travel time, am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/bb907d7b1257ac68_traffic_hourly_manhattan_20241009_am.csv"
+      },
+      "nycdot_corridor_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/b2da6a378a3db220_traffic_hourly_manhattan_20241009_night.csv"
+      },
+      "observed FDR corridor travel time, night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/b2da6a378a3db220_traffic_hourly_manhattan_20241009_night.csv"
+      },
+      "trmg2_capacity": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/fd7624d4d826686d_trmg2_capacity.csv"
+      },
+      "external cross-region planning capacity comparison on matched NYSDOT urban inventory streets": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/fd7624d4d826686d_trmg2_capacity.csv"
+      },
+      "nycdot_midtown_ezpass_20241009": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7f7ad32536e6333a_midtown_ezpass_20241009_am.csv"
+      },
+      "NYC DOT historical E-ZPass travel times, Manhattan AM street cross-check": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7f7ad32536e6333a_midtown_ezpass_20241009_am.csv"
+      },
+      "nyc_dohmh_2024_inspected_active_cohort": {
+        "publisher": "nyc_open_data",
+        "family": "poi_register",
+        "status": "carried",
+        "detail": "carried as evidence/sources/585c08e2cd6850c8_dohmh_2024_manhattan.csv"
+      },
+      "Manhattan active restaurant/college cafeteria establishment geography restricted to inspections in 2024": {
+        "publisher": "nyc_open_data",
+        "family": "poi_register",
+        "status": "carried",
+        "detail": "carried as evidence/sources/585c08e2cd6850c8_dohmh_2024_manhattan.csv"
+      },
+      "nycdot_fdr_20241002_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241002_am.receipt.json (2026-11-28T06:21:56.7677408Z)"
+      },
+      "FDR corridor history check, am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241030_am.receipt.json (2026-11-28T06:28:47.1258616Z)"
+      },
+      "nycdot_fdr_20241002_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241002_night.receipt.json (2026-11-28T06:21:50.0203385Z)"
+      },
+      "FDR corridor history check, night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241030_night.receipt.json (2026-11-28T06:28:39.4142504Z)"
+      },
+      "nycdot_fdr_20241009_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241009_am.receipt.json (2026-11-28T06:24:35.4402629Z)"
+      },
+      "nycdot_fdr_20241009_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241009_night.receipt.json (2026-11-28T06:24:24.1505545Z)"
+      },
+      "nycdot_fdr_20241016_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241016_am.receipt.json (2026-11-28T06:22:08.3758081Z)"
+      },
+      "nycdot_fdr_20241016_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241016_night.receipt.json (2026-11-28T06:22:05.1485608Z)"
+      },
+      "nycdot_fdr_20241023_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241023_am.receipt.json (2026-11-28T06:28:26.3444931Z)"
+      },
+      "nycdot_fdr_20241023_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241023_night.receipt.json (2026-11-28T06:28:11.8483744Z)"
+      },
+      "nycdot_fdr_20241030_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241030_am.receipt.json (2026-11-28T06:28:47.1258616Z)"
+      },
+      "nycdot_fdr_20241030_night": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record evidence/fdr_history/raw/fdr_20241030_night.receipt.json (2026-11-28T06:28:39.4142504Z)"
+      },
+      "subwaydatanyc_rt_20241009": {
+        "publisher": "data.subwaydata.nyc",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "publisher data.subwaydata.nyc is not in the registry; verified at Stage 2 only"
+      },
+      "Contextual comparison with archived GTFS-realtime stop updates": {
+        "publisher": "data.subwaydata.nyc",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "publisher data.subwaydata.nyc is not in the registry; verified at Stage 2 only"
+      },
+      "subwaydatanyc_rt_20241016": {
+        "publisher": "data.subwaydata.nyc",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "publisher data.subwaydata.nyc is not in the registry; verified at Stage 2 only"
+      },
+      "mta_oct16_platform_page_0": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "MTA dated timetable for second-Wednesday service comparison": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_oct16_platform_page_5000": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_oct16_platform_page_10000": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_oct16_platform_page_15000": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_oct16_platform_page_20000": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "mta_oct16_platform_page_25000": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "midtown_blocktime_train_20241002_csv": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-02.csv.json (2026-11-28T07:31:41.370595+00:00)"
+      },
+      "supplemental train observation 2024-10-02": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-02.csv.json (2026-11-28T07:31:41.370595+00:00)"
+      },
+      "midtown_blocktime_train_20241002_count": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-02.count.json (2026-11-28T07:31:35.386040+00:00)"
+      },
+      "supplemental train publisher row-count check 2024-10-02": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-02.count.json (2026-11-28T07:31:35.386040+00:00)"
+      },
+      "midtown_blocktime_train_20241016_csv": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-16.csv.json (2026-11-28T07:31:49.950540+00:00)"
+      },
+      "supplemental train observation 2024-10-16": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-16.csv.json (2026-11-28T07:31:49.950540+00:00)"
+      },
+      "midtown_blocktime_train_20241016_count": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-16.count.json (2026-11-28T07:31:46.212663+00:00)"
+      },
+      "supplemental train publisher row-count check 2024-10-16": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/train/2024-10-16.count.json (2026-11-28T07:31:46.212663+00:00)"
+      },
+      "midtown_blocktime_test_20241106_csv": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-06.csv.json (2026-11-28T07:33:58.637091+00:00)"
+      },
+      "supplemental test observation 2024-11-06": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-06.csv.json (2026-11-28T07:33:58.637091+00:00)"
+      },
+      "midtown_blocktime_test_20241106_count": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-06.count.json (2026-11-28T07:33:55.238468+00:00)"
+      },
+      "supplemental test publisher row-count check 2024-11-06": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-06.count.json (2026-11-28T07:33:55.238468+00:00)"
+      },
+      "midtown_blocktime_test_20241113_csv": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-13.csv.json (2026-11-28T07:34:04.088266+00:00)"
+      },
+      "supplemental test observation 2024-11-13": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-13.csv.json (2026-11-28T07:34:04.088266+00:00)"
+      },
+      "midtown_blocktime_test_20241113_count": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-13.count.json (2026-11-28T07:34:00.224972+00:00)"
+      },
+      "supplemental test publisher row-count check 2024-11-13": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "recorded",
+        "detail": "fetch record review/street_delay/raw/test/2024-11-13.count.json (2026-11-28T07:34:00.224972+00:00)"
+      },
+      "cms_household_2024_residence": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/9c83bb6c141a105d_cms_household_county.csv"
+      },
+      "Citywide Mobility Survey household county lookup for matching home/work scope": {
+        "publisher": "nyc_open_data",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/9c83bb6c141a105d_cms_household_county.csv"
+      },
+      "geofabrik_ny_250101": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_ny_250101.json (2026-11-28T07:59:52.861250+00:00)"
+      },
+      "Dated external transfer check of directional lane inventory across Manhattan Island": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_ny_250101.json (2026-11-28T07:59:52.861250+00:00)"
+      },
+      "osm_hour_35137_speed_survey": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/f26ee66d2016aa2d_hour_35137.osc.gz"
+      },
+      "Frozen hourly OSM database replication archive; original surveyed posted-limit changeset with 3 matched Midtown ways": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/f26ee66d2016aa2d_hour_35137.osc.gz"
+      },
+      "osm_2016_geometry_node_1762438249_3": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_1762438249_3.json"
+      },
+      "Versioned coordinate in the 2016 Midtown speed survey geometries": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_593921860_2.json"
+      },
+      "osm_2016_geometry_node_2351532371_3": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_2351532371_3.json"
+      },
+      "osm_2016_geometry_node_2435108432_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_2435108432_1.json"
+      },
+      "osm_2016_geometry_node_2435108448_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_2435108448_1.json"
+      },
+      "osm_2016_geometry_node_2435108461_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_2435108461_1.json"
+      },
+      "osm_2016_geometry_node_2435108464_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_2435108464_1.json"
+      },
+      "osm_2016_geometry_node_3944708050_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_3944708050_1.json"
+      },
+      "osm_2016_geometry_node_3955360018_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_3955360018_1.json"
+      },
+      "osm_2016_geometry_node_3955360019_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_3955360019_1.json"
+      },
+      "osm_2016_geometry_node_3955360021_1": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_3955360021_1.json"
+      },
+      "osm_2016_geometry_node_42428303_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42428303_6.json"
+      },
+      "osm_2016_geometry_node_42430350_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42430350_6.json"
+      },
+      "osm_2016_geometry_node_42435677_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42435677_6.json"
+      },
+      "osm_2016_geometry_node_42437363_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42437363_6.json"
+      },
+      "osm_2016_geometry_node_42439972_4": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42439972_4.json"
+      },
+      "osm_2016_geometry_node_42439994_7": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42439994_7.json"
+      },
+      "osm_2016_geometry_node_42443804_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42443804_6.json"
+      },
+      "osm_2016_geometry_node_42445020_7": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42445020_7.json"
+      },
+      "osm_2016_geometry_node_42445916_6": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42445916_6.json"
+      },
+      "osm_2016_geometry_node_42452353_7": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42452353_7.json"
+      },
+      "osm_2016_geometry_node_42452365_7": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_42452365_7.json"
+      },
+      "osm_2016_geometry_node_561042203_5": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_561042203_5.json"
+      },
+      "osm_2016_geometry_node_593921860_2": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as pipeline/params/posted_speed_versions/dated_survey/node_593921860_2.json"
+      },
+      "osm_replication_minute_5714519": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/6785fc4abd6bd2bf_minute_5714519.osc.gz"
+      },
+      "Date-pinned OSM lane tags in one original, immutable replication minute": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/6785fc4abd6bd2bf_minute_5714519.osc.gz"
+      },
+      "nycdot_midtown_ezpass_five_wednesdays_2024": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/377738836039c661_nycdot_ezpass_five_wednesdays.csv"
+      },
+      "NYC DOT Midtown in Motion reader travel times on five fall 2024 weekday mornings": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/377738836039c661_nycdot_ezpass_five_wednesdays.csv"
+      },
+      "acs2024_resident_commute": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/ebb24b780a355c46_acs2024_commute.json"
+      },
+      "resident work-mode check": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/ebb24b780a355c46_acs2024_commute.json"
+      },
+      "mta_oct24_tunnel_hours": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/af13420eeab46ba5_mta_oct24_tunnel_hours.csv"
+      },
+      "tunnel period checks": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/af13420eeab46ba5_mta_oct24_tunnel_hours.csv"
+      },
+      "trmg2_congested_speed": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1cc7d05ed35ddba2_trmg2_vdf.csv"
+      },
+      "Triangle Regional Model Generation 2 speed modifiers and volume-delay parameters": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1cc7d05ed35ddba2_trmg2_vdf.csv"
+      },
+      "mta_nov24_tunnel_hours": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c564bb4b3f247048_mta_nov24_tunnel_hours.csv"
+      },
+      "Independent November two-tunnel timing transfer diagnostic": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c564bb4b3f247048_mta_nov24_tunnel_hours.csv"
+      },
+      "mta_qmt_eastbound_hourly_oct24": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7e4be672a48f7720_qmt_toll.csv"
+      },
+      "MTA Bridges and Tunnels reconciled crossings by clock hour, facility, direction and toll class": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7e4be672a48f7720_qmt_toll.csv"
+      },
+      "nycdot_qmt_travel_oct24": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/edc414e83f888d12_qmt_speed.csv"
+      },
+      "NYC DOT five-minute measured travel time and status on the eastbound Queens Midtown Tunnel": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/edc414e83f888d12_qmt_speed.csv"
+      },
+      "nycdot_qmt_hourly_duration_oct24": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/8398488ce94a4b18_qmt_duration.csv"
+      },
+      "Publisher-computed hourly corridor travel time, sample count and long-traversal counts for three fixed duration cutoffs": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/8398488ce94a4b18_qmt_duration.csv"
+      },
+      "acs2021_ny_tract_commute": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/eec67d8b5e7f33f3_20215ny0027000.zip"
+      },
+      "ACS 2017\u20132021 NY state sequence 27 with means of transportation to work; original estimate and MOE archive": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/eec67d8b5e7f33f3_20215ny0027000.zip"
+      },
+      "acs2021_ny_tract_geography": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1c39d89caf596acd_g20215ny.csv"
+      },
+      "Official geography-index crosswalk for 2021 sequence files": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1c39d89caf596acd_g20215ny.csv"
+      },
+      "acs2021_b08301_column_lookup": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7693d2fd10c42950_lookup2021.txt"
+      },
+      "Official table locator and column definitions for original 2021 sequence files": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7693d2fd10c42950_lookup2021.txt"
+      },
+      "acs2024_nyc_tract_commute": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1c5356e5e5bc72ce_api_csv.json"
+      },
+      "US Census Bureau data.census.gov B08301, estimates and margins, all 310 New York County tracts": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1c5356e5e5bc72ce_api_csv.json"
+      },
+      "tiger2020_nycounty_tract_controls": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7db5623f612b0adc_tribunepop.pjson"
+      },
+      "TIGERweb 2020 Census tract population totals and internal points": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/7db5623f612b0adc_tribunepop.pjson"
+      },
+      "m21_2024sep_stops": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "two direction stop coordinates and boarding/alighting flags": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "m21_2024sep_shapes": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "historical M21 direction-specific shapes": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "m21_20241009_service": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "October 9 M21 major-stop schedule 06:00-11:00": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "m21_transfers_subway_2024": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "2024 subway entrance coordinates and directional access": {
+        "publisher": "data.ny.gov",
+        "family": "transit_schedule",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family transit_schedule"
+      },
+      "trmg2_m21_bus_supply": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/e030e4368e2770cc_trmg2_bus_speeds.csv"
+      },
+      "Local and express bus operating speed model by urban context and road type": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/e030e4368e2770cc_trmg2_bus_speeds.csv"
+      },
+      "mta_m21_operated_sections": {
+        "publisher": "data.ny.gov",
+        "family": "probe_speed",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family probe_speed"
+      },
+      "Realized M21 Wednesday service time and traversal counts between consecutive timing points": {
+        "publisher": "data.ny.gov",
+        "family": "probe_speed",
+        "status": "unregistered",
+        "detail": "registered publisher nysdot does not publish family probe_speed"
+      },
+      "nycdot_midtown_ezpass_dec24_sbo_holdout": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/13fdc75542d0b730_nycdot_sbo_dec_holdout.csv"
+      },
+      "NYC DOT December 2024 double-held-out Midtown probe windows": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/13fdc75542d0b730_nycdot_sbo_dec_holdout.csv"
+      },
+      "mta_carey_oct24_reconciled_check": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1b2681e2e653b9d5_mta_carey_oct24_reconciled.csv"
+      },
+      "Hugh L Carey Tunnel withheld all-vehicle exit comparison": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/1b2681e2e653b9d5_mta_carey_oct24_reconciled.csv"
+      },
+      "nycdot_2023_manhattan_probe_four_wednesdays": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/2ceca68c0b92ae9b_nycdot_2023_four_am.csv"
+      },
+      "Independent NYC DOT electronic-tag operations on Manhattan local streets, 2023": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/2ceca68c0b92ae9b_nycdot_2023_four_am.csv"
+      },
+      "nycdot_atr_2023_25_0710": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c522c98480248b37_nycdot_atr_2023_25_0710.csv"
+      },
+      "NYC DOT independently measured weekday road counts": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3298102766997151_nycdot_manual_classes_2023_25_0710.csv"
+      },
+      "nycdot_manual_classes_2023_25_0710": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3298102766997151_nycdot_manual_classes_2023_25_0710.csv"
+      },
+      "trmg2_fc_count_validation": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/5402af8d1b5746d2_trmg2_fc_count_validation.csv"
+      },
+      "TRMG2 roadway assignment validation by functional class": {
+        "publisher": "trmg2",
+        "family": "planning_model",
+        "status": "carried",
+        "detail": "carried as evidence/sources/5402af8d1b5746d2_trmg2_fc_count_validation.csv"
+      },
+      "geofabrik_ny_261101": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_ny_261101.json (2026-11-28T15:59:17.867089+00:00)"
+      },
+      "Manhattan Island shoreline geometry, Hudson fixed crossings, Midtown lane and speed transfer": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_ny_261101.json (2026-11-28T15:59:17.867089+00:00)"
+      },
+      "geofabrik_nj_261101": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_nj_261101.json (2026-11-28T16:03:16.486884+00:00)"
+      },
+      "New Jersey fixed tunnel and bridge approach geometry": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "recorded",
+        "detail": "fetch record evidence/receipts/geofabrik_nj_261101.json (2026-11-28T16:03:16.486884+00:00)"
+      },
+      "osm_geo_minute_7385261": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/65d90c8dea6a0059_minute_7385261.osc.gz"
+      },
+      "OSM change data for updated GWB carriageways and vertices": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/0b3851dcbd376120_minute_7380135.osc.gz"
+      },
+      "osm_geo_minute_7380135": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/0b3851dcbd376120_minute_7380135.osc.gz"
+      },
+      "nycdot_atr_2015_24_am_sites": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/cb6ace60bd614d5e_nycdot_atr_2015_24_am_sites.csv"
+      },
+      "NYC DOT automated count recorder quarter-hour summaries": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/cb6ace60bd614d5e_nycdot_atr_2015_24_am_sites.csv"
+      },
+      "nycdot_historical_atr_2015_21_am": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c8a5ed8f1a3ff9ea_nycdot_historical_atr_2015_21_am.csv"
+      },
+      "NYC DOT archived directional hourly road counts": {
+        "publisher": "nyc_open_data",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c8a5ed8f1a3ff9ea_nycdot_historical_atr_2015_21_am.csv"
+      },
+      "nysdot_region11_2019_hourly": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/06b02230aa6c4ad9_nysdot_region11_2019_hourly.zip"
+      },
+      "NYSDOT 2019 Region 11 average-weekday directional vehicle counts": {
+        "publisher": "nysdot",
+        "family": "traffic_count",
+        "status": "carried",
+        "detail": "carried as evidence/sources/06b02230aa6c4ad9_nysdot_region11_2019_hourly.zip"
+      },
+      "nysdot_2019_new_york_aadt": {
+        "publisher": "nysdot",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/753e15af0f0db8b2_nysdot_2019_new_york_aadt.csv"
+      },
+      "NYSDOT 2019 county station road-name crosswalk from AADT inventory": {
+        "publisher": "nysdot",
+        "family": "roadway_inventory",
+        "status": "carried",
+        "detail": "carried as evidence/sources/753e15af0f0db8b2_nysdot_2019_new_york_aadt.csv"
+      },
+      "nymtc_njtpa_1997_98_rthis": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c43320aae74988e2_1997_98_AnalysisFiles.zip"
+      },
+      "Independent historical regional household weekday person trips": {
+        "publisher": "nymtc",
+        "family": "travel_survey",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c43320aae74988e2_1997_98_AnalysisFiles.zip"
+      },
+      "nycdot_midtown_ezpass_night4": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3cedbfba567d45a0_midtown_night4.csv"
+      },
+      "External free-speed validation": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/3cedbfba567d45a0_midtown_night4.csv"
+      },
+      "uscb_zbp2023_zip_jobs": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "carried",
+        "detail": "carried as evidence/sources/cbp_2023_zbp23totals.zip"
+      },
+      "2023 ZIP Business Patterns all-sector workplace payroll totals": {
+        "publisher": "us_census_bureau",
+        "family": "employment",
+        "status": "carried",
+        "detail": "carried as evidence/sources/cbp_2023_zbp23totals.zip"
+      },
+      "tiger24_water_36061": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_36061_areawater.zip"
+      },
+      "TIGER/Line area water for land-support qualification": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_34003_areawater.zip"
+      },
+      "tiger24_water_36005": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_36005_areawater.zip"
+      },
+      "tiger24_water_36047": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_36047_areawater.zip"
+      },
+      "tiger24_water_36081": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_36081_areawater.zip"
+      },
+      "tiger24_water_34017": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_34017_areawater.zip"
+      },
+      "tiger24_water_34003": {
+        "publisher": "us_census_bureau",
+        "family": "census",
+        "status": "carried",
+        "detail": "carried as evidence/sources/tl_2024_34003_areawater.zip"
+      },
+      "nyc_zcta2020_employment_geometry": {
+        "publisher": "data.cityofnewyork.us",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "registered publisher nyc_open_data does not publish family census"
+      },
+      "NYC open geospatial control for ZIP workplace interpolation: zcta.geojson": {
+        "publisher": "data.cityofnewyork.us",
+        "family": "census",
+        "status": "unregistered",
+        "detail": "registered publisher nyc_open_data does not publish family census"
+      },
+      "nyc_pluto26v3_employment_geometry": {
+        "publisher": "nyc_open_data",
+        "family": "poi_register",
+        "status": "carried",
+        "detail": "carried as evidence/sources/pluto.json"
+      },
+      "NYC open geospatial control for ZIP workplace interpolation: pluto.json": {
+        "publisher": "nyc_open_data",
+        "family": "poi_register",
+        "status": "carried",
+        "detail": "carried as evidence/sources/pluto.json"
+      },
+      "osm_minute_6390502_sammyslaw_signs": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c9322a7c0009276c_osm_minute_6390502_sammyslaw_signs.osc.gz"
+      },
+      "December 2024 Lower Manhattan statutory posted-speed change OSM map changes": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/c9322a7c0009276c_osm_minute_6390502_sammyslaw_signs.osc.gz"
+      },
+      "osm_speed_changeset_160312809": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/0f1cea9932e30786_osm_speed_changeset_160312809.json"
+      },
+      "December 2024 Lower Manhattan statutory posted-speed change OSM edit attribution": {
+        "publisher": "openstreetmap",
+        "family": "road_map",
+        "status": "carried",
+        "detail": "carried as evidence/sources/0f1cea9932e30786_osm_speed_changeset_160312809.json"
+      },
+      "nycdot_nbe_11_routes_8_quarterly_am": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/s6_nycdot_nbe_11_routes_8_quarterly_am.csv"
+      },
+      "NYC DOT end-to-end weekday morning times, 11 directional corridors": {
+        "publisher": "nyc_open_data",
+        "family": "probe_speed",
+        "status": "carried",
+        "detail": "carried as evidence/sources/s6_nycdot_nbe_11_routes_8_quarterly_am.csv"
+      }
+    },
+    "weighted_sum": 38.0,
+    "weight_total": 38.0,
+    "min_to_rank": 0.35,
+    "meets_minimum": true,
+    "rows": [
+      {
+        "quantity": "zone_population",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (census, gridded_population)",
+        "primary_source": "census_tigerweb_2020",
+        "secondary_source": "jrc_ghs_pop_2020",
+        "primary_family": "census",
+        "secondary_family": "gridded_population",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "zone_employment",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (employment, poi_register)",
+        "primary_source": "uscb_zbp2023_zip_jobs",
+        "secondary_source": "nyc_dohmh_2024_inspected_active_cohort",
+        "primary_family": "employment",
+        "secondary_family": "poi_register",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "trip_production",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (travel_survey, census)",
+        "primary_source": "nymtc_njtpa_1997_98_rthis",
+        "secondary_source": "census_tigerweb_2020",
+        "primary_family": "travel_survey",
+        "secondary_family": "census",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "trip_attraction",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (travel_survey, poi_register)",
+        "primary_source": "nymtc_njtpa_1997_98_rthis",
+        "secondary_source": "nyc_dohmh_2024_inspected_active_cohort",
+        "primary_family": "travel_survey",
+        "secondary_family": "poi_register",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "od_matrix",
+        "weight": 4.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (employment_od, travel_survey)",
+        "primary_source": "lodes_od_aux",
+        "secondary_source": "nymtc_njtpa_1997_98_rthis",
+        "primary_family": "employment_od",
+        "secondary_family": "travel_survey",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "mode_share",
+        "weight": 2.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (travel_survey, census)",
+        "primary_source": "nymtc_njtpa_1997_98_rthis",
+        "secondary_source": "acs2021_ny_tract_commute",
+        "primary_family": "travel_survey",
+        "secondary_family": "census",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "tod_factors",
+        "weight": 2.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (travel_survey, traffic_count)",
+        "primary_source": "nymtc_njtpa_1997_98_rthis",
+        "secondary_source": "mta_oct24_tunnel_hours",
+        "primary_family": "travel_survey",
+        "secondary_family": "traffic_count",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "network_lanes",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (roadway_inventory, road_map)",
+        "primary_source": "nysdot_lhi",
+        "secondary_source": "osm_replication_minute_5714519",
+        "primary_family": "roadway_inventory",
+        "secondary_family": "road_map",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "network_free_speed",
+        "weight": 2.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (road_map, probe_speed)",
+        "primary_source": "osm_minute_6390502_sammyslaw_signs",
+        "secondary_source": "nycdot_midtown_ezpass_night4",
+        "primary_family": "road_map",
+        "secondary_family": "probe_speed",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "network_capacity",
+        "weight": 4.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (roadway_inventory, planning_model)",
+        "primary_source": "nysdot_lhi",
+        "secondary_source": "trmg2_capacity",
+        "primary_family": "roadway_inventory",
+        "secondary_family": "planning_model",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "link_volume",
+        "weight": 4.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (traffic_count, planning_model)",
+        "primary_source": "nysdot_static_2025_inventory",
+        "secondary_source": "trmg2_fc_count_validation",
+        "primary_family": "traffic_count",
+        "secondary_family": "planning_model",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "congestion_speed",
+        "weight": 3.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (probe_speed, planning_model)",
+        "primary_source": "nycdot_2023_manhattan_probe_four_wednesdays",
+        "secondary_source": "trmg2_congested_speed",
+        "primary_family": "probe_speed",
+        "secondary_family": "planning_model",
+        "evidence_role": "validation",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      },
+      {
+        "quantity": "transit_supply",
+        "weight": 2.0,
+        "e": 1.0,
+        "e_declared": 1.0,
+        "e_structural": 1.0,
+        "reason": "two independent families and publishers (transit_schedule, planning_model)",
+        "primary_source": "mta_gtfs",
+        "secondary_source": "trmg2_m21_bus_supply",
+        "primary_family": "transit_schedule",
+        "secondary_family": "planning_model",
+        "evidence_role": "construction",
+        "primary_provenance": "carried",
+        "secondary_provenance": "carried"
+      }
+    ],
+    "per_quantity": {
+      "zone_population": 1.0,
+      "zone_employment": 1.0,
+      "trip_production": 1.0,
+      "trip_attraction": 1.0,
+      "od_matrix": 1.0,
+      "mode_share": 1.0,
+      "tod_factors": 1.0,
+      "network_lanes": 1.0,
+      "network_free_speed": 1.0,
+      "network_capacity": 1.0,
+      "link_volume": 1.0,
+      "congestion_speed": 1.0,
+      "transit_supply": 1.0
+    },
+    "per_quantity_structural": {
+      "zone_population": 1.0,
+      "zone_employment": 1.0,
+      "trip_production": 1.0,
+      "trip_attraction": 1.0,
+      "od_matrix": 1.0,
+      "mode_share": 1.0,
+      "tod_factors": 1.0,
+      "network_lanes": 1.0,
+      "network_free_speed": 1.0,
+      "network_capacity": 1.0,
+      "link_volume": 1.0,
+      "congestion_speed": 1.0,
+      "transit_supply": 1.0
+    },
+    "quantities_unsupported": [],
+    "quantities_single_source": [],
+    "quantities_two_families": [
+      "zone_population",
+      "zone_employment",
+      "trip_production",
+      "trip_attraction",
+      "od_matrix",
+      "mode_share",
+      "tod_factors",
+      "network_lanes",
+      "network_free_speed",
+      "network_capacity",
+      "link_volume",
+      "congestion_speed",
+      "transit_supply"
+    ]
+  },
+  "external_validation": {
+    "external_validation_score": 0.6624,
+    "formula": "V = sum_k w_k * c_k * a_k / sum_k w_k; a_k is the coverage-weighted mean agreement over every admissible comparison of quantity k, c_k the widest coverage among them; each weight counts once",
+    "by_quantity": {
+      "zone_population": {
+        "comparisons": 1,
+        "agreement": 0.9111,
+        "coverage": 1.0,
+        "v": 0.9111,
+        "weight": 3.0
+      },
+      "congestion_speed": {
+        "comparisons": 1,
+        "agreement": 0.8012,
+        "coverage": 0.705,
+        "v": 0.5648,
+        "weight": 3.0
+      },
+      "mode_share": {
+        "comparisons": 1,
+        "agreement": 0.927,
+        "coverage": 1.0,
+        "v": 0.927,
+        "weight": 2.0
+      },
+      "tod_factors": {
+        "comparisons": 1,
+        "agreement": 0.9692,
+        "coverage": 1.0,
+        "v": 0.9692,
+        "weight": 2.0
+      },
+      "od_matrix": {
+        "comparisons": 1,
+        "agreement": 0.9299,
+        "coverage": 0.6,
+        "v": 0.5579,
+        "weight": 4.0
+      },
+      "trip_production": {
+        "comparisons": 1,
+        "agreement": 0.6666,
+        "coverage": 1.0,
+        "v": 0.6666,
+        "weight": 3.0
+      },
+      "trip_attraction": {
+        "comparisons": 1,
+        "agreement": 0.6745,
+        "coverage": 1.0,
+        "v": 0.6745,
+        "weight": 3.0
+      },
+      "network_free_speed": {
+        "comparisons": 2,
+        "agreement": 0.7682,
+        "coverage": 1.0,
+        "v": 0.7682,
+        "weight": 2.0
+      },
+      "zone_employment": {
+        "comparisons": 1,
+        "agreement": 0.801,
+        "coverage": 1.0,
+        "v": 0.801,
+        "weight": 3.0
+      },
+      "network_lanes": {
+        "comparisons": 2,
+        "agreement": 0.7962,
+        "coverage": 1.0,
+        "v": 0.7962,
+        "weight": 3.0
+      },
+      "link_volume": {
+        "comparisons": 1,
+        "agreement": 0.6155,
+        "coverage": 1.0,
+        "v": 0.6155,
+        "weight": 4.0
+      },
+      "network_capacity": {
+        "comparisons": 1,
+        "agreement": 0.7943,
+        "coverage": 0.6,
+        "v": 0.4766,
+        "weight": 4.0
+      }
+    },
+    "weight_validated": 36.0,
+    "weight_total": 38.0,
+    "rows": [
+      {
+        "quantity": "zone_population",
+        "weight": 3.0,
+        "metric": "normalised_mae",
+        "evidence_source": "jrc_ghs_pop_2020",
+        "declared_value": 0.0888849711,
+        "recomputed_value": 0.08888497109847412,
+        "declared_minus_recomputed": 0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 100.0% of modelled mass over 90 entities; full credit at 80%",
+        "source_family": "gridded_population",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.9111,
+        "v": 0.9111,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 90 common entities",
+        "human_review": null,
+        "observed_basis": "Independent GHS-POP 2020 R2023A raster release; area-overlap sums on all frozen S2 polygons",
+        "note": "Gridded population model using earlier census controls and built-up data. This diagnoses cross-product agreement, not an independent person enumeration.",
+        "n_compared": 90,
+        "quantity_agreement": 0.9111,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "congestion_speed",
+        "weight": 3.0,
+        "metric": "normalised_mae",
+        "evidence_source": "nycdot_2023_manhattan_probe_four_wednesdays",
+        "declared_value": 0.1987653455,
+        "recomputed_value": 0.1987653454904406,
+        "declared_minus_recomputed": 0.0,
+        "scale": "one_minus",
+        "coverage": 0.705,
+        "coverage_detail": "141 compared entities against a full-credit sample of 200",
+        "source_family": "probe_speed",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.8012,
+        "v": 0.5649,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 141 common entities",
+        "human_review": null,
+        "observed_basis": "Publisher travel distance divided by mean non-overlapping 15-minute window median time, four 2023 Wednesdays 07:00-10:00 NYC. Equal date weight; same 2024 model AM.",
+        "note": "Held-out 2023 AM E-ZPass reader pairs (four 2023 Wednesdays, timestamps >=07:15 so trailing 15-min windows sit inside 07:00-10:00, non-overlapping, >=3 publisher samples per 15-min window, >=3 windows/day, >=2 days). Matched 141 directed B2 mainline links across 30 held-out corridors (>=50% deduplicated projected length coverage, 18 m tolerance). Entire raw reader polylines and model links intersecting the 50 m buffer of all 242 training primitives, the training readers, both southern FDR training paths, and the full six training streets are excluded. Constituent links share corridor harmonic speed; 1-per-corridor harmonic NMAE=0.235, single-link subset (n=13) NMAE=0.273. Audited in evidence/s3_2023_dotspeed/.",
+        "n_compared": 141,
+        "quantity_agreement": 0.8012,
+        "quantity_coverage": 0.705
+      },
+      {
+        "quantity": "mode_share",
+        "weight": 2.0,
+        "metric": "l1_distance",
+        "evidence_source": "nymtc_njtpa_1997_98_rthis",
+        "declared_value": 0.07304520957,
+        "recomputed_value": 0.07304520957148633,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 100.0% of modelled mass over 5 categories; full credit at 100%",
+        "source_family": "travel_survey",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.927,
+        "v": 0.927,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed l1_distance over 5 categories",
+        "human_review": null,
+        "observed_basis": "February 1997 to May 1998 NYMTC/NJTPA RT-HIS; observed linked all-purpose weekday trips; 2003 public-use file, Census-2000 expansion. No temporal rescaling. 14,077 retained linked trips from 2,938 households. Historical tract representatives clipped to the island, other endpoints assigned by the documented M1 market and crossing rule. ",
+        "note": "Historical transfer only. The source was held out from model fitting. The 2010/11 RHTS diary and LODES remain model inputs. Public-use tract positions and gateway choices are approximations. Household frame excludes visitors from outside the 28-county region and commercial traffic. All modeled categories included. Physical scope is all reported household person trips within the modeled market, using the published final expansion weight.",
+        "n_compared": 5,
+        "quantity_agreement": 0.927,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "tod_factors",
+        "weight": 2.0,
+        "metric": "l1_distance",
+        "evidence_source": "nymtc_njtpa_1997_98_rthis",
+        "declared_value": 0.03079812302,
+        "recomputed_value": 0.03079812302177741,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 100.0% of modelled mass over 4 categories; full credit at 100%",
+        "source_family": "travel_survey",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.9692,
+        "v": 0.9692,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed l1_distance over 4 categories",
+        "human_review": null,
+        "observed_basis": "February 1997 to May 1998 NYMTC/NJTPA RT-HIS; observed linked all-purpose weekday trips; 2003 public-use file, Census-2000 expansion. No temporal rescaling. 14,077 retained linked trips from 2,938 households. Historical tract representatives clipped to the island, other endpoints assigned by the documented M1 market and crossing rule. ",
+        "note": "Historical transfer only. The source was held out from model fitting. The 2010/11 RHTS diary and LODES remain model inputs. Public-use tract positions and gateway choices are approximations. Household frame excludes visitors from outside the 28-county region and commercial traffic. All modeled categories included. Physical scope is all reported household person trips within the modeled market, using the published final expansion weight.",
+        "n_compared": 4,
+        "quantity_agreement": 0.9692,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "od_matrix",
+        "weight": 4.0,
+        "metric": "cpc",
+        "evidence_source": "nymtc_njtpa_1997_98_rthis",
+        "declared_value": 0.9299473678,
+        "recomputed_value": 0.9299473677737465,
+        "declared_minus_recomputed": 0.0,
+        "scale": "identity",
+        "coverage": 0.6,
+        "coverage_detail": "observation reached 100.0% of modelled mass over 39 entities; full credit at 50%",
+        "source_family": "travel_survey",
+        "capability": "limited",
+        "capability_cap": 0.6,
+        "a": 0.9299,
+        "v": 0.558,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed cpc over the union of 41 cells (39 observed); each side normalised over its full support",
+        "human_review": null,
+        "observed_basis": "February 1997 to May 1998 NYMTC/NJTPA RT-HIS; observed linked all-purpose weekday trips; 2003 public-use file, Census-2000 expansion. No temporal rescaling. 14,077 retained linked trips from 2,938 households. Historical tract representatives clipped to the island, other endpoints assigned by the documented M1 market and crossing rule. ",
+        "note": "Historical transfer only. The source was held out from model fitting. The 2010/11 RHTS diary and LODES remain model inputs. Public-use tract positions and gateway choices are approximations. Household frame excludes visitors from outside the 28-county region and commercial traffic. The survey sampling plan targets county-level inference. Exploratory subcounty resolution exceeds its design precision; reported location sensitivity and sparse cells are material. parent_CPC_full_union: 0.92994737; household bootstrap percentiles [0.90615010, 0.94251048]. 2,000 stratified household resamples condition on this diary and allocation. County sampling and historical transfer limit inference at finer scales.",
+        "n_compared": 39,
+        "quantity_agreement": 0.9299,
+        "quantity_coverage": 0.6
+      },
+      {
+        "quantity": "trip_production",
+        "weight": 3.0,
+        "metric": "normalised_mae",
+        "evidence_source": "nymtc_njtpa_1997_98_rthis",
+        "declared_value": 0.3333624844,
+        "recomputed_value": 0.33336248440814714,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 98.6% of modelled mass over 78 entities; full credit at 80%",
+        "source_family": "travel_survey",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.6666,
+        "v": 0.6666,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 78 common entities",
+        "human_review": null,
+        "observed_basis": "February 1997 to May 1998 NYMTC/NJTPA RT-HIS; observed linked all-purpose weekday trips; 2003 public-use file, Census-2000 expansion. No temporal rescaling. 14,077 retained linked trips from 2,938 households. Historical tract representatives clipped to the island, other endpoints assigned by the documented M1 market and crossing rule. ",
+        "note": "Historical transfer only. The source was held out from model fitting. The 2010/11 RHTS diary and LODES remain model inputs. Public-use tract positions and gateway choices are approximations. Household frame excludes visitors from outside the 28-county region and commercial traffic. The survey sampling plan targets county-level inference. Exploratory subcounty resolution exceeds its design precision; reported location sensitivity and sparse cells are material. production_NMAE_sampled: 0.33336248; household bootstrap percentiles [0.32803432, 0.40473439]. 2,000 stratified household resamples condition on this diary and allocation. County sampling and historical transfer limit inference at finer scales.",
+        "n_compared": 78,
+        "quantity_agreement": 0.6666,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "trip_attraction",
+        "weight": 3.0,
+        "metric": "normalised_mae",
+        "evidence_source": "nymtc_njtpa_1997_98_rthis",
+        "declared_value": 0.3254906137,
+        "recomputed_value": 0.3254906136625577,
+        "declared_minus_recomputed": 0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 98.1% of modelled mass over 78 entities; full credit at 80%",
+        "source_family": "travel_survey",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.6745,
+        "v": 0.6745,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 78 common entities",
+        "human_review": null,
+        "observed_basis": "February 1997 to May 1998 NYMTC/NJTPA RT-HIS; observed linked all-purpose weekday trips; 2003 public-use file, Census-2000 expansion. No temporal rescaling. 14,077 retained linked trips from 2,938 households. Historical tract representatives clipped to the island, other endpoints assigned by the documented M1 market and crossing rule. ",
+        "note": "Historical transfer only. The source was held out from model fitting. The 2010/11 RHTS diary and LODES remain model inputs. Public-use tract positions and gateway choices are approximations. Household frame excludes visitors from outside the 28-county region and commercial traffic. The survey sampling plan targets county-level inference. Exploratory subcounty resolution exceeds its design precision; reported location sensitivity and sparse cells are material. attraction_NMAE_sampled: 0.32549061; household bootstrap percentiles [0.30483832, 0.38892534]. 2,000 stratified household resamples condition on this diary and allocation. County sampling and historical transfer limit inference at finer scales.",
+        "n_compared": 78,
+        "quantity_agreement": 0.6745,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "network_free_speed",
+        "weight": 2.0,
+        "metric": "normalised_mae",
+        "evidence_source": "nycdot_midtown_ezpass_night4",
+        "declared_value": 0.2209149177,
+        "recomputed_value": 0.22091491774852426,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "134 compared entities against a full-credit sample of 100",
+        "source_family": "probe_speed",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.7791,
+        "v": 0.7791,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 134 common entities",
+        "human_review": null,
+        "observed_basis": "Overnight (02:15-05:00) 85th-percentile E-ZPass speeds from qualifying nights, observed once per reader corridor. 31 held-out corridors map to 134 directed model links; each constituent link receives its corridor's P85 speed, so those links share one observation. The sensitivity subset contains 15 links that individually satisfy the endpoint and length criteria: each link endpoint is within 20 m of the corresponding reader-path endpoint, and the link's geometric length is within 15% of the published path length. A qualifying link may belong to a corridor with other matched links.",
+        "note": "Overnight (02:15-05:00) 85th-percentile E-ZPass speeds strictly from qualifying nights (>=3 windows/night, >=2 nights, four Oct-Nov 2024 Wednesdays) matched to 134 directed B2 links across 31 held-out corridors (>=50% deduplicated projected coverage, 18 m tolerance). Entire raw polylines and model links intersecting the 50 m buffer of all 242 training primitives, the training readers, both southern FDR training paths, and the full six training streets are excluded. Constituent links share corridor P85 speed; 1-per-corridor NMAE=0.298, single-link subset (n=15) NMAE=0.405. Signals and night traffic affect probe speed.",
+        "n_compared": 134,
+        "quantity_agreement": 0.7682,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "zone_employment",
+        "weight": 3.0,
+        "metric": "normalised_mae",
+        "evidence_source": "uscb_zbp2023_zip_jobs",
+        "declared_value": 0.1989664173,
+        "recomputed_value": 0.19896641733587309,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 87.0% of modelled mass over 50 entities; full credit at 80%",
+        "source_family": "employment",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.801,
+        "v": 0.801,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 50 common entities",
+        "human_review": null,
+        "observed_basis": "ZIP-level payroll counts allocated by external commercial floor shares; support measured over cell land.",
+        "note": "Independent March 2023 Census private establishment payroll versus 2024 LODES primary jobs. Frozen eligibility: core or buffer cell with at least one hectare of land, at least 99% of that land covered by supported New York County postal polygons. Water mask: six 2024 TIGER/Line area-water county files. 2020 ZCTAs and PLUTO 26v3 nonresidential floor area allocate ZIP counts. No model employment enters the geographic screen. ZIPs without polygons, nonpayroll workers, administrative overlap and correlated interpolation errors limit inference; units are not cell-level enumerations.",
+        "n_compared": 50,
+        "quantity_agreement": 0.801,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "network_lanes",
+        "weight": 3.0,
+        "metric": "agreement_rate",
+        "evidence_source": "osm_replication_minute_5714519",
+        "declared_value": 0.7852941176,
+        "recomputed_value": 0.7852941176470588,
+        "declared_minus_recomputed": -0.0,
+        "scale": "identity",
+        "coverage": 1.0,
+        "coverage_detail": "340 compared entities against a full-credit sample of 100",
+        "source_family": "road_map",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.7853,
+        "v": 0.7853,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed agreement_rate over 340 common entities",
+        "human_review": null,
+        "observed_basis": "Frozen OSMChange raw way version, direction, lane tag and ordered nodes; dates assigned independently of lane agreement. Geofabrik snapshot supplies coordinates. Official borough polygon supplies island scope.",
+        "note": "Selection by source-byte stability and maximum complete coverage. A single unrelated language-name fix touched all included ways. Coverage and percentages refer only to this cohort. Broad 2025 mapping and newer Midtown remain visible. Observations were rematched on the fixed complete acquisition inventory. The comparison uses the actual retained macro-network direction for every observed value.",
+        "n_compared": 340,
+        "quantity_agreement": 0.7962,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "link_volume",
+        "weight": 4.0,
+        "metric": "spearman_rank_correlation",
+        "evidence_source": "nysdot_static_2025_inventory",
+        "declared_value": 0.6154821797,
+        "recomputed_value": 0.6154821796828563,
+        "declared_minus_recomputed": 0.0,
+        "scale": "clamp_positive",
+        "coverage": 1.0,
+        "coverage_detail": "observation reached 28.2% of modelled mass over 2681 entities; full credit at 20%",
+        "source_family": "traffic_count",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.6155,
+        "v": 0.6155,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed spearman_rank_correlation over 2681 common entities",
+        "human_review": null,
+        "observed_basis": "NYSDOT published 2024 all-vehicle AADT on 288 Manhattan state sections. Sections marked Y in the source Oneway field take the full published value (801 directed model links); sections not marked Y are treated as two-way for an assumed 0.5/0.5 directional split (1,880 directed model links), which is a modelling assumption rather than a measured directional count. Sibling model links share one section observation.",
+        "note": "NYSDOT 2024 published all-vehicle AADT matched to 2681 directed B2 mainline links across 288 Manhattan state sections (801 model links on sections marked Y receive the full value, 1880 links on sections not marked Y receive an assumed half share; 28.15% of modeled AM flow). Entire raw RCSTA sections and model links intersecting the 50 m buffer of all 242 training primitives, the training readers, both original southern FDR training paths, and full-length centerlines of the 6 training streets are excluded; ambiguous opposite-direction one-way sections are excluded. Sibling links share section estimates; independent section sensitivity (midpoint rho=0.531, equal-section length-weighted rho=0.572) and disposition ledger are in evidence/s6_volume/.",
+        "n_compared": 2681,
+        "quantity_agreement": 0.6155,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "network_lanes",
+        "weight": 3.0,
+        "metric": "agreement_rate",
+        "evidence_source": "nysdot_lhi",
+        "declared_value": 0.8070175439,
+        "recomputed_value": 0.8070175438596491,
+        "declared_minus_recomputed": 0.0,
+        "scale": "identity",
+        "coverage": 1.0,
+        "coverage_detail": "456 compared entities against a full-credit sample of 100",
+        "source_family": "roadway_inventory",
+        "capability": "yes",
+        "capability_cap": 1.0,
+        "a": 0.807,
+        "v": 0.807,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed agreement_rate over 456 common entities",
+        "human_review": null,
+        "observed_basis": "Published lane count on unique one-way road inventory intervals",
+        "note": "NYSDOT 2025 Local Highway Inventory physical one-way lane count compared with NYC DCP LION 24D; every lane of every member in 456 matched macro directions is verified against the unmodified DCP field Number_Travel_Lanes. Match uses route interval, street, geometry, both sources' one-way declaration, and zero lane-count comparisons. 69 state intervals; 207 directions shared RIS links with capacity preprocessing, while model lane counts came exclusively from LION. 0 overlap the OSM lane check. Upstream city/state field reporting can overlap, and several directions share a single published state interval. Treat as an inventory cross-product check.",
+        "n_compared": 456,
+        "quantity_agreement": 0.7962,
+        "quantity_coverage": 1.0
+      },
+      {
+        "quantity": "network_capacity",
+        "weight": 4.0,
+        "metric": "normalised_mae",
+        "evidence_source": "trmg2_capacity",
+        "declared_value": 0.2056802565,
+        "recomputed_value": 0.20568025652771416,
+        "declared_minus_recomputed": -0.0,
+        "scale": "one_minus",
+        "coverage": 0.6,
+        "coverage_detail": "111 compared entities against a full-credit sample of 100",
+        "source_family": "planning_model",
+        "capability": "limited",
+        "capability_cap": 0.6,
+        "a": 0.7943,
+        "v": 0.4766,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 111 common entities",
+        "human_review": null,
+        "observed_basis": "External urban LOS E planning lookup, vph/lane",
+        "note": "111 matched one-lane directions on 20 New York inventory road IDs. Cross-model transferred North Carolina Urban LOS E per-lane planning rates. NYSDOT class is shared with construction; the TRMG2 numerical parameter table was never used in fitting or generating capacity. Fields cover planning assumptions, not Manhattan field saturation flows. Nearby links share rates. A uniform urban crosswalk was fixed in advance; Downtown sensitivity NMAE 0.1474. Admission of this proxy is subject to Stage 2 review.",
+        "n_compared": 111,
+        "quantity_agreement": 0.7943,
+        "quantity_coverage": 0.6
+      },
+      {
+        "quantity": "network_free_speed",
+        "weight": 2.0,
+        "metric": "normalised_mae",
+        "evidence_source": "osm_minute_6390502_sammyslaw_signs",
+        "declared_value": 0.25,
+        "recomputed_value": 0.25,
+        "declared_minus_recomputed": 0.0,
+        "scale": "one_minus",
+        "coverage": 0.6,
+        "coverage_detail": "170 compared entities against a full-credit sample of 100",
+        "source_family": "road_map",
+        "capability": "limited",
+        "capability_cap": 0.6,
+        "a": 0.75,
+        "v": 0.45,
+        "scored": true,
+        "refused": null,
+        "recompute_basis": "recomputed normalised_mae over 170 common entities",
+        "human_review": null,
+        "observed_basis": "December regulatory change from the dated OSM minute, mapped legal km/h",
+        "note": "170 precisely matched surface directions in one Lower Manhattan statutory slow zone. A pinned December 17, 2024 OSM minute records the NYC DOT / Vision Zero 20 mph amendment. This is an administrative-map transfer, not a physical spot-speed survey. Its geographic sample is correlated and its December mapping date follows the October model reference; block-by-block installation dates in October are unavailable. Regulatory speeds are compared with model effective speeds at its published 1 km/h precision. No model capacity, volume or speed enters site eligibility. City legal source and OSM map publisher are both identified. The independent overnight sensor row is retained. See evidence/s6_road/speed_geography.csv.",
+        "n_compared": 170,
+        "quantity_agreement": 0.7682,
+        "quantity_coverage": 1.0
+      }
+    ],
+    "rows_supplied": 14,
+    "rows_scored": 14,
+    "rows_refused": [],
+    "quantities_untested": [
+      "transit_supply"
+    ],
+    "quantities_overstated_by_more_than_0.05": [],
+    "quantities_understated_by_more_than_0.05": [],
+    "note": "V is deliberately harsh: the denominator is the whole model, not just the quantities a team chose to test. Untested quantities contribute zero. Every admissible comparison of a quantity is scored, so a comparison cannot be marked as merely reported; which comparisons were left out entirely is what the Stage 2 read of the evidence chain is for."
+  },
+  "network_readiness": {
+    "score": 89.3,
+    "ready": true,
+    "N_points": 18.71,
+    "N_before_coverage": 18.71,
+    "core_cells_modelled_share": 1.0,
+    "N_of": 20,
+    "N_breakdown": {
+      "road": {
+        "points": 10.71,
+        "of": 12,
+        "R_auto": 1.0
+      },
+      "bicycle": {
+        "mode": "bicycle",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "bicycle",
+        "nodes": 10638,
+        "links": 18040,
+        "jaccard_with_road": 0.0,
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 30.81,
+        "points": 3.0,
+        "of": 3
+      },
+      "pedestrian": {
+        "mode": "pedestrian",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "pedestrian",
+        "nodes": 11686,
+        "links": 30724,
+        "jaccard_with_road": 0.0,
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 99.33,
+        "points": 3.0,
+        "of": 3
+      },
+      "transit": {
+        "mode": "transit",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "transit",
+        "nodes": 953,
+        "links": 2244,
+        "jaccard_with_road": 0.0,
+        "transit_link_types": {
+          "alighting": 693,
+          "in_vehicle": 646,
+          "boarding": 643,
+          "transfer": 154,
+          "access": 54,
+          "egress": 54
+        },
+        "plausibility": 1.0,
+        "in_vehicle_speed_plausible_share": 1.0,
+        "in_vehicle_median_kph": 22.8,
+        "routes": 26,
+        "stops": 905,
+        "schedule_layer": true,
+        "representation": "schedule_based",
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 35.94,
+        "points": 2.0,
+        "of": 2
+      }
+    },
+    "mode_readiness": {
+      "auto": {
+        "mode": "auto",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "model",
+        "nodes": 5882,
+        "links": 8407,
+        "jaccard_with_road": 0.0,
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 12.01
+      },
+      "bicycle": {
+        "mode": "bicycle",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "bicycle",
+        "nodes": 10638,
+        "links": 18040,
+        "jaccard_with_road": 0.0,
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 30.81,
+        "points": 3.0,
+        "of": 3
+      },
+      "pedestrian": {
+        "mode": "pedestrian",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "pedestrian",
+        "nodes": 11686,
+        "links": 30724,
+        "jaccard_with_road": 0.0,
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 99.33,
+        "points": 3.0,
+        "of": 3
+      },
+      "transit": {
+        "mode": "transit",
+        "present": true,
+        "T": 1.0,
+        "C": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0,
+        "directory": "transit",
+        "nodes": 953,
+        "links": 2244,
+        "jaccard_with_road": 0.0,
+        "transit_link_types": {
+          "alighting": 693,
+          "in_vehicle": 646,
+          "boarding": 643,
+          "transfer": 154,
+          "access": 54,
+          "egress": 54
+        },
+        "plausibility": 1.0,
+        "in_vehicle_speed_plausible_share": 1.0,
+        "in_vehicle_median_kph": 22.8,
+        "routes": 26,
+        "stops": 905,
+        "schedule_layer": true,
+        "representation": "schedule_based",
+        "core_zones": 47,
+        "core_zones_served": 47,
+        "mean_travel_time_min": 35.94,
+        "points": 2.0,
+        "of": 2
+      }
+    },
+    "ready_threshold": 70,
+    "attribute_evidence_basis": "evidence_matrix rows for network_lanes, network_capacity and network_free_speed",
+    "note": "network_readiness.py scores the same four components but, having no evidence matrix, substitutes the share of links naming a source for the attribute-evidence term. It therefore reports a higher number for a network whose source columns are filled but whose sources are not independent. This score is the stricter one.",
+    "components": {
+      "connectivity": 1.0,
+      "attribute_variation": 0.6427,
+      "attribute_plausibility": 1.0,
+      "attribute_evidence": 1.0
+    }
+  },
+  "openscore": {
+    "components": {
+      "D_demand_consistency": {
+        "weight": 20,
+        "value": 1.0,
+        "points": 20.0,
+        "basis": "16 identities (held by G2-G5) + 4 assignment certificate",
+        "certificate": {
+          "verdict": "SOLVED",
+          "declared_principle": "user_equilibrium",
+          "detail": "relative gap 0.00178 against a published threshold of 1e-02",
+          "points": 4.0
+        }
+      },
+      "N_network_quality": {
+        "weight": 20,
+        "value": 0.9355,
+        "points": 18.71,
+        "basis": "road 12 x readiness + bicycle 3 + pedestrian 3 + transit 2",
+        "breakdown": {
+          "road": {
+            "points": 10.71,
+            "of": 12,
+            "R_auto": 1.0
+          },
+          "bicycle": {
+            "mode": "bicycle",
+            "present": true,
+            "T": 1.0,
+            "C": 1.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 1.0,
+            "directory": "bicycle",
+            "nodes": 10638,
+            "links": 18040,
+            "jaccard_with_road": 0.0,
+            "core_zones": 47,
+            "core_zones_served": 47,
+            "mean_travel_time_min": 30.81,
+            "points": 3.0,
+            "of": 3
+          },
+          "pedestrian": {
+            "mode": "pedestrian",
+            "present": true,
+            "T": 1.0,
+            "C": 1.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 1.0,
+            "directory": "pedestrian",
+            "nodes": 11686,
+            "links": 30724,
+            "jaccard_with_road": 0.0,
+            "core_zones": 47,
+            "core_zones_served": 47,
+            "mean_travel_time_min": 99.33,
+            "points": 3.0,
+            "of": 3
+          },
+          "transit": {
+            "mode": "transit",
+            "present": true,
+            "T": 1.0,
+            "C": 1.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 1.0,
+            "directory": "transit",
+            "nodes": 953,
+            "links": 2244,
+            "jaccard_with_road": 0.0,
+            "transit_link_types": {
+              "alighting": 693,
+              "in_vehicle": 646,
+              "boarding": 643,
+              "transfer": 154,
+              "access": 54,
+              "egress": 54
+            },
+            "plausibility": 1.0,
+            "in_vehicle_speed_plausible_share": 1.0,
+            "in_vehicle_median_kph": 22.8,
+            "routes": 26,
+            "stops": 905,
+            "schedule_layer": true,
+            "representation": "schedule_based",
+            "core_zones": 47,
+            "core_zones_served": 47,
+            "mean_travel_time_min": 35.94,
+            "points": 2.0,
+            "of": 2
+          }
+        }
+      },
+      "V_external_validation": {
+        "weight": 20,
+        "value": 0.6624,
+        "points": null,
+        "organizer_stage": true,
+        "counted_in_computable": false,
+        "points_diagnostic": 13.25,
+        "basis": "local recomputation from the submitted observation tables, diagnostic; the organizer computes V at Stage 2 from the admitted set"
+      },
+      "E_evidence_completeness": {
+        "weight": 15,
+        "value": 1.0,
+        "points": 15.0
+      },
+      "R_reproducibility": {
+        "weight": 15,
+        "value": null,
+        "points": null,
+        "note": "run validator/score_reproducibility.py and pass --reproducibility",
+        "organizer_stage": true,
+        "counted_in_computable": false
+      },
+      "C_clarity": {
+        "weight": 10,
+        "value": null,
+        "points": null,
+        "note": "run validator/score_clarity.py and pass --clarity",
+        "organizer_stage": true,
+        "counted_in_computable": false
+      }
+    },
+    "computable_points": 53.71,
+    "computable_of": 55,
+    "organizer_assessed_remaining": 45,
+    "note": "Gates decide validity; OpenScore decides quality. A failed gate publishes the gate name and a zero, never a score."
+  },
+  "overall": "PASS"
+}

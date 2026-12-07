@@ -1,0 +1,11 @@
+{
+  "added_directions": 40,
+  "changed_model_files": [
+    "modes/bicycle/link.csv.gz",
+    "modes/transit/link.csv.gz"
+  ],
+  "core_existing": 2071,
+  "core_new": 2116,
+  "shorter_already_reachable": 65,
+  "comparisons_include_self": false
+}

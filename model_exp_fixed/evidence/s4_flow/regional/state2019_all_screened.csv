@@ -1,0 +1,270 @@
+station,direction,road,placement,lon,lat,n_neighbors,entity_id,segment,nearest_line_m,offset_mismatch_m,entity_conflict,reason
+040005,1,broadway,207 Ft. S/O Bennett Ave.    ,-73.93162,40.85869,1,16399,0323053,1.33,12.22,,position and signed model match
+040005,5,broadway,207 Ft. S/O Bennett Ave.    ,-73.93162,40.85869,1,16398,0323053,1.33,12.22,,position and signed model match
+040009,1,henry hudson pk,1423 Ft. S/O Exit Ramp NB   ,-73.98093,40.79142,0,,,,,,zero or multiple signed named model links within 20m
+040009,5,henry hudson pk,1423 Ft. S/O Exit Ramp NB   ,-73.98093,40.79142,0,,,,,,zero or multiple signed named model links within 20m
+040076,1,west street,180 Ft. S/O Little W 12 th Street ,-74.00929,40.74023,1,7060,0143231,6.29,,,named street intersection or offset side mismatch
+040076,5,west street,180 Ft. S/O Little W 12 th Street ,-74.00929,40.74023,0,,,,,,zero or multiple signed named model links within 20m
+040905,1,franklin d roosevelt drive,1705 Ft. S/O E 51st Street Pedestrian Over Pass,nan,nan,0,,,,,,missing publisher coordinates
+040905,5,franklin d roosevelt drive,1705 Ft. S/O E 51st Street Pedestrian Over Pass,nan,nan,0,,,,,,missing publisher coordinates
+040915,1,harlem river drive,37 Ft. S/O 3rd Ave. Br ( Over Pass ) ,nan,nan,0,,,,,,missing publisher coordinates
+040915,5,harlem river drive,37 Ft. S/O 3 rd Ave. Br ( Over pass) ,nan,nan,0,,,,,,missing publisher coordinates
+040921,1,harlem river drive,94 Ft. S/O Exit # 21        ,nan,nan,0,,,,,,missing publisher coordinates
+040921,5,harlem river drive,94 Ft. S/O Exit # 21        ,nan,nan,0,,,,,,missing publisher coordinates
+041001,5,2 avenue,112 Ft. N/O 82 nd Street    ,-73.9535,40.77564,1,3388,0037743,9.4,6.11,,position and signed model match
+041002,1,12 avenue,104 Ft. N/O W 27 th Street  ,-74.00733,40.7527,0,,,,,,zero or multiple signed named model links within 20m
+041002,5,12 avenue,104 Ft. N/O W 27 th Street  ,-74.00733,40.7527,0,,,,,,zero or multiple signed named model links within 20m
+041008,7,west 29 street,153 Ft. E/O 6th Ave.        ,-73.98938,40.74637,1,2032,0033902,0.08,19.7,,surveyed offset disagrees with GIS position by >15m
+041100,1,dyer avenue,68 Ft. S/O W 42 nd Street   ,-73.9942,40.7588,0,,,,,,zero or multiple signed named model links within 20m
+041100,5,dyer avenue,68 Ft. S/O W 42 nd Street   ,-73.9942,40.7588,0,,,,,,zero or multiple signed named model links within 20m
+041101,1,10 avenue,130 Ft. S/O W 24 th Street  ,-74.00395,40.74797,2,,,,,,zero or multiple signed named model links within 20m
+041102,1,10 avenue,84 Ft. N/O W 47th Street    ,-73.99296,40.763057,1,1996,0033854,1.52,6.75,,position and signed model match
+041104,1,12 avenue,10 Ft. S/O W 56 th Street   ,-73.9944,40.77059,0,,,,,,zero or multiple signed named model links within 20m
+041104,5,12 avenue,10 Ft. S/O W 56 th Street   ,-73.9944,40.77059,0,,,,,,zero or multiple signed named model links within 20m
+041105,1,west street,128 Ft. N/O Battery PL.     ,-74.01638,40.70526,1,6868,0142160,2.06,0.36,,position and signed model match
+041106,3,west 181 street,104 Ft. E/O St. Nicholas Ave. ,nan,nan,0,,,,,,missing publisher coordinates
+041106,7,west 181 street,104 Ft. E/O St. Nicholas Ave. ,nan,nan,0,,,,,,missing publisher coordinates
+041108,5,2 avenue,136 Ft. N/O E 9 th Street   ,-73.98694,40.72959,1,1548,0032913,0.55,10.45,,position and signed model match
+041112,1,4 avenue,139 Ft. N/O E 10 th Street   ,-73.99027,40.73163,1,1449,0032777,2.83,3.12,,position and signed model match
+041113,1,5 avenue,10 Ft. N/O W 136 th St.     ,-73.93707,40.81349,3,,,,,,zero or multiple signed named model links within 20m
+041113,5,5 avenue,10 Ft. N/O W 136 th St.     ,-73.93707,40.81349,3,,,,,,zero or multiple signed named model links within 20m
+041114,5,7 avenue,10 Ft. N/O W 13 th Street   ,-74.0001,40.73786,2,,,,,,zero or multiple signed named model links within 20m
+041115,1,8 avenue,132 Ft. S/O W 18 th Street  ,-74.00108,40.74186,1,1122,0032302,6.69,13.84,,position and signed model match
+041116,5,9 avenue,111 Ft. N/O W 33rd Street   ,nan,nan,0,,,,,,missing publisher coordinates
+041117,5,9 avenue,106 Ft. S/O 48 th Street    ,-73.99028,40.76199,1,1995,0033852,17.82,12.22,,position and signed model match
+041118,1,allen street,100 Ft. N/O Delancy Street  ,-73.99005,40.71959,2,,,,,,zero or multiple signed named model links within 20m
+041118,5,allen street,100 Ft. N/O Delancy Street  ,-73.99005,40.71959,0,,,,,,zero or multiple signed named model links within 20m
+041119,1,amsterdam avenue,115 Ft. S/O W 61 st Street  ,-73.98693,40.77135,1,2315,0034338,0.1,5.43,,position and signed model match
+041120,1,amsterdam avenue,117 Ft. S/O W 85 th Street  ,-73.97579,40.78664,1,3061,0037117,0.9,10.88,,position and signed model match
+041121,1,amsterdam avenue,19 Ft. N/O W 142nd Street   ,-73.94894,40.82345,2,,,,,,zero or multiple signed named model links within 20m
+041121,5,amsterdam avenue,19 Ft. N/O W 142nd Street   ,-73.94894,40.82345,2,,,,,,zero or multiple signed named model links within 20m
+041122,1,amsterdam avenue,142 Ft. N/O W 155 th Street ,-73.94273,40.83194,1,4435,0070651,1.21,3.07,,position and signed model match
+041122,5,amsterdam avenue,142 Ft. N/O W 155 th Street ,-73.94273,40.83194,1,4434,0070651,1.21,3.07,,position and signed model match
+041123,1,amsterdam avenue,111 Ft. S/O 180 th Street   ,-73.93171,40.84715,1,4842,0071297,8.36,6.98,,position and signed model match
+041123,5,amsterdam avenue,111 Ft. S/O 180 th Street   ,-73.93171,40.84715,1,4841,0071297,8.36,6.98,,position and signed model match
+041124,1,avenue c,262 Ft. S/O E 23rd Street   ,nan,nan,0,,,,,,missing publisher coordinates
+041124,5,avenue c,262 Ft. S/O E 23rd Street   ,nan,nan,0,,,,,,missing publisher coordinates
+041125,1,avenue of the amrcs,93 Ft. S/O Walker Street    ,-74.00517,40.71941,0,,,,,,zero or multiple signed named model links within 20m
+041128,1,bowery,208 Ft. N/O Hester Street   ,-73.99515,40.7178,1,1274,0032481,0.34,0.98,,position and signed model match
+041128,5,bowery,208 Ft. N/O Hester Street   ,-73.99515,40.7178,1,1273,0032481,0.34,0.98,,position and signed model match
+041130,5,broadway,1 Ft. N/O Pine Street       ,-74.01124,40.70833,2,,,,,,zero or multiple signed named model links within 20m
+041134,1,broadway,108 Ft. N/O 140 th Street   ,-73.95244,40.82353,1,8342,0158929,0.49,6.13,,position and signed model match
+041134,5,broadway,108 Ft. N/O 140 th Street   ,-73.95244,40.82353,1,8142,0158674,18.92,6.13,,position and signed model match
+041138,1,brooklyn brdge,551 Ft. S/O Ramp to FDR Dr. ,-74.00172,40.71006,0,,,,,,zero or multiple signed named model links within 20m
+041138,5,brooklyn brdge,551 Ft. S/O Ramp to FDR Dr. ,-74.00172,40.71006,0,,,,,,zero or multiple signed named model links within 20m
+041140,7,broome street,113 Ft. E/O Elizabeth Street ,nan,nan,0,,,,,,missing publisher coordinates
+041141,3,canal street,150 Ft. E/O Church Street   ,-74.00319,40.72014,0,,,,,,zero or multiple signed named model links within 20m
+041141,7,canal street,150 Ft. E/O Church Street   ,-74.00319,40.72014,0,,,,,,zero or multiple signed named model links within 20m
+041142,3,cathedral parkway,137 Ft. W/O Manhattan Ave.  ,nan,nan,0,,,,,,missing publisher coordinates
+041142,7,cathedral parkway,137 Ft. W/O Manhattan Ave.  ,nan,nan,0,,,,,,missing publisher coordinates
+041145,1,centre street,82 Ft. N/O Chambers St.     ,-74.00385,40.71335,1,367,0023557,1.17,4.71,,position and signed model match
+041145,5,centre street,82 Ft. N/O Chambers St.     ,-74.00385,40.71335,1,366,0023557,1.17,4.71,,position and signed model match
+041147,1,chrystie street,15 Ft. N/O Broome Street    ,-73.9933,40.71909,2,,,,,,zero or multiple signed named model links within 20m
+041147,5,chrystie street,15 Ft. N/O Broome Street    ,-73.9933,40.71909,2,,,,,,zero or multiple signed named model links within 20m
+041148,1,church street,89 Ft. S/O Reade Street     ,-74.00767,40.7152,2,,,,,,zero or multiple signed named model links within 20m
+041149,5,columbus avenue,150 feet North of W 65th St,-73.98175,40.77335,1,2370,0034468,2.25,2.9,,position and signed model match
+041151,5,columbus cir,76 Ft. S/O Broadway         ,-73.98234,40.7681,0,,,,,,zero or multiple signed named model links within 20m
+041153,3,delancey street,101 Ft. W/O Norfolk Street  ,-73.98785,40.71847,1,8466,0159084,13.37,12.06,,position and signed model match
+041153,7,delancey street,101 Ft. W/O Norfolk Street  ,-73.98785,40.71847,1,8597,0159248,4.75,12.06,,position and signed model match
+041156,1,dyckman street,111 Ft. S/O Vermilyea Ave.  ,nan,nan,0,,,,,,missing publisher coordinates
+041156,5,dyckman street,111 Ft. S/O Vermilyea Ave.  ,nan,nan,0,,,,,,missing publisher coordinates
+041157,5,lexington avenue,12 Ft. S/O E 47 th Street   ,-73.97377,40.75458,2,,,,,,zero or multiple signed named model links within 20m
+041160,3,east 125 street,101 Ft. E/O Park Ave.       ,-73.9385,40.80483,1,10427,0173079,0.03,7.17,,position and signed model match
+041160,7,east 125 street,101 Ft. E/O Park Ave.       ,-73.9385,40.80483,1,10426,0173079,0.03,7.17,,position and signed model match
+041161,3,east 125 street,214 Ft. W/O 2nd Ave.        ,-73.93439,40.80312,1,4350,0069288,2.28,14.63,,position and signed model match
+041161,7,east 125 street,214 Ft. W/O 2nd Ave.        ,-73.93439,40.80312,1,4349,0069288,2.28,14.63,,position and signed model match
+041163,3,east 135 street,140 Ft. W/O Madison Ave.    ,-73.93666,40.81232,1,11578,0219690,1.79,0.09,,position and signed model match
+041163,7,east 135 street,140 Ft. W/O Madison Ave.    ,-73.93666,40.81232,1,11577,0219690,1.79,0.09,,position and signed model match
+041167,3,east 34 street,218 Ft. E/O Lexington Ave.  ,-73.97892,40.74607,1,2230,0034153,0.63,10.8,,position and signed model match
+041167,7,east 34 street,218 Ft. E/O Lexington Ave.  ,-73.97892,40.74607,1,2229,0034153,0.63,10.8,,position and signed model match
+041168,3,east 42 street,248 Ft. E/O 3rd Ave.        ,-73.97356,40.75059,1,5910,0127608,19.16,1.56,,position and signed model match
+041168,7,east 42 street,248 Ft. E/O 3rd Ave.        ,-73.97356,40.75059,1,5909,0127608,19.16,1.56,,position and signed model match
+041169,3,east 57 street,110 Ft. W/O 3rd Ave.        ,-73.96794,40.76047,1,9552,0165470,4.2,4.38,,position and signed model match
+041169,7,east 57 street,110 Ft. W/O 3rd Ave.        ,-73.96794,40.76047,1,9551,0165470,4.2,4.38,,position and signed model match
+041172,3,east 62 street,81 Ft. E/O 1st Ave.         ,-73.96033,40.76138,1,11601,0221034,0.88,0.92,,position and signed model match
+041173,7,east 63 street,263 Ft. W/O 2nd Ave.        ,-73.96334,40.76347,1,2884,0036405,0.93,0.04,,position and signed model match
+041176,3,east houston street,85 Ft. E/O Orchard Street   ,-73.98752,40.72266,1,13403,0261351,16.16,2.79,,position and signed model match
+041176,7,east houston street,85 Ft. E/O Orchard Street   ,-73.98752,40.72266,2,,,,,,zero or multiple signed named model links within 20m
+041184,5,lexington avenue,104' N/o E 28th St,-73.98221,40.74302,1,1795,0033301,1.81,,,recorder has no parsed cardinal offset and cross-street
+041188,5,madison avenue,280 Ft. S/O E 138 th Street ,-73.93529,40.81339,1,20566,9009583,2.14,1.99,,position and signed model match
+041191,1,manhattan br up,114 Ft. S/O FDR Under       ,-73.99162,40.7093,0,,,,,,zero or multiple signed named model links within 20m
+041191,5,manhattan br up,114 Ft. S/O FDR Under       ,-73.99162,40.7093,0,,,,,,zero or multiple signed named model links within 20m
+041192,1,morningside avenue,12 Ft. S/O W 117 Street     ,nan,nan,0,,,,,,missing publisher coordinates
+041192,5,morningside avenue,12 Ft. S/O W 117 Street     ,nan,nan,0,,,,,,missing publisher coordinates
+041194,1,pearl street,110 W/O Peck Slip           ,-74.00278,40.7086,0,,,,,,zero or multiple signed named model links within 20m
+041194,5,pearl street,110 W/O Peck Slip           ,-74.00278,40.7086,0,,,,,,zero or multiple signed named model links within 20m
+041195,1,qboro br u road,78 Ft. N/O E 61st Street (Under),-73.96228,40.7617,0,,,,,,zero or multiple signed named model links within 20m
+041200,1,street james place,120 Ft. S/O James Street    ,-73.99918,40.7123,0,,,,,,zero or multiple signed named model links within 20m
+041200,5,street james place,120 Ft. S/O James Street    ,-73.99918,40.7123,0,,,,,,zero or multiple signed named model links within 20m
+041201,1,state street,18 Ft. N/O Pearl Street     ,-74.01435,40.70324,2,,,,,,zero or multiple signed named model links within 20m
+041201,5,state street,18 Ft. N/O Pearl Street     ,-74.01435,40.70324,2,,,,,,zero or multiple signed named model links within 20m
+041204,5,union sq west,10 Ft. S/O E 16 th Street   ,-73.99081,40.73644,0,,,,,,zero or multiple signed named model links within 20m
+041205,5,varick street,102 Ft. N/O Grand Street    ,-74.00618,40.72338,1,759,0031858,0.39,1.95,,position and signed model match
+041206,3,west 125 street,280 Ft. N/O Broadway        ,-73.95903,40.81653,0,,,,,,zero or multiple signed named model links within 20m
+041206,7,west 125 street,280 Ft. N/O Broadway        ,-73.95903,40.81653,0,,,,,,zero or multiple signed named model links within 20m
+041208,3,west 125 street,142 Ft. W/O Frederick Douglass blvd.,-73.95169,40.8105,1,3885,0038636,10.63,13.96,,position and signed model match
+041208,7,west 125 street,142 Ft. W/O Frederick Douglass blvd.,-73.95169,40.8105,1,3886,0038636,10.63,13.96,,position and signed model match
+041210,3,west 14 street,275 Ft. E/O 8 th Ave.       ,-74.00156,40.73935,1,1248,0032456,0.46,9.03,,position and signed model match
+041210,7,west 14 street,275 Ft. E/O 8 th Ave.       ,-74.00156,40.73935,1,1249,0032456,0.46,9.03,,position and signed model match
+041211,3,west 155 street,150 Ft. W/O Amsterdam Ave.  ,-73.94347,40.83178,1,10579,0173641,0.54,1.86,,position and signed model match
+041211,7,west 155 street,150 Ft. W/O Amsterdam Ave.  ,-73.94347,40.83178,1,10580,0173641,0.54,1.86,,position and signed model match
+041214,3,west 207 street,128 Ft. E/O 10 th Ave.      ,-73.91837,40.86431,1,5238,0072875,8.04,12.12,,position and signed model match
+041214,7,west 207 street,128 Ft. E/O 10 th Ave.      ,-73.91837,40.86431,1,5239,0072875,8.04,12.12,,position and signed model match
+041215,1,west 207 street,119 Ft. N/O Post Ave.       ,-73.91954,40.86517,1,5187,0072744,4.05,6.49,,position and signed model match
+041215,5,west 207 street,119 Ft. N/O Post Ave.       ,-73.91954,40.86517,1,5186,0072744,4.05,6.49,,position and signed model match
+041217,3,west 23 street,207 Ft. E/o 8th Ave.        ,-73.99776,40.745,1,1877,0033638,1.12,6.4,,position and signed model match
+041217,7,west 23 street,207 Ft. E/o 8th Ave.        ,-73.99776,40.745,1,1878,0033638,1.12,6.4,,position and signed model match
+041219,3,west 34 street,342 Ft. E/O 7th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+041219,7,west 34 street,342 Ft. E/O 7th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+041222,3,west 42 street,300 Ft. W/O 8 th Ave.       ,-73.99088,40.75769,1,2076,0033952,0.16,13.56,,position and signed model match
+041222,7,west 42 street,300 Ft. W/O 8 th Ave.       ,-73.99088,40.75769,1,2077,0033952,0.16,13.56,,position and signed model match
+041223,3,west 57 street,362 Ft. W/O 8th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+041223,7,west 57 street,362 Ft. W/O 8th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+041228,3,west houston street,25 Ft. E/O Macdougal Street ,-74.00211,40.72788,2,,,,,,zero or multiple signed named model links within 20m
+041228,7,west houston street,25 Ft.E/O Macdougal Street  ,-74.00211,40.72788,0,,,,,,zero or multiple signed named model links within 20m
+041230,3,water street,102 Ft. W/O Wall Street     ,-74.00769,40.70498,0,,,,,,zero or multiple signed named model links within 20m
+041230,7,water street,102 Ft. W/O Wall Street     ,-74.00769,40.70498,0,,,,,,zero or multiple signed named model links within 20m
+041232,3,west 34 street,194 Ft. E/O 9 th Ave.       ,-73.99565,40.75305,1,1966,0033814,6.1,7.59,,position and signed model match
+041232,7,west 34 street,194 Ft. E/O 9 th Ave.       ,-73.99565,40.75305,1,1967,0033814,6.1,7.59,,position and signed model match
+041235,3,williamsburg br,38 Ft. E/O Ridge Street (Under) ,-73.98396,40.71709,0,,,,,,zero or multiple signed named model links within 20m
+041235,7,williamsburg br,38 Ft. E/O Ridge Street (Under) ,-73.98396,40.71709,0,,,,,,zero or multiple signed named model links within 20m
+041237,1,qboro br l road,128 Ft. N/O E 58th Street   ,-73.96371,40.75994,0,,,,,,zero or multiple signed named model links within 20m
+041237,5,qboro br l road,128 Ft. N/O E 58th Street   ,-73.96371,40.75994,0,,,,,,zero or multiple signed named model links within 20m
+041242,1,union sq east,13 Ft. N/O E 15 th Street   ,-73.98974,40.73535,0,,,,,,zero or multiple signed named model links within 20m
+041242,5,union sq east,13 Ft. N/O E 15 th Street   ,-73.98974,40.73535,0,,,,,,zero or multiple signed named model links within 20m
+041250,1,amsterdam avenue,96 Ft. N/O  W 113 th Street ,nan,nan,0,,,,,,missing publisher coordinates
+041250,5,amsterdam avenue,96 Ft. N/O  W 113 th Street ,nan,nan,0,,,,,,missing publisher coordinates
+041252,5,broadway,162 Ft. N/O Broome Street   ,nan,nan,0,,,,,,missing publisher coordinates
+041255,1,broadway,107 Ft. N/O 97 th Street    ,-73.97099,40.79561,1,8574,0159223,2.75,7.18,,position and signed model match
+041255,5,broadway,107 Ft. N/O 97 th Street    ,-73.97099,40.79561,1,8502,0159131,16.82,7.18,,position and signed model match
+041256,1,broadway,123 Ft. N/O W 116 th Street ,-73.96346,40.80831,1,7279,0144992,6.6,10.73,,position and signed model match
+041256,5,broadway,123 Ft. N/O W 116 th Street ,-73.96346,40.80831,0,,,,,,zero or multiple signed named model links within 20m
+041260,3,east 34 street,132 Ft. E/O Tunnel Approach St.,nan,nan,0,,,,,,missing publisher coordinates
+041260,7,east 34 street,132 Ft. E/O Tunnel Approach St.,nan,nan,0,,,,,,missing publisher coordinates
+041268,1,1 avenue,10 Ft. N/O E 29 th Street   ,-73.97591,40.7408,2,,,,,,zero or multiple signed named model links within 20m
+041272,5,2 avenue,117 Ft. S/O E 30th Street   ,-73.97792,40.74196,1,2466,0034661,0.23,2.78,,position and signed model match
+041273,5,2 avenue,19 Ft. N/O E 51 st Street   ,-73.9679,40.75553,2,,,,,,zero or multiple signed named model links within 20m
+041276,5,7 avenue,131 Ft. N/O W 27 th Street  ,-73.99352,40.747,1,1886,0033652,0.87,9.2,,position and signed model match
+041278,1,8 avenue,105 Ft. S/O W 29 th Street  ,-73.99594,40.7488,1,1884,0033648,0.52,0.32,,position and signed model match
+041279,1,8 avenue,43 Ft. S/O W 44 th Street   ,-73.98881,40.75832,1,2080,0033955,13.85,10.75,,position and signed model match
+041281,1,,11 Ft. S/O E 38 th Street   ,-73.97941,40.74949,0,,,,,,missing unique registered station road name
+041281,5,,11 Ft. S/O E 38 th Street   ,-73.97941,40.74949,0,,,,,,missing unique registered station road name
+041289,1,,48 Ft. S/O Jumel PL.        ,-73.93649,40.83846,0,,,,,,missing unique registered station road name
+041289,5,,48 Ft. S/O Jumel PL.        ,-73.93649,40.83846,0,,,,,,missing unique registered station road name
+041290,1,,69 Ft. N/O Stanton Street   ,-73.98437,40.72046,0,,,,,,missing unique registered station road name
+041291,3,,72 Ft. W/O Hudson Street    ,-74.00622,40.73648,0,,,,,,missing unique registered station road name
+041292,7,,162 Ft. W/O  Union  Square  W,-73.99183,40.73616,0,,,,,,missing unique registered station road name
+041293,3,,50 Ft. E/O FDR Dr.          ,-73.97504,40.73709,0,,,,,,missing unique registered station road name
+041293,7,,50 Ft. E/O FDR Dr.          ,-73.97504,40.73709,0,,,,,,missing unique registered station road name
+041294,7,,162 Ft. W/O Park Ave. S     ,-73.98608,40.74192,0,,,,,,missing unique registered station road name
+042001,1,madison avenue,114 Ft. N/O E 90th Street   ,nan,nan,0,,,,,,missing publisher coordinates
+042016,1,convent avenue,118 Ft. N/O W 140 th Street ,-73.94828,40.82177,1,3989,0038780,3.83,2.3,,position and signed model match
+042016,5,convent avenue,118 Ft. N/O W 140 th Street ,-73.94828,40.82177,1,3988,0038780,3.83,2.3,,position and signed model match
+042017,3,madison street,132 Ft. E/O Jefferson Street ,-73.98795,40.71275,3,,,,,,zero or multiple signed named model links within 20m
+042017,7,madison street,132 Ft. E/O Jefferson Street ,-73.98795,40.71275,3,,,,,,zero or multiple signed named model links within 20m
+042025,7,west 55 street,333 Ft. W/O 6 th Ave.       ,-73.97872,40.76329,1,13600,0269872,2.01,44.28,,surveyed offset disagrees with GIS position by >15m
+042028,3,west 50 street,300 Ft. W/O Broadway        ,-73.98512,40.76188,1,2182,0034089,0.51,12.17,,position and signed model match
+042034,7,west 25 street,265 Ft. E/O 9 th Ave.       ,-73.99947,40.74736,1,20452,9009117,2.02,9.76,,position and signed model match
+042038,7,east 13 street,246 Ft. W/O 1 st Ave.       ,-73.98395,40.73103,1,1688,0033117,0.29,10.23,,position and signed model match
+042039,3,west 20 street,415 Ft. W/o 9th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+042040,7,west 29 street,152 Ft. W/o 9 th Ave.       ,-73.99908,40.75043,1,1852,0033557,1.67,0.26,,position and signed model match
+042044,7,west 19 street,268 Ft. W/O 8th Ave.        ,nan,nan,0,,,,,,missing publisher coordinates
+042049,7,west 15 street,416 Ft. E/O 8 th Ave.       ,-74.00057,40.73983,1,1250,0032458,0.02,13.29,,position and signed model match
+042051,5,mercer street,260 Ft. N/O Bleecker Street ,nan,nan,0,,,,,,missing publisher coordinates
+042053,5,mott street,93 Ft. S/O Hester Street    ,nan,nan,0,,,,,,missing publisher coordinates
+042058,3,east broadway,123 Ft. E/O Forsyth St.     ,-73.99353,40.71379,1,453,0023970,1.12,2.1,,position and signed model match
+042058,7,east broadway,123 Ft. E/O Forsyth St.     ,-73.99353,40.71379,1,452,0023970,1.12,2.1,,position and signed model match
+042061,1,lafayette street,247 Ft. N/O E 4 th Street   ,-73.9927,40.7284,1,16768,0329195,0.73,5.14,,position and signed model match
+042071,7,east 49 street,135 Ft. W/O 3 rd Ave.       ,-73.97169,40.75539,1,2672,0035976,0.31,4.36,,position and signed model match
+042080,3,east 96 street,126 Ft. E/O Lexington Ave.  ,-73.95043,40.78566,2,,,,,,zero or multiple signed named model links within 20m
+042080,7,east 96 street,126 Ft. E/O Lexington Ave.  ,-73.95043,40.78566,2,,,,,,zero or multiple signed named model links within 20m
+043030,5,,128 Ft. N/O Battery PL.     ,nan,nan,0,,,,,,missing publisher coordinates
+043031,1,,122 Ft. N/O Brooklyn Bridge ,-74.00337,40.71157,0,,,,,,missing unique registered station road name
+043032,5,,805 Ft. S/O Pearl Street    ,-73.99991,40.70821,0,,,,,,missing unique registered station road name
+043035,5,,105 Ft. S/O E 41 st Street  ,-73.96901,40.74728,0,,,,,,missing unique registered station road name
+043036,5,,173 Ft. S/O FDR             ,-73.96453,40.75249,0,,,,,,missing unique registered station road name
+043043,5,907l exit 14 at,213 Ft. N/O FDR              ,-73.94393,40.77979,0,,,,,,zero or multiple signed named model links within 20m
+043044,1,,380 Ft. N/O FDR             ,-73.94392,40.78209,0,,,,,,missing unique registered station road name
+043046,1,,344 Ft. S/O FDR             ,-73.94321,40.78342,0,,,,,,missing unique registered station road name
+043051,5,907p exit 21 at,250 Ft. W/O FDR              ,-73.93538,40.80956,0,,,,,,zero or multiple signed named model links within 20m
+043056,1,,242 Ft. N/O FDR             ,-73.9355,40.83085,0,,,,,,missing unique registered station road name
+043057,5,907p exit 23 at,449 FT N/O Harlem River Dr  ,-73.93527,40.82988,0,,,,,,zero or multiple signed named model links within 20m
+043801,7,907l exit 2 at,180 Ft. S/O Ramp from FDR SB ,-74.00058,40.70878,0,,,,,,zero or multiple signed named model links within 20m
+043802,1,,63 Ft. S/O Ramp from FDR SB ,-74.00058,40.70878,0,,,,,,missing unique registered station road name
+043803,7,907l exit 2 at,401 Ft. S/O Robert F. Wagner Sr Place,-73.99979,40.70885,0,,,,,,zero or multiple signed named model links within 20m
+043804,7,907l exit 2 at,600 Ft. W/O FDR             ,-74.00046,40.70877,0,,,,,,zero or multiple signed named model links within 20m
+043805,5,,300 Ft. S/O Pearl Street    ,-74.00051,40.70922,0,,,,,,missing unique registered station road name
+043807,5,907l exit 2 at,106 Ft. S/O Pearl Street    ,-74.00089,40.7098,0,,,,,,zero or multiple signed named model links within 20m
+043905,7,,1825 ft  N/O  FDR NB Exit # 2,-74.0022,40.71002,0,,,,,,missing unique registered station road name
+044007,5,lexington avenue,46 Ft. N/O E 71 st Street   ,-73.96259,40.76991,1,2905,0036436,0.69,7.28,,position and signed model match
+044010,1,park avenue south,10 Ft. S/O E 29 th Street   ,-73.98365,40.74388,2,,,,,,zero or multiple signed named model links within 20m
+044010,5,park avenue south,10 Ft. S/O E 29 th Street   ,-73.98365,40.74388,2,,,,,,zero or multiple signed named model links within 20m
+044013,1,,121 Ft. N/O E 99 th Street  ,-73.94765,40.78749,0,,,,,,missing unique registered station road name
+044019,1,9 avenue,118 Ft. S/O W 14th Street   ,nan,nan,0,,,,,,missing publisher coordinates
+044026,1,avenue b,107 Ft. N/O E 8th Street    ,-73.98055,40.72599,3,,,,,,zero or multiple signed named model links within 20m
+044026,5,avenue b,107 Ft. N/O E 8th Street    ,-73.98055,40.72599,3,,,,,,zero or multiple signed named model links within 20m
+044027,1,avenue d,133 Ft. S/O E 8 th Street   ,-73.97633,40.7233,3,,,,,,zero or multiple signed named model links within 20m
+044027,5,avenue d,133 Ft. S/O E 8 th Street   ,-73.97633,40.7233,3,,,,,,zero or multiple signed named model links within 20m
+044029,7,barclay street,193 Ft. W/O Church Street   ,nan,nan,0,,,,,,missing publisher coordinates
+044050,3,central park po,169 Ft. W/O Central Park Driveway ,-73.97931,40.768204,0,,,,,,zero or multiple signed named model links within 20m
+044051,1,central pk west,80 Ft. N/O W 62 nd Street   ,-73.98034,40.77016,0,,,,,,zero or multiple signed named model links within 20m
+044051,5,central pk west,80 Ft. N/O W 62 nd Street   ,-73.98034,40.77016,0,,,,,,zero or multiple signed named model links within 20m
+044072,3,,155 Ft. W/O 5 th Ave.       ,-73.95356,40.79194,0,,,,,,missing unique registered station road name
+044072,7,,155 Ft. W/O 5 th Ave.       ,-73.95356,40.79194,0,,,,,,missing unique registered station road name
+044080,3,east 13 street,301 Ft. E/O Ave. C          ,-73.97518,40.72735,1,2450,0034618,1.98,3.6,,position and signed model match
+044080,7,east 13 street,301 Ft. E/O Ave. C          ,-73.97518,40.72735,1,2449,0034618,1.98,3.6,,position and signed model match
+044093,7,east 27 street,152 Ft. E/O Lexington Ave.  ,-73.98223,40.74178,1,1739,0033187,4.05,17.39,,surveyed offset disagrees with GIS position by >15m
+044095,7,east 29 street,156 Ft. W/O Lexington Ave.  ,-73.9825,40.74347,1,9274,0164775,0.14,0.22,,position and signed model match
+044101,3,east 36 street,144 Ft. W/O 3 rd Ave.       ,nan,nan,0,,,,,,missing publisher coordinates
+044105,3,east 40 street,146 Ft. W/O 2nd Ave.        ,-73.97376,40.74881,1,15825,0313097,1.07,15.4,,surveyed offset disagrees with GIS position by >15m
+044109,7,east 45 street,151 Ft. W/O Madison Ave.    ,-73.97851,40.75499,1,2259,0034197,0.56,14.94,,position and signed model match
+044110,3,east 46 street,150 Ft. E/O Lexington Ave.  ,nan,nan,0,,,,,,missing publisher coordinates
+044115,7,east 5 street,138 Ft. W/O 2nd Ave.        ,-73.98942,40.72698,1,15404,0310304,1.72,0.94,,position and signed model match
+044130,3,east 8 street,154 Ft. W/O Lafayette Street ,-73.99174,40.73031,1,1439,0032764,0.04,16.76,,surveyed offset disagrees with GIS position by >15m
+044146,7,front street,106 Ft. W/O Maiden Street   ,-74.00581,40.70559,0,,,,,,zero or multiple signed named model links within 20m
+044149,1,fulton street,189 Ft. S/O Gold Street     ,-74.00495,40.7086,1,5454,0110877,2.58,14.91,,position and signed model match
+044149,5,fulton street,189 Ft. S/O Gold Street     ,-74.00495,40.7086,1,5453,0110877,2.58,14.91,,position and signed model match
+044158,3,harrison street,113 Ft. W/O Greenwich St.   ,-74.01083,40.71885,1,8851,0164122,0.63,2.16,,position and signed model match
+044158,7,harrison street,113 Ft. W/O Greenwich St.   ,-74.01083,40.71885,1,8852,0164122,0.63,2.16,,position and signed model match
+044192,1,morningside avenue,111 Ft. S/O W 127th Street  ,nan,nan,0,,,,,,missing publisher coordinates
+044192,5,morningside avenue,111 Ft. S/O W 127th Street  ,nan,nan,0,,,,,,missing publisher coordinates
+044218,7,prince street,17 Ft. W/O mercer Street    ,-73.99869,40.72468,2,,,,,,zero or multiple signed named model links within 20m
+044248,3,west 10 street,223 Ft. S/O 6th Ave.        ,-73.998,40.73449,1,16903,0330367,0.46,0.62,,position and signed model match
+044263,7,west 13 street,200 Ft. E/O Greenwich Ave.  ,-74.00156,40.73844,1,5502,0110939,0.9,18.85,,surveyed offset disagrees with GIS position by >15m
+044272,7,west 171 street,89 Ft. W/O St. Nicholas Street,-73.93878,40.84303,1,4643,0070922,2.36,,,unmatched named offset cross street
+044322,7,,10 Ft. E/O Bragg St.        ,nan,nan,0,,,,,,missing publisher coordinates
+044347,3,waverly place,91 Ft. W/O Greene Street    ,-73.9952,40.73053,1,1357,0032599,0.6,9.96,,position and signed model match
+044352,1,william street,137 Ft. S/O Fulton Street   ,-74.00678,40.70923,0,,,,,,zero or multiple signed named model links within 20m
+046009,3,west 155 street,276 Ft. E/O Frederick Douglas Blvd,nan,nan,0,,,,,,missing publisher coordinates
+046009,7,west 155 street,276 Ft. E/O Frederick Douglas Blvd,nan,nan,0,,,,,,missing publisher coordinates
+046011,3,west 79 street,140 Ft. E/O Broadway        ,-73.97938,40.78354,1,9662,0165883,4.8,8.69,,position and signed model match
+046011,7,west 79 street,140 Ft. E/O Broadway        ,-73.97938,40.78354,1,9663,0165883,4.8,8.69,,position and signed model match
+046045,3,west 58 street,329 Ft. E/O 10th Ave.       ,nan,nan,0,,,,,,missing publisher coordinates
+046046,5,11 avenue,69 Ft. S/O W 51st Street    ,nan,nan,0,,,,,,missing publisher coordinates
+046048,7,east 97 street,225 Ft. W/O Madison Ave.    ,-73.95445,40.78824,1,14385,0294396,0.86,7.4,,position and signed model match
+046074,3,,120 Ft. W/O 5 th Ave.       ,nan,nan,0,,,,,,missing publisher coordinates
+046087,1,riverside drive,74 Ft. N/O W 142nd Street   ,nan,nan,0,,,,,,missing publisher coordinates
+046087,5,riverside drive,74 Ft. N/O W 142nd Street   ,nan,nan,0,,,,,,missing publisher coordinates
+046100,3,west 42 street,240 E/O 12nd Ave,-74.00044,40.76167,1,15083,0305540,4.62,,,recorder has no parsed cardinal offset and cross-street
+046100,7,west 42 street,240 E/O 12nd Ave,-74.00044,40.76167,1,15084,0305540,4.62,,,recorder has no parsed cardinal offset and cross-street
+046101,3,west 57 street,420Ft. W/O 11 th Ave.       ,-73.99284,40.7709,1,15361,0310173,1.6,9.83,,position and signed model match
+046101,7,west 57 street,420Ft. W/O 11 th Ave.       ,-73.99284,40.7709,1,15362,0310173,1.6,9.83,,position and signed model match
+046109,3,,42 Ft. W/O Adam Clayton Powell Jd Blvd. (NB),-73.935397,40.826695,0,,,,,,missing unique registered station road name
+046109,7,,42 Ft. W/O Adam Clayton Powell Jd Blvd. (NB),-73.935397,40.826695,0,,,,,,missing unique registered station road name
+046124,5,2 avenue,107 Ft. N/O E 37 th Street  ,-73.97426,40.7471,1,2623,0035914,5.3,17.83,,surveyed offset disagrees with GIS position by >15m
+046126,3,west 34 street,110 FT W/O DYER AVENUE,nan,nan,0,,,,,,missing publisher coordinates
+046126,7,west 34 street,110 FT W/O DYER AVENUE,nan,nan,0,,,,,,missing publisher coordinates
+046328,1,park avenue viaduc,241 Ft. N/O E 41st Street   ,nan,nan,0,,,,,,missing publisher coordinates
+046328,5,park avenue viaduc,241 Ft. N/O E 41st Street   ,nan,nan,0,,,,,,missing publisher coordinates
+046338,5,centrl pk west drive,180 Ft. N/O 77 th Street    ,nan,nan,0,,,,,,missing publisher coordinates
+046402,3,,415 Ft. N/O FDR             ,-74.00113,40.70701,0,,,,,,missing unique registered station road name
+046403,3,,323 Ft. N/O FDR             ,-74.0043,40.7114,0,,,,,,missing unique registered station road name
+046404,7,907l exit 2 at,168 Ft. N/O Pearl St.       ,-74.00214,40.70996,0,,,,,,zero or multiple signed named model links within 20m
+046406,3,,960 Ft. W/O FDR             ,-73.99753,40.70873,0,,,,,,missing unique registered station road name
+046407,5,,444 Ft. N/O Pearl Street    ,-74.00231,40.71107,0,,,,,,missing unique registered station road name
+046408,5,,300 Ft. S/O Pearl Street    ,-74.00051,40.70922,0,,,,,,missing unique registered station road name
+046411,7,907l exit 9 at,212 Ft. N/O FDR             ,-73.97079,40.7447,0,,,,,,zero or multiple signed named model links within 20m
+046414,1,,690 Ft. N/O FDR             ,-73.9346,40.81125,0,,,,,,missing unique registered station road name
+048044,3,west 145 street,734 Ft. E/O Exit # 5        ,nan,nan,0,,,,,,missing publisher coordinates
+048044,7,west 145 street,734 Ft. E/O Exit # 5        ,nan,nan,0,,,,,,missing publisher coordinates
+048081,1,3 avenue,113 Ft. N/O 82 nd Street    ,-73.95565,40.77654,1,3340,0037646,0.2,4.03,,position and signed model match

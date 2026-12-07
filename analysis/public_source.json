@@ -1,0 +1,6 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/7ym2-wayt.csv?%24select=requestid%2Cyr%2Cm%2Cd%2Chh%2Cmm%2Cvol%2Csegmentid%2Cstreet%2Cdirection%2Cwktgeom&%24where=yr%3D2024+AND+hh+between+7+and+9+AND+%28boro%3D%27Manhattan%27+OR+boro%3D%27Bronx%27%29+AND+upper%28street%29+like+%27%25BRIDGE%25%27&%24order=requestid%2Cyr%2Cm%2Cd%2Chh%2Cmm%2Csegmentid%2Cdirection%2Cvol&%24limit=50000",
+  "returncode": 0,
+  "error": "",
+  "sha256": "776fe216bab4237f48f46743d1d79aa4d34612bb7ffe28e8eca466bc36b3cbf0"
+}

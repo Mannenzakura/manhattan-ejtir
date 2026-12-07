@@ -1,0 +1,6 @@
+baseline_link_id,street,lion_members,osm_chain,class_chain,policy,covered_share_2m,covered_share_3m,covered_share_5m,covered_share_7m,covered_share_10m
+5528,RFK BRIDGE ENTRANCE EAST 124 ST | RFK BRIDGE PED AND BIKE PATH,0110979_W,5669552,motorway_link,retain_motor_ramp,0.723995,0.960628,1.000000,1.000000,1.000000
+46198,CENTRAL PARK BOW BRIDGE,0315144_A|0315141_A,306771373,footway,exclude_from_ordinary_household_motor_assignment,1.000000,1.000000,1.000000,1.000000,1.000000
+46199,CENTRAL PARK BOW BRIDGE,0315141_W|0315144_W,306771373,footway,exclude_from_ordinary_household_motor_assignment,1.000000,1.000000,1.000000,1.000000,1.000000
+48038,PEDESTRIAN OVERPASS,0347164_A|0347161_A,46593663|46593664|160061996|46593665,footway|footway|steps|footway,exclude_from_ordinary_household_motor_assignment,1.000000,1.000000,1.000000,1.000000,1.000000
+48039,PEDESTRIAN OVERPASS,0347161_W|0347164_W,46593663|46593664|160061996|46593665,footway|footway|steps|footway,exclude_from_ordinary_household_motor_assignment,1.000000,1.000000,1.000000,1.000000,1.000000

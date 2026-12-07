@@ -1,0 +1,41 @@
+{
+  "sha256_protocol": "34c88553233480487675933d05c841a13af4a36ec18bec23289b1d72ececbcac",
+  "inputs": {
+    "2024-10-02": {
+      "rows": 9180,
+      "reader_ids": 60,
+      "unique_geometry": 20,
+      "eligible": 11,
+      "eligible_slots": 11,
+      "sha256": "7698a4c0501dc453e3ffc1420229e7a33e1d790139beecfbfe670addbe375026"
+    },
+    "2024-10-16": {
+      "rows": 9240,
+      "reader_ids": 60,
+      "unique_geometry": 20,
+      "eligible": 9,
+      "eligible_slots": 11,
+      "sha256": "b4eaad447b30a87a6c0f77d5ddae849cff96df999f36c132aeeef5ec1fad05b5"
+    }
+  },
+  "streets": {
+    "23rd": 94.39580555,
+    "34th": 11.720924049999997,
+    "42nd": 28.493871400000003
+  },
+  "training_linkdays": 20,
+  "training_links": [
+    "1788",
+    "1877",
+    "1878",
+    "1967",
+    "2076",
+    "2077",
+    "2128",
+    "2129",
+    "2246",
+    "2248",
+    "2549"
+  ],
+  "fit_s": 28.493871400000003
+}

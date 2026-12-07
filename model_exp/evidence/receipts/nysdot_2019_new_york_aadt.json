@@ -1,0 +1,19 @@
+{
+  "source": "nysdot_2019_new_york_aadt",
+  "url": "https://data.ny.gov/resource/6amx-2pbv.csv?%24where=county%3D%27New+York%27+AND+aadt_year%3D%272019%27&%24order=station_id%2Croad_name%2Cbeginning_description%2Cending_description%2Ccount&%24limit=50000",
+  "receipts": [
+    {
+      "status": 200,
+      "utc": "2026-11-28T16:07:07.760308+00:00",
+      "sha256": "753e15af0f0db8b276df8cc91aba577256fc27c839d6144d17410b6a1cf4b6b7",
+      "bytes": 113140
+    },
+    {
+      "status": 200,
+      "utc": "2026-11-28T16:07:09.846739+00:00",
+      "sha256": "753e15af0f0db8b276df8cc91aba577256fc27c839d6144d17410b6a1cf4b6b7",
+      "bytes": 113140
+    }
+  ],
+  "rows": 1073
+}

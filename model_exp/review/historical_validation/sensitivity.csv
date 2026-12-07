@@ -1,0 +1,4 @@
+assignment,survey_trips,households,expanded_total,parent_OD_pairs_observed,parent_CPC_entire_universe,P_zones_obs,P_NMAE_sampled_cells,P_NMAE_full_zero_estimates,P_model_mass_sampled_cells,A_zones_obs,A_NMAE_sampled_cells,A_NMAE_full_zero_estimates,A_model_mass_sampled_cells
+inside,14077,2938,9113769.23175189,39,0.92972405,78,0.37163205,0.38715872,0.98573110,78,0.34811018,0.36900448,0.98079828
+centroid,14168,2948,9180328.77081644,39,0.92957581,79,0.38071822,0.39532522,0.98647824,79,0.34969699,0.36770295,0.98333180
+overlap,14165,2948,9178780.20214317,39,0.93011276,78,0.37713450,0.39255120,0.98573110,77,0.34779243,0.36955436,0.97985828

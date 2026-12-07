@@ -1,0 +1,25 @@
+{
+  "source": "nycdot_nbe_11_routes_8_quarterly_am",
+  "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Clink_name%2Clink_points%2Cencoded_poly_line%2Cencoded_poly_line_lvls%2Cdata_as_of%2Cspeed%2Ctravel_time%2Cstatus&%24where=link_id+in+%28%274616323%27%2C%274616324%27%2C%274616325%27%2C%274616328%27%2C%274616329%27%2C%274616332%27%2C%274616333%27%2C%274616337%27%2C%274616338%27%2C%274616346%27%2C%274620343%27%29+and+%28%28data_as_of+%3E%3D+%272023-02-08T07%3A00%3A00%27+and+data_as_of+%3C+%272023-02-08T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272023-05-10T07%3A00%3A00%27+and+data_as_of+%3C+%272023-05-10T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272023-08-09T07%3A00%3A00%27+and+data_as_of+%3C+%272023-08-09T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272023-11-08T07%3A00%3A00%27+and+data_as_of+%3C+%272023-11-08T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272024-02-14T07%3A00%3A00%27+and+data_as_of+%3C+%272024-02-14T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272024-05-08T07%3A00%3A00%27+and+data_as_of+%3C+%272024-05-08T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272024-08-14T07%3A00%3A00%27+and+data_as_of+%3C+%272024-08-14T10%3A00%3A00%27%29+or+%28data_as_of+%3E%3D+%272024-11-13T07%3A00%3A00%27+and+data_as_of+%3C+%272024-11-13T10%3A00%3A00%27%29%29&%24order=link_id%2Cdata_as_of%2Ctravel_time%2Cspeed%2Cstatus%2Cencoded_poly_line&%24limit=6000",
+  "bytes": 1523149,
+  "sha256": "a24ab6c9a3f043378e20b34c34a24e6dcd11a00312e56805346f5e4ecb19af69",
+  "second_sha256": "a24ab6c9a3f043378e20b34c34a24e6dcd11a00312e56805346f5e4ecb19af69",
+  "http": [
+    200,
+    200
+  ],
+  "utc": "2026-11-28T19:14:25.784992+00:00",
+  "dates": [
+    "2023-02-08",
+    "2023-05-10",
+    "2023-08-09",
+    "2023-11-08",
+    "2024-02-14",
+    "2024-05-08",
+    "2024-08-14",
+    "2024-11-13"
+  ],
+  "rows": 3168,
+  "matched_separate_daily_archives": true,
+  "independently_hashed_daily_archives": 8
+}

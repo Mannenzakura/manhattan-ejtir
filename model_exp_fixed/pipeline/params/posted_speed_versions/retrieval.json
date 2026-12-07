@@ -1,0 +1,58 @@
+[
+  {
+    "file": "changeset_139868192.json",
+    "url": "https://api.openstreetmap.org/api/0.6/changeset/139868192.json",
+    "sha256": "443e094c2735125fa1c92a87251a1d2accf8dd1701b43e1cfb8de01be5c0ad76",
+    "bytes": 810,
+    "fetched_utc": "2026-11-28T06:04:08Z"
+  },
+  {
+    "file": "changeset_42166412.json",
+    "url": "https://api.openstreetmap.org/api/0.6/changeset/42166412.json",
+    "sha256": "e23f3126061e87c041cadb30092434a85ba10a71d5c9d335b63a24475cadaff0",
+    "bytes": 692,
+    "fetched_utc": "2026-11-28T06:04:07Z"
+  },
+  {
+    "file": "way_167922070_3.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/167922070/3.json",
+    "sha256": "c55abec36404d44348c61896468df2d594de42da5a6610b0edc81d649ac4ccb2",
+    "bytes": 706,
+    "fetched_utc": "2026-11-28T06:04:09Z"
+  },
+  {
+    "file": "way_167922070_4.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/167922070/4.json",
+    "sha256": "92d8151decae7f93e4586111bf6b178c33211dafa3cb01d21404c63bbabcbdad",
+    "bytes": 781,
+    "fetched_utc": "2026-11-28T06:04:10Z"
+  },
+  {
+    "file": "way_5672036_15.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/5672036/15.json",
+    "sha256": "390fdceb7b63b84374abefbcc60c8e8ff32c3442b8cc04de1df78d37c5b0b2f9",
+    "bytes": 899,
+    "fetched_utc": "2026-11-28T06:04:11Z"
+  },
+  {
+    "file": "way_5672036_16.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/5672036/16.json",
+    "sha256": "f268725f4a7faa08cdaa66ba149c71c55f84779deca8aa861253b9be71d6903a",
+    "bytes": 976,
+    "fetched_utc": "2026-11-28T06:04:12Z"
+  },
+  {
+    "file": "way_5672991_25.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/5672991/25.json",
+    "sha256": "67b888ec8321cf5165a4654e1473485879971226ca6407dd877d86178c715a43",
+    "bytes": 692,
+    "fetched_utc": "2026-11-28T06:04:13Z"
+  },
+  {
+    "file": "way_5672991_26.json",
+    "url": "https://api.openstreetmap.org/api/0.6/way/5672991/26.json",
+    "sha256": "238d03fb3c86092d97adddae97033d58fc0b0e3d703150fd1faedd9ba906a49c",
+    "bytes": 748,
+    "fetched_utc": "2026-11-28T06:04:14Z"
+  }
+]

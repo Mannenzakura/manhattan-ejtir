@@ -1,0 +1,674 @@
+[
+  {
+    "parameters": [
+      0.0,
+      0.0,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 1.1344556531126948,
+    "train_atr_context_nmae": 0.7231223959249441,
+    "unconstrained_objective": 1.1344556531126948,
+    "speed_range_warnings": 0,
+    "loss": 1.1344556531126948,
+    "relative_gap": 0.0011849953910438107,
+    "iterations": 4,
+    "seconds": 0.867
+  },
+  {
+    "parameters": [
+      11.25,
+      11.25,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.5700688538344876,
+    "train_atr_context_nmae": 0.6450864519660942,
+    "unconstrained_objective": 0.5700688538344876,
+    "speed_range_warnings": 0,
+    "loss": 0.5700688538344876,
+    "relative_gap": 0.0017339586886487295,
+    "iterations": 3,
+    "seconds": 0.894
+  },
+  {
+    "parameters": [
+      18.15,
+      18.15,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.4186812760507512,
+    "train_atr_context_nmae": 0.6502851097063433,
+    "unconstrained_objective": 0.4186812760507512,
+    "speed_range_warnings": 0,
+    "loss": 0.4186812760507512,
+    "relative_gap": 0.0017567798031654978,
+    "iterations": 3,
+    "seconds": 1.006
+  },
+  {
+    "parameters": [
+      45.75408031232655,
+      20.886796307750046,
+      0.2034101404249668,
+      4.5196762923151255
+    ],
+    "train_speed_nmae": 0.3869929915527375,
+    "train_atr_context_nmae": 0.6582015453104885,
+    "unconstrained_objective": 0.3955917628476492,
+    "speed_range_warnings": 582,
+    "loss": 100.39559176284764,
+    "relative_gap": 0.0011843526869802492,
+    "iterations": 6,
+    "seconds": 1.746
+  },
+  {
+    "parameters": [
+      16.496082423254848,
+      41.27133826725185,
+      0.09918899066746235,
+      2.9850648855790496
+    ],
+    "train_speed_nmae": 0.4155979811442587,
+    "train_atr_context_nmae": 0.5561400047906472,
+    "unconstrained_objective": 0.4273534642161003,
+    "speed_range_warnings": 972,
+    "loss": 100.4273534642161,
+    "relative_gap": 0.0015568341984583812,
+    "iterations": 2,
+    "seconds": 0.677
+  },
+  {
+    "parameters": [
+      11.691086636856198,
+      11.035224250517786,
+      0.29053297884762286,
+      5.401739711873233
+    ],
+    "train_speed_nmae": 0.5698726964775631,
+    "train_atr_context_nmae": 0.6554745100114278,
+    "unconstrained_objective": 0.5917756398213411,
+    "speed_range_warnings": 0,
+    "loss": 0.5917756398213411,
+    "relative_gap": 0.0014405722289177216,
+    "iterations": 6,
+    "seconds": 1.375
+  },
+  {
+    "parameters": [
+      37.453649966046214,
+      31.464287377893925,
+      0.19181662097573282,
+      3.8433360438793898
+    ],
+    "train_speed_nmae": 0.3773462493983471,
+    "train_atr_context_nmae": 0.6248336712015747,
+    "unconstrained_objective": 0.3789399515852195,
+    "speed_range_warnings": 1346,
+    "loss": 100.37893995158522,
+    "relative_gap": 0.0008692756376589633,
+    "iterations": 6,
+    "seconds": 1.401
+  },
+  {
+    "parameters": [
+      31.316024740226567,
+      4.083102932199836,
+      0.13239138193428518,
+      3.553879512473941
+    ],
+    "train_speed_nmae": 0.8117352712689295,
+    "train_atr_context_nmae": 0.6895969181268687,
+    "unconstrained_objective": 0.8194188137770286,
+    "speed_range_warnings": 304,
+    "loss": 100.81941881377703,
+    "relative_gap": 0.001228981534883491,
+    "iterations": 3,
+    "seconds": 0.882
+  },
+  {
+    "parameters": [
+      2.1465934300795197,
+      38.28234464395791,
+      0.23020042493939397,
+      5.08777208160609
+    ],
+    "train_speed_nmae": 0.39618978719671705,
+    "train_atr_context_nmae": 0.6196955566684318,
+    "unconstrained_objective": 0.4173437843397089,
+    "speed_range_warnings": 970,
+    "loss": 100.4173437843397,
+    "relative_gap": 0.0016483643778813473,
+    "iterations": 7,
+    "seconds": 1.535
+  },
+  {
+    "parameters": [
+      24.786970843560994,
+      14.055141657590866,
+      0.15951510861516,
+      2.5254347985610366
+    ],
+    "train_speed_nmae": 0.4955221751989507,
+    "train_atr_context_nmae": 0.6411402900037977,
+    "unconstrained_objective": 0.5062700304986936,
+    "speed_range_warnings": 30,
+    "loss": 100.5062700304987,
+    "relative_gap": 0.0008165836327332697,
+    "iterations": 3,
+    "seconds": 0.798
+  },
+  {
+    "parameters": [
+      50.57012284640223,
+      48.1829329719767,
+      0.2628271669894457,
+      4.083096751943231
+    ],
+    "train_speed_nmae": 0.4302670322332447,
+    "train_atr_context_nmae": 0.6195071103816742,
+    "unconstrained_objective": 0.4388350227346059,
+    "speed_range_warnings": 1511,
+    "loss": 100.43883502273461,
+    "relative_gap": 0.0016047815956511805,
+    "iterations": 8,
+    "seconds": 1.853
+  },
+  {
+    "parameters": [
+      54.64681448414922,
+      9.16002263315022,
+      0.15241442896425722,
+      4.902909969910979
+    ],
+    "train_speed_nmae": 0.6242800238897191,
+    "train_atr_context_nmae": 0.6058479813665424,
+    "unconstrained_objective": 0.6462987674436763,
+    "speed_range_warnings": 530,
+    "loss": 100.64629876744368,
+    "relative_gap": 0.0010460486597230626,
+    "iterations": 6,
+    "seconds": 1.346
+  },
+  {
+    "parameters": [
+      21.999598741531372,
+      29.980880827642977,
+      0.28522865459322927,
+      3.3459804384037852
+    ],
+    "train_speed_nmae": 0.3573752670119006,
+    "train_atr_context_nmae": 0.6290749826433444,
+    "unconstrained_objective": 0.37203376331363797,
+    "speed_range_warnings": 933,
+    "loss": 100.37203376331364,
+    "relative_gap": 0.0014832595456964828,
+    "iterations": 6,
+    "seconds": 1.359
+  },
+  {
+    "parameters": [
+      6.18295269086957,
+      25.949416514486074,
+      0.12318102642893791,
+      4.267043291591108
+    ],
+    "train_speed_nmae": 0.3615267009941234,
+    "train_atr_context_nmae": 0.6443634701885468,
+    "unconstrained_objective": 0.36579615390645803,
+    "speed_range_warnings": 112,
+    "loss": 100.36579615390646,
+    "relative_gap": 0.0013090172791567936,
+    "iterations": 4,
+    "seconds": 1.103
+  },
+  {
+    "parameters": [
+      28.568886667490005,
+      46.814953233115375,
+      0.2542418084293604,
+      2.7338831443339586
+    ],
+    "train_speed_nmae": 0.42981310073009815,
+    "train_atr_context_nmae": 0.6008758489475122,
+    "unconstrained_objective": 0.4471412917351188,
+    "speed_range_warnings": 1274,
+    "loss": 100.44714129173512,
+    "relative_gap": 0.0019390945917126565,
+    "iterations": 6,
+    "seconds": 1.783
+  },
+  {
+    "parameters": [
+      40.26874115224928,
+      19.03049419168383,
+      0.31389369592070576,
+      3.1647886503487825
+    ],
+    "train_speed_nmae": 0.4104580579292861,
+    "train_atr_context_nmae": 0.6531748846192553,
+    "unconstrained_objective": 0.4354752837109948,
+    "speed_range_warnings": 545,
+    "loss": 100.435475283711,
+    "relative_gap": 0.001810553115992659,
+    "iterations": 5,
+    "seconds": 1.202
+  },
+  {
+    "parameters": [
+      7.586672226898372,
+      53.652676651254296,
+      0.18374206341803073,
+      4.720995052717626
+    ],
+    "train_speed_nmae": 0.45407331097477865,
+    "train_atr_context_nmae": 0.6150288556126776,
+    "unconstrained_objective": 0.47600560617410675,
+    "speed_range_warnings": 1005,
+    "loss": 100.47600560617411,
+    "relative_gap": 0.0018296568911767017,
+    "iterations": 7,
+    "seconds": 1.687
+  },
+  {
+    "parameters": [
+      19.32465051766485,
+      2.3623013077303767,
+      0.2246612397581339,
+      3.6659926054999232
+    ],
+    "train_speed_nmae": 0.9308702252743137,
+    "train_atr_context_nmae": 0.7158068856080578,
+    "unconstrained_objective": 0.937639774738107,
+    "speed_range_warnings": 24,
+    "loss": 100.9376397747381,
+    "relative_gap": 0.0016309707389743594,
+    "iterations": 5,
+    "seconds": 1.143
+  },
+  {
+    "parameters": [
+      41.636287341825664,
+      36.913085822016,
+      0.09275427088141441,
+      5.198406746610999
+    ],
+    "train_speed_nmae": 0.38657812786081747,
+    "train_atr_context_nmae": 0.5495111459608721,
+    "unconstrained_objective": 0.3953441590646574,
+    "speed_range_warnings": 1417,
+    "loss": 100.39534415906466,
+    "relative_gap": 0.0008796175679972749,
+    "iterations": 6,
+    "seconds": 1.504
+  },
+  {
+    "parameters": [
+      22.549999999999997,
+      18.15,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.4177029788221873,
+    "train_atr_context_nmae": 0.6567425827371236,
+    "unconstrained_objective": 0.4178750677110762,
+    "speed_range_warnings": 24,
+    "loss": 100.41787506771108,
+    "relative_gap": 0.0014342631745753638,
+    "iterations": 4,
+    "seconds": 0.976
+  },
+  {
+    "parameters": [
+      18.15,
+      22.549999999999997,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.37090954161638195,
+    "train_atr_context_nmae": 0.6330359016518852,
+    "unconstrained_objective": 0.3710816305052708,
+    "speed_range_warnings": 105,
+    "loss": 100.37108163050527,
+    "relative_gap": 0.0012091458031279327,
+    "iterations": 4,
+    "seconds": 0.969
+  },
+  {
+    "parameters": [
+      18.15,
+      18.15,
+      0.1692,
+      4.0
+    ],
+    "train_speed_nmae": 0.41869995041244296,
+    "train_atr_context_nmae": 0.6552602753970839,
+    "unconstrained_objective": 0.41894571041244294,
+    "speed_range_warnings": 0,
+    "loss": 0.41894571041244294,
+    "relative_gap": 0.0017351927743059238,
+    "iterations": 4,
+    "seconds": 0.96
+  },
+  {
+    "parameters": [
+      18.15,
+      18.15,
+      0.15,
+      4.24
+    ],
+    "train_speed_nmae": 0.4186804070042863,
+    "train_atr_context_nmae": 0.6581447634742109,
+    "unconstrained_objective": 0.4189364070042863,
+    "speed_range_warnings": 0,
+    "loss": 0.4189364070042863,
+    "relative_gap": 0.0018038960738329974,
+    "iterations": 4,
+    "seconds": 0.963
+  },
+  {
+    "parameters": [
+      13.749999999999996,
+      20.35,
+      0.1596,
+      4.12
+    ],
+    "train_speed_nmae": 0.3944816169551845,
+    "train_atr_context_nmae": 0.6590200779684711,
+    "unconstrained_objective": 0.39499425695518453,
+    "speed_range_warnings": 102,
+    "loss": 100.39499425695519,
+    "relative_gap": 0.0013150628264758427,
+    "iterations": 4,
+    "seconds": 0.989
+  },
+  {
+    "parameters": [
+      15.949999999999996,
+      19.799999999999997,
+      0.1572,
+      4.09
+    ],
+    "train_speed_nmae": 0.40903773244620684,
+    "train_atr_context_nmae": 0.6509200808400515,
+    "unconstrained_objective": 0.4092400480017624,
+    "speed_range_warnings": 102,
+    "loss": 100.40924004800176,
+    "relative_gap": 0.0019155869849216836,
+    "iterations": 3,
+    "seconds": 0.928
+  },
+  {
+    "parameters": [
+      18.15,
+      18.15,
+      0.15,
+      4.12
+    ],
+    "train_speed_nmae": 0.4187096990760891,
+    "train_atr_context_nmae": 0.6653477901518347,
+    "unconstrained_objective": 0.41877369907608913,
+    "speed_range_warnings": 0,
+    "loss": 0.41877369907608913,
+    "relative_gap": 0.0018739283596171516,
+    "iterations": 4,
+    "seconds": 1.024
+  },
+  {
+    "parameters": [
+      18.15,
+      18.15,
+      0.1596,
+      4.0
+    ],
+    "train_speed_nmae": 0.41874021391371935,
+    "train_atr_context_nmae": 0.6545924677573642,
+    "unconstrained_objective": 0.4188016539137194,
+    "speed_range_warnings": 0,
+    "loss": 0.4188016539137194,
+    "relative_gap": 0.001934304933309656,
+    "iterations": 3,
+    "seconds": 0.841
+  },
+  {
+    "parameters": [
+      18.15,
+      20.35,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.3944813085159766,
+    "train_atr_context_nmae": 0.6689961388188788,
+    "unconstrained_objective": 0.39452433073819887,
+    "speed_range_warnings": 102,
+    "loss": 100.3945243307382,
+    "relative_gap": 0.0018696442837666072,
+    "iterations": 4,
+    "seconds": 0.963
+  },
+  {
+    "parameters": [
+      20.35,
+      18.15,
+      0.15,
+      4.0
+    ],
+    "train_speed_nmae": 0.4183050416040624,
+    "train_atr_context_nmae": 0.6512050806395118,
+    "unconstrained_objective": 0.41834806382628464,
+    "speed_range_warnings": 24,
+    "loss": 100.41834806382629,
+    "relative_gap": 0.0018484508173268002,
+    "iterations": 3,
+    "seconds": 0.832
+  },
+  {
+    "parameters": [
+      15.949999999999996,
+      19.25,
+      0.1548,
+      4.0600000000000005
+    ],
+    "train_speed_nmae": 0.41388976555846335,
+    "train_atr_context_nmae": 0.6568918662383786,
+    "unconstrained_objective": 0.4140179255584634,
+    "speed_range_warnings": 100,
+    "loss": 100.41401792555847,
+    "relative_gap": 0.0012892253231616697,
+    "iterations": 4,
+    "seconds": 1.002
+  },
+  {
+    "parameters": [
+      17.049999999999997,
+      18.975,
+      0.1536,
+      4.045
+    ],
+    "train_speed_nmae": 0.41388971333638214,
+    "train_atr_context_nmae": 0.6591724645649125,
+    "unconstrained_objective": 0.413940292225271,
+    "speed_range_warnings": 0,
+    "loss": 0.413940292225271,
+    "relative_gap": 0.0012699782788644577,
+    "iterations": 4,
+    "seconds": 1.098
+  },
+  {
+    "parameters": [
+      17.599999999999998,
+      16.3625,
+      0.15660000000000002,
+      4.0825000000000005
+    ],
+    "train_speed_nmae": 0.44353886253232166,
+    "train_atr_context_nmae": 0.6570561032161732,
+    "unconstrained_objective": 0.44361176503232164,
+    "speed_range_warnings": 0,
+    "loss": 0.44361176503232164,
+    "relative_gap": 0.0019798633074631774,
+    "iterations": 3,
+    "seconds": 0.846
+  },
+  {
+    "parameters": [
+      17.737499999999997,
+      17.359375,
+      0.15495,
+      4.061875000000001
+    ],
+    "train_speed_nmae": 0.43811977952930026,
+    "train_atr_context_nmae": 0.6665653032165112,
+    "unconstrained_objective": 0.43815440107443915,
+    "speed_range_warnings": 0,
+    "loss": 0.43815440107443915,
+    "relative_gap": 0.0019434109926381945,
+    "iterations": 4,
+    "seconds": 1.012
+  },
+  {
+    "parameters": [
+      18.0125,
+      19.353125,
+      0.15165,
+      4.020625
+    ],
+    "train_speed_nmae": 0.4138894955627931,
+    "train_atr_context_nmae": 0.6657806923727458,
+    "unconstrained_objective": 0.4139091769690431,
+    "speed_range_warnings": 100,
+    "loss": 100.41390917696904,
+    "relative_gap": 0.0018809466656553254,
+    "iterations": 4,
+    "seconds": 1.0
+  },
+  {
+    "parameters": [
+      17.80625,
+      17.8578125,
+      0.154125,
+      4.0515625
+    ],
+    "train_speed_nmae": 0.43325177999524983,
+    "train_atr_context_nmae": 0.6611006168777768,
+    "unconstrained_objective": 0.4332749637843123,
+    "speed_range_warnings": 0,
+    "loss": 0.4332749637843123,
+    "relative_gap": 0.001118762637701664,
+    "iterations": 5,
+    "seconds": 1.169
+  },
+  {
+    "parameters": [
+      17.943749999999994,
+      18.854687499999997,
+      0.152475,
+      4.0309375
+    ],
+    "train_speed_nmae": 0.4138888539904637,
+    "train_atr_context_nmae": 0.6643809135807217,
+    "unconstrained_objective": 0.4139045677100817,
+    "speed_range_warnings": 0,
+    "loss": 0.4139045677100817,
+    "relative_gap": 0.0019021102676305673,
+    "iterations": 4,
+    "seconds": 1.125
+  },
+  {
+    "parameters": [
+      17.496874999999992,
+      18.91484375,
+      0.1434375,
+      4.09796875
+    ],
+    "train_speed_nmae": 0.41388892142953987,
+    "train_atr_context_nmae": 0.6617773550648299,
+    "unconstrained_objective": 0.4139781619080555,
+    "speed_range_warnings": 0,
+    "loss": 0.4139781619080555,
+    "relative_gap": 0.001771428375719451,
+    "iterations": 4,
+    "seconds": 1.317
+  },
+  {
+    "parameters": [
+      17.170312499999998,
+      19.297265625000005,
+      0.14975624999999998,
+      3.966953125
+    ],
+    "train_speed_nmae": 0.41388953970289594,
+    "train_atr_context_nmae": 0.663738994729934,
+    "unconstrained_objective": 0.4139346457795561,
+    "speed_range_warnings": 100,
+    "loss": 100.41393464577956,
+    "relative_gap": 0.001794529821710629,
+    "iterations": 4,
+    "seconds": 1.091
+  },
+  {
+    "parameters": [
+      17.905078125,
+      18.43681640625,
+      0.1499390625,
+      4.081738281250001
+    ],
+    "train_speed_nmae": 0.413884731948771,
+    "train_atr_context_nmae": 0.6616217613395365,
+    "unconstrained_objective": 0.4139169417035623,
+    "speed_range_warnings": 0,
+    "loss": 0.4139169417035623,
+    "relative_gap": 0.000999901747265908,
+    "iterations": 5,
+    "seconds": 1.238
+  },
+  {
+    "parameters": [
+      17.047851562499993,
+      19.440673828124996,
+      0.14972578125,
+      4.127822265625
+    ],
+    "train_speed_nmae": 0.4138897914264819,
+    "train_atr_context_nmae": 0.6574409140361677,
+    "unconstrained_objective": 0.4140133514610049,
+    "speed_range_warnings": 100,
+    "loss": 100.41401335146101,
+    "relative_gap": 0.0012317703625650482,
+    "iterations": 4,
+    "seconds": 0.995
+  },
+  {
+    "parameters": [
+      17.874462890624997,
+      18.472668457031247,
+      0.14993144531249997,
+      4.03195556640625
+    ],
+    "train_speed_nmae": 0.4138886299896551,
+    "train_atr_context_nmae": 0.6636728608233936,
+    "unconstrained_objective": 0.4138963524918128,
+    "speed_range_warnings": 0,
+    "loss": 0.4138963524918128,
+    "relative_gap": 0.0018031301300766838,
+    "iterations": 4,
+    "seconds": 0.998
+  },
+  {
+    "parameters": [
+      17.889770507812496,
+      18.454742431640625,
+      0.15953525390625,
+      3.996846923828125
+    ],
+    "train_speed_nmae": 0.41388813319119894,
+    "train_atr_context_nmae": 0.667433124785786,
+    "unconstrained_objective": 0.41395162869563124,
+    "speed_range_warnings": 0,
+    "loss": 0.41395162869563124,
+    "relative_gap": 0.001970376090569283,
+    "iterations": 4,
+    "seconds": 1.015
+  }
+]

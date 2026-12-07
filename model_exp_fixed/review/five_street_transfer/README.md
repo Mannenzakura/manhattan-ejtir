@@ -1,0 +1,7 @@
+# Predicting travel time on a different street
+
+We retained the previously fitted estimator's structure. For each of five streets, the training set used the other four on October 2 and 16, 2024. Each fit took a median residual over dates per directed link, then a median over links per street and finally a median over training streets, capped below at zero. The held-out street was evaluated on November 6 and 13. October 9 supplied no training or test observations. The two earlier November dates had already been used to study 49th and 57th Streets, so this five-fold analysis is retrospective.
+
+The ten street-day groups, 24 test links and 43 link-days yielded equally weighted street-day MAE of 53.01 s before the correction and 44.82 s afterward. Eight groups and 34 individual link-days improved. The largest failure was 34th Street, where mean absolute error rose from 2.46 to 22.59 s. Some groups had only one eligible block. The observed 15-minute tag-reader medians, measurement coverage, and street sample limit the inference. A universal delay would degrade predictions for some streets. These predictions are kept separate from the measured speeds supplied for competition validation.
+
+From an extracted submission run `python review/five_street_transfer/temporal_transfer.py --bundle . --output ../transfer_replay`. The input hash, counts and street averages are in `summary.json`. `street_date.csv` gives every group. `link_day.csv` contains each individual held-out quantity in seconds. The original two-street evaluation is in `review/street_delay/`.

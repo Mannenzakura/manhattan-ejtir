@@ -1,0 +1,20 @@
+{
+  "2024_latest_including_factored": {
+    "stations": 18,
+    "rho": 0.6561588797977107,
+    "mass_share": 0.00010293242818177722,
+    "approx_points": 0.0007109476502169815
+  },
+  "all_2024_annual_estimates": {
+    "stations": 71,
+    "rho": 0.4498136034651017,
+    "mass_share": 0.0006233424163202522,
+    "approx_points": 0.002951451562922697
+  },
+  "current_2024_actual": {
+    "stations": 18,
+    "rho": 0.6561588797977107,
+    "mass_share": 0.00010293242818177722,
+    "approx_points": 0.0007109476502169815
+  }
+}

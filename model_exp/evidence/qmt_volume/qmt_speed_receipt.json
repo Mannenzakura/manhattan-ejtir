@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24where=link_id%3D%274456511%27+AND+data_as_of+%3E%3D+%272024-10-01T00%3A00%3A00%27+AND+data_as_of+%3C+%272024-11-01T00%3A00%3A00%27+AND+date_extract_hh%28data_as_of%29+between+6+and+10&%24order=data_as_of%2Clink_id%2Cid&%24limit=50000",
+  "sha256": "edc414e83f888d128fecdeb69af326046a4d7258bc55560e2e25a680cade202f",
+  "bytes": 806525,
+  "http_status": 200,
+  "accessed_utc": "2026-11-28T11:11:11.373599+00:00"
+}

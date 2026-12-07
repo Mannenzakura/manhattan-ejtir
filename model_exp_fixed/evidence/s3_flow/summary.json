@@ -1,0 +1,193 @@
+{
+  "manual_autos_all": {
+    "sites": 35,
+    "model_mass_share": 0.0006961568578774145,
+    "rho": 0.04617228486217409,
+    "nmae": 0.7867329805700808,
+    "geh_share_below_5": 0.11428571428571428,
+    "modeled_zero": 12
+  },
+  "manual_autos_2023": {
+    "sites": 1,
+    "model_mass_share": 1.6723257524557162e-05,
+    "rho": null,
+    "nmae": 0.13782186865315987,
+    "geh_share_below_5": 1.0,
+    "modeled_zero": 0
+  },
+  "manual_autos_2024": {
+    "sites": 8,
+    "model_mass_share": 0.0003939883436340178,
+    "rho": 0.28743030285918214,
+    "nmae": 0.55681740720613,
+    "geh_share_below_5": 0.25,
+    "modeled_zero": 2
+  },
+  "manual_autos_2025": {
+    "sites": 26,
+    "model_mass_share": 0.0002854452567188395,
+    "rho": -0.08094878969266035,
+    "nmae": 0.8937327068680185,
+    "geh_share_below_5": 0.038461538461538464,
+    "modeled_zero": 10
+  },
+  "manual_autos_both_directions": {
+    "sites": 47,
+    "model_mass_share": 0.0009311977335332411,
+    "rho": 0.03757537748777824,
+    "nmae": 0.7747954177639675,
+    "geh_share_below_5": 0.14893617021276595,
+    "modeled_zero": 16
+  },
+  "manual_all_all": {
+    "sites": 35,
+    "model_mass_share": 0.0006961568578774145,
+    "rho": 0.0617536441500285,
+    "nmae": 0.8151918208805102,
+    "geh_share_below_5": 0.05714285714285714,
+    "modeled_zero": 12
+  },
+  "manual_all_2023": {
+    "sites": 1,
+    "model_mass_share": 1.6723257524557162e-05,
+    "rho": null,
+    "nmae": 0.41865049531938925,
+    "geh_share_below_5": 0.0,
+    "modeled_zero": 0
+  },
+  "manual_all_2024": {
+    "sites": 8,
+    "model_mass_share": 0.0003939883436340178,
+    "rho": 0.3353353533357125,
+    "nmae": 0.6175457742242187,
+    "geh_share_below_5": 0.125,
+    "modeled_zero": 2
+  },
+  "manual_all_2025": {
+    "sites": 26,
+    "model_mass_share": 0.0002854452567188395,
+    "rho": -0.08024488717359372,
+    "nmae": 0.9052461256786793,
+    "geh_share_below_5": 0.038461538461538464,
+    "modeled_zero": 10
+  },
+  "manual_all_both_directions": {
+    "sites": 47,
+    "model_mass_share": 0.0009311977335332411,
+    "rho": 0.06099362687969027,
+    "nmae": 0.795805890791338,
+    "geh_share_below_5": 0.0851063829787234,
+    "modeled_zero": 16
+  },
+  "atr_all_all": {
+    "sites": 35,
+    "model_mass_share": 0.002273562596445781,
+    "rho": 0.6632970445544816,
+    "nmae": 0.6313395761914419,
+    "geh_share_below_5": 0.05714285714285714,
+    "modeled_zero": 8
+  },
+  "atr_all_2023": {
+    "sites": 16,
+    "model_mass_share": 0.0009461590874219715,
+    "rho": 0.6597749845993179,
+    "nmae": 0.7228829583129975,
+    "geh_share_below_5": 0.0625,
+    "modeled_zero": 5
+  },
+  "atr_all_2024": {
+    "sites": 7,
+    "model_mass_share": 0.0008974503921040425,
+    "rho": 0.9285714285714288,
+    "nmae": 0.43584374080118277,
+    "geh_share_below_5": 0.0,
+    "modeled_zero": 1
+  },
+  "atr_all_2025": {
+    "sites": 18,
+    "model_mass_share": 0.0013990153990221597,
+    "rho": 0.5028395094468455,
+    "nmae": 0.6355119067863718,
+    "geh_share_below_5": 0.05555555555555555,
+    "modeled_zero": 2
+  },
+  "atr_all_both_directions": {
+    "sites": 41,
+    "model_mass_share": 0.002450007368872481,
+    "rho": 0.632172736118056,
+    "nmae": 0.6355493192146444,
+    "geh_share_below_5": 0.07317073170731707,
+    "modeled_zero": 10
+  },
+  "manual_diagnostics": {
+    "manual_seven_classes": 242
+  },
+  "holdout": {
+    "streets": [
+      "5 avenue",
+      "9 avenue",
+      "franklin d roosevelt drive",
+      "henry hudson parkway et 11 sb",
+      "wanamaker place",
+      "west 72 street",
+      "west end avenue"
+    ],
+    "dates": [
+      "2014-01-13",
+      "2014-01-15",
+      "2014-01-17",
+      "2014-02-25",
+      "2014-02-27",
+      "2014-03-05",
+      "2014-03-07",
+      "2014-07-21",
+      "2014-07-29",
+      "2014-07-31",
+      "2014-08-01",
+      "2014-08-05",
+      "2014-08-07",
+      "2014-08-11",
+      "2014-08-13",
+      "2014-08-21",
+      "2014-08-25",
+      "2014-08-27",
+      "2014-10-07",
+      "2014-10-09",
+      "2024-10-02",
+      "2024-10-16"
+    ],
+    "volume_training_link_ids": [
+      "1991",
+      "2386",
+      "2394",
+      "3127",
+      "3178",
+      "4237",
+      "5343",
+      "11220",
+      "11447",
+      "20600"
+    ],
+    "speed_training_axes": [
+      23,
+      34,
+      42
+    ]
+  },
+  "manual_leave_one_site_rho": [
+    -0.04249732584445423,
+    0.1121804410158755
+  ],
+  "manual_atr_same_day_count": 0,
+  "planning_class_count": 3,
+  "triangle_order_high_first": [
+    "MajorArterial",
+    "Arterial",
+    "MajorCollector"
+  ],
+  "manhattan_order_high_first": [
+    "Arterial",
+    "MajorArterial",
+    "MajorCollector"
+  ]
+}

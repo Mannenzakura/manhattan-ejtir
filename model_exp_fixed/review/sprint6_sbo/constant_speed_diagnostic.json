@@ -1,0 +1,7 @@
+{
+  "measured_corridors": 6,
+  "represented_directions": 250,
+  "NMAE": 0.8027782578117946,
+  "spearman": 0.43012117451411414,
+  "assumption": "Constant traversal speed for every link on a measured corridor; one reported speed per corridor. Link-specific speeds for these 250 directions are unidentifiable."
+}

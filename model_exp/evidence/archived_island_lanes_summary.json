@@ -1,0 +1,112 @@
+{
+  "source_url": "https://download.geofabrik.de/north-america/us/new-york/new-york-250101.osm.pbf",
+  "pbf_utc": "2025-01-01T21:21:00Z",
+  "manhattan_bounding_box": {
+    "maxlat": 40.886,
+    "maxlon": -73.9,
+    "minlat": 40.695,
+    "minlon": -74.025
+  },
+  "archived_island": {
+    "n": 3140,
+    "same": 2207,
+    "rate": 0.7028662420382166,
+    "model_lower": 550,
+    "model_higher": 383,
+    "unique_osm_way_versions": 1933
+  },
+  "stricter_5m_10degrees": {
+    "n": 3464,
+    "same": 2375,
+    "rate": 0.6856235565819861,
+    "model_lower": 645,
+    "model_higher": 444,
+    "unique_osm_way_versions": 2249
+  },
+  "latitude_bands": {
+    "40.735-40.765": {
+      "n": 854,
+      "same": 488,
+      "rate": 0.5714285714285714,
+      "model_lower": 281,
+      "model_higher": 85,
+      "unique_osm_way_versions": 618
+    },
+    "40.765-40.800": {
+      "n": 836,
+      "same": 591,
+      "rate": 0.7069377990430622,
+      "model_lower": 177,
+      "model_higher": 68,
+      "unique_osm_way_versions": 333
+    },
+    "40.800 and above": {
+      "n": 420,
+      "same": 299,
+      "rate": 0.7119047619047619,
+      "model_lower": 42,
+      "model_higher": 79,
+      "unique_osm_way_versions": 231
+    },
+    "below 40.735": {
+      "n": 1030,
+      "same": 829,
+      "rate": 0.8048543689320389,
+      "model_lower": 50,
+      "model_higher": 151,
+      "unique_osm_way_versions": 783
+    }
+  },
+  "explicit_lane_source_all": {
+    "n": 0,
+    "same": 0,
+    "rate": null,
+    "model_lower": 0,
+    "model_higher": 0,
+    "unique_osm_way_versions": 0
+  },
+  "overlap_recent_n": 155,
+  "same_observation_on_overlap": 141,
+  "only_recent": 11,
+  "only_archive": 2985,
+  "input_sha256": "918bcd164fb4f95c94ef9d647c4e02478ab4a65f6eb7d12c6f954fc222f6b933",
+  "extract_sha256": "3edf79f669044623ba1f312cbe67634b34b1715f2a9b807e2be7ea8a15d641d1",
+  "caveat": "Two OSM products share the same mapping community. Date updates, directional tags, coverage, turn lanes, tag ancestry, shared way versions and definitions limit the interpretation. Strictly matched eligible links include every disagreement. No overall road accuracy extrapolation.",
+  "matching_rule_sensitivity": {
+    "common_links": 3036,
+    "same_observed_value_on_common": 3036,
+    "baseline_rule_common": {
+      "n": 3036,
+      "same": 2151,
+      "rate": 0.708498023715415,
+      "model_lower": 532,
+      "model_higher": 353,
+      "unique_osm_way_versions": 1872
+    },
+    "stricter_rule_common": {
+      "n": 3036,
+      "same": 2151,
+      "rate": 0.708498023715415,
+      "model_lower": 532,
+      "model_higher": 353,
+      "unique_osm_way_versions": 1866
+    },
+    "baseline_rule_only": {
+      "n": 104,
+      "same": 56,
+      "rate": 0.5384615384615384,
+      "model_lower": 18,
+      "model_higher": 30,
+      "unique_osm_way_versions": 110
+    },
+    "stricter_rule_only": {
+      "n": 428,
+      "same": 224,
+      "rate": 0.5233644859813084,
+      "model_lower": 113,
+      "model_higher": 91,
+      "unique_osm_way_versions": 489
+    },
+    "interpretation": "Rerunning with narrower tolerances can remove conflicting nearby lane values and admit a previously ambiguous match. It can also drop a more distant match, so the matched sets need not be nested."
+  }
+}

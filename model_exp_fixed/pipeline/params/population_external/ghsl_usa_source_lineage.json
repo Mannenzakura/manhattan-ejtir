@@ -1,0 +1,18 @@
+{
+  "archive_member": "GHS_POP_GLOBE_R2023A_input_metadata.xlsx",
+  "member_sha256": "4a1c62b65fb08eb3c308874d1b3215fbe6eb61915018998eebbfde00c04e384a",
+  "sheet": "INPUT METADATA",
+  "cells": {
+    "A239": "United States of America",
+    "C239": "USA",
+    "S239": "United States Census Bureau, 2010 TIGER/Line Shapefiles, https://www.census.gov/geo/maps-data/data/tiger-line.html, Accessed 05/01/2012.",
+    "V239": "2010",
+    "AI239": "United States Census Bureau, 2010 Census, table: SF1_00004, http://www2.census.gov/census_2010/04-Summary_File_1/, Accessed 05/01/2012.",
+    "AK239": "2000",
+    "AL239": "2010"
+  },
+  "fetched_utc": "2026-11-28T05:34:23Z",
+  "response_status": 200,
+  "last_modified": "Tue, 24 Sep 2024 14:33:31 GMT",
+  "etag": "\"3f39d7f-622de63c050d2\""
+}

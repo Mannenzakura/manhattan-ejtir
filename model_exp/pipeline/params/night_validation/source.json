@@ -1,0 +1,14 @@
+{
+  "layer": "External free-speed validation",
+  "source": "nycdot_midtown_ezpass_night4",
+  "source_family": "probe_speed",
+  "acquisition_chain": "team_acquired",
+  "license": "NYC Open Data Terms of Use; NYC DOT is the original publisher. No individual tag identifiers.",
+  "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+aggregation_period_sec%3D900+AND+n_samples%3E%3D3+AND+median_tt_sec%3E0+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-10-23T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-23T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-10-30T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-30T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-06T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-06T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-13T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-13T05%3A00%3A00%27%29%29&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=200000",
+  "checksum": "3cedbfba567d45a05f62f847a13fa134f9588d158a3eb4ddce33ef847e8dbf01",
+  "bytes": 10455719,
+  "time_span": "2024-10-23, 2024-10-30, 2024-11-06, 2024-11-13, 02:00-05:00 NYC local including 15-minute trailing windows",
+  "spatial_extent": "Manhattan NYC DOT E-ZPass reader links, 169 source reader pairs; eligible single links restricted to non-training streets",
+  "redistribution": "Exact public historical CSV snapshot with sorted records; 68,793 rows verified against a separate publisher count. The archive contains no individual identifiers.",
+  "carried_as": "evidence/sources/3cedbfba567d45a0_midtown_night4.csv"
+}

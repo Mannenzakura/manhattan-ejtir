@@ -1,0 +1,33 @@
+{
+  "DOT_snapshot_rows": 1933,
+  "DOT_snapshot_SHA256": "4c9978bcfb0f6b77925848067b861afaa4b1fa42289d76c7d0775fb2b52c20a9",
+  "OSM ways": {
+    "n": 157,
+    "excluded": 0,
+    "all_vertices_south": 157,
+    "min_Canal_m": 817.3,
+    "direct_90": 155,
+    "direct_75": 157,
+    "distinct": {
+      "20": 155,
+      "20|25": 1,
+      "20|20,25": 1
+    },
+    "points": 2535,
+    "match20": 2517
+  },
+  "model directions": {
+    "n": 170,
+    "excluded": 0,
+    "all_vertices_south": 170,
+    "min_Canal_m": 818.5,
+    "direct_90": 169,
+    "direct_75": 170,
+    "distinct": {
+      "20": 168,
+      "20|25": 2
+    },
+    "points": 2640,
+    "match20": 2638
+  }
+}

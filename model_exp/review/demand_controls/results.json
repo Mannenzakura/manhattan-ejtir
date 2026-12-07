@@ -1,0 +1,32 @@
+{
+  "regional_trip_rates": {
+    "1": 4.756514658594459,
+    "2": 8.247095642768876,
+    "3": 11.393388561239798,
+    "4+": 17.092141512241778,
+    "all": 10.1486373164338
+  },
+  "production_core": {
+    "cells": 47,
+    "rank_rho": 0.6557585568917669,
+    "share_total_variation": 0.19192700223650325,
+    "core_home_fraction_of_productions": 0.48773394968180006,
+    "home_productions": 2856099.805667364,
+    "population": 1509552,
+    "frozen_parent_sensitivity": {
+      "cells": 5,
+      "rank_rho": 0.9999999999999999,
+      "share_total_variation": 0.08386379048256468
+    }
+  },
+  "attraction_core": {
+    "cells": 47,
+    "rank_rho": 0.8216567962113654,
+    "share_total_variation": 0.22479877874686105,
+    "coverage_fraction": 0.08337669135328768,
+    "diary_ends": 1225,
+    "permits": 6001
+  },
+  "regional_origin_destination_controls": 4,
+  "attraction_model_marginals": 360
+}

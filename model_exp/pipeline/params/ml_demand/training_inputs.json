@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "household_survey\\raw\\CSV.zip": "f87c5e3953030fb66d539e2f4e36d44bd23da2b1249a6bcb9c7957a6fa9ccee4",
+    "optimization\\demand\\raw\\Gaz_tracts_national.zip": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b",
+    "official_kit\\v4.0.3\\OpenCity_Round2\\docs\\public\\study_areas\\manhattan_boundary.geojson": "73a7028d412b0bf2d78da083349dc40c9656778c3432510c1b960c74f51376fa",
+    "official_kit\\v4.0.3\\OpenCity_Round2\\docs\\public\\study_areas\\study_areas.json": "c3525ae657d0ab292248d2ad02ffc7e7dd47a73ec02bbd357b1229371e55eadb",
+    "official_kit\\v4.0.3\\OpenCity_Round2\\docs\\public\\study_areas\\manhattan_zone_definition.csv": "a1b1926822bd83f087a8b665360f4ea783f03ef8f35127542ac2395cbc5d4236",
+    "manhattan_build\\iteration4\\sprint5\\track_a_v_ml\\ml\\candidate\\manhattan\\model\\zone.csv": "a7ce68493b0eaea5e107605c4404b57ce18ac8b020e9f2671afbc1b3c4fb50ff",
+    "manhattan_build\\iteration4\\sprint5\\track_a_v_ml\\ml\\candidate\\manhattan\\evidence\\sources\\pluto.json": "fcd3bc6743759f04d1ce03105bdc53e5dfdc2a438571ef8f8dfee670ba8f55cd",
+    "manhattan_build\\iteration4\\sprint5\\track_a_v_ml\\ml\\candidate\\manhattan\\pipeline\\params\\demand_diary_cells.csv.gz": "c1e0d59f7e5b515ed2908bf41fa9ac2ae009e1fb87bdb21b82f43b75d0832e4e",
+    "manhattan_build\\iteration4\\sprint5\\track_a_v_ml\\ml\\candidate\\manhattan\\evidence\\sources\\96a83ce24991726a_cms2024_trips.csv": "96a83ce24991726a8bafc5562e860274cdeaf8f9f65d846122e549293b10097e"
+  },
+  "baseline_zip_sha256": "4a1d395ea00b4b0eb3df68217f6a2d5810204ba63cea4208ae9ec50e3374a4a2",
+  "mapped_rhts_rows": 17499,
+  "weighted_person_trips": 9917123.177237768,
+  "max_margin_error_vs_frozen_preworkplace_controls": 1.4551915228366852e-10,
+  "households_by_fold": {
+    "1": 891,
+    "0": 926,
+    "3": 916,
+    "2": 907,
+    "4": 903
+  },
+  "eligible_zones": 90,
+  "cms_2024_linked_weekday_new_york_county_trips_by_direction_for_context": {
+    "within": 3155426.737235653,
+    "incoming": 513863.8436843536,
+    "outgoing": 524602.0346229707
+  }
+}

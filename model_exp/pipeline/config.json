@@ -1,0 +1,99 @@
+{
+  "periods": [
+    "AM",
+    "MD",
+    "PM",
+    "NT"
+  ],
+  "period_hours": {
+    "AM": 3,
+    "MD": 6,
+    "PM": 3,
+    "NT": 12
+  },
+  "period_clock": {
+    "AM": "07:00-10:00",
+    "MD": "10:00-16:00",
+    "PM": "16:00-19:00",
+    "NT": "19:00-07:00"
+  },
+  "pa_to_od": {
+    "alpha": {
+      "home_other": {
+        "AM": 0.19545074727077555,
+        "MD": 0.3702763631496241,
+        "PM": 0.22771789463072004,
+        "NT": 0.20655499494887866
+      },
+      "home_school": {
+        "AM": 0.3756020101454801,
+        "MD": 0.3002873401367296,
+        "PM": 0.1515796912347829,
+        "NT": 0.17253095848300654
+      },
+      "home_work": {
+        "AM": 0.33601663376685253,
+        "MD": 0.12943590132285493,
+        "PM": 0.3013661386565044,
+        "NT": 0.23318132625379012
+      },
+      "nonhome": {
+        "AM": 0.13924387792395113,
+        "MD": 0.48418457085913796,
+        "PM": 0.2594942248596683,
+        "NT": 0.11707732635723875
+      }
+    },
+    "pa_fac": {
+      "home_other": {
+        "AM": 0.8019561494704533,
+        "MD": 0.5130550881192324,
+        "PM": 0.3525109579937904,
+        "NT": 0.2471230123188563
+      },
+      "home_school": {
+        "AM": 0.9928800940482405,
+        "MD": 0.2598886647007606,
+        "PM": 0.15908582929988177,
+        "NT": 0.39281410410294076
+      },
+      "home_work": {
+        "AM": 0.9950994622703426,
+        "MD": 0.5173683663615379,
+        "PM": 0.030266011935042064,
+        "NT": 0.5079968860188777
+      },
+      "nonhome": {
+        "AM": 1.0,
+        "MD": 1.0,
+        "PM": 1.0,
+        "NT": 1.0
+      }
+    }
+  },
+  "assignment": {
+    "period_assigned": "AM",
+    "mode_assigned": "auto",
+    "vehicle_occupancy": 1.4067968248591838,
+    "principle": "user_equilibrium",
+    "vdf": {
+      "family": "bpr",
+      "alpha": 0.14993144531249997,
+      "beta": 4.03195556640625
+    },
+    "method_name": "Frank-Wolfe with corrective exchanges and centroid through restrictions"
+  },
+  "model_id": "SZU_Manhattan_survey_LODES_AM",
+  "city": "Manhattan",
+  "mode_choice": {
+    "method": "Pivot-point logit about observed diary shares on each purpose/production/attraction combination. Symmetric free-flow time changes for auto and for-hire; fixed base tastes and time-of-day.",
+    "theta_per_min": 0.06,
+    "source": "OpenCity v4.0.3 grid2demand2/config.json mode_choice.theta_per_min (transferred scenario assumption); original Tempe constants not transferred.",
+    "alternatives": {
+      "transit": {
+        "access_min": 9.0,
+        "reference_access_min": 9.0
+      }
+    }
+  }
+}

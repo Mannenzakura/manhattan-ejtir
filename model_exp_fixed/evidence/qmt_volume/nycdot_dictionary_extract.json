@@ -1,0 +1,72 @@
+{
+  "url": "https://data.cityofnewyork.us/api/views/i4gi-tjb9",
+  "dataset": "DOT Traffic Speeds",
+  "attribution": null,
+  "field_definitions": [
+    {
+      "name": "ID",
+      "fieldName": "id",
+      "description": null
+    },
+    {
+      "name": "SPEED",
+      "fieldName": "speed",
+      "description": null
+    },
+    {
+      "name": "TRAVEL_TIME",
+      "fieldName": "travel_time",
+      "description": null
+    },
+    {
+      "name": "STATUS",
+      "fieldName": "status",
+      "description": null
+    },
+    {
+      "name": "DATA_AS_OF",
+      "fieldName": "data_as_of",
+      "description": null
+    },
+    {
+      "name": "LINK_ID",
+      "fieldName": "link_id",
+      "description": null
+    },
+    {
+      "name": "LINK_POINTS",
+      "fieldName": "link_points",
+      "description": null
+    },
+    {
+      "name": "ENCODED_POLY_LINE",
+      "fieldName": "encoded_poly_line",
+      "description": null
+    },
+    {
+      "name": "ENCODED_POLY_LINE_LVLS",
+      "fieldName": "encoded_poly_line_lvls",
+      "description": null
+    },
+    {
+      "name": "OWNER",
+      "fieldName": "owner",
+      "description": null
+    },
+    {
+      "name": "TRANSCOM_ID",
+      "fieldName": "transcom_id",
+      "description": null
+    },
+    {
+      "name": "BOROUGH",
+      "fieldName": "borough",
+      "description": null
+    },
+    {
+      "name": "LINK_NAME",
+      "fieldName": "link_name",
+      "description": null
+    }
+  ]
+}

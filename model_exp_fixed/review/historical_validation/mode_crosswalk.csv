@@ -1,0 +1,27 @@
+rthis_code,publisher_label,m1_category
+1,Commuter Rail,transit
+2,Ferry,transit
+3,PATH,transit
+4,Express Bus,transit
+5,Subway (NY),transit
+6,LRT (Newark,transit
+7,Intercity,transit
+8,Airport Service,other
+9,Charter Bus,transit
+10,School Bus,transit
+11,Local Bus,transit
+12,Contract Bus,transit
+13,Shuttle-Commute Van,transit
+14,Yellow-Medallion Taxi,for_hire
+15,For Hire Van-Jitney,for_hire
+16,Car Service-Black,for_hire
+17,Gypsy Cab,for_hire
+18,Group Ride,other
+19,Motorcycle-Moped,other
+20,Auto Driver,auto
+21,Auto Passenger,auto
+22,Bicycle,walk_bike
+23,Skates,walk_bike
+24,Wheelchair,walk_bike
+25,Other,other
+26,Walk (only),walk_bike

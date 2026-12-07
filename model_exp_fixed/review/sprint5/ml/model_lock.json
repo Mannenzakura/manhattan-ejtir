@@ -1,0 +1,29 @@
+{
+  "seed": 20261129,
+  "criterion": "mean L1 distance of independently normalised withheld shares; equal weight folds, purposes, and sides",
+  "direct": {
+    "ridge": 100,
+    "blend": 0.0,
+    "mean_fold_share_l1": 0.6912827570489183
+  },
+  "selected_positive": {
+    "ridge": 1,
+    "blend": 0.25,
+    "mean_fold_share_l1": 0.6842033935720666
+  },
+  "cv_improved": true,
+  "n_s2_cells_excluding_all_named_gateways": 71,
+  "cv_splits": 5,
+  "crossfit_note": "Model fit and CV target marginal survey weights before workplace calibration. Policy and multimodal PA-OD aggregation constraints are applied only downstream.",
+  "frozen_inputs_and_outputs": {
+    "protocol.md": "9407dce316edac9dea2c239bd8190b3e9798cba0c53a0394ca5ef1fd709a8a91",
+    "prepare_training.py": "d1e656eaca4ebe006945cfbaaf8b685a9a3ff51d17eeb66abe74fd09dff364b5",
+    "fit_demand.py": "d89dcd63a77193d0ada4e31708bb49b76d405c235b14f1c19a364a877fc44376",
+    "ml_demand.py": "3768a4f318ebb5428f391e550000df7a02e950f9464a815e58b272e9fe2969fd",
+    "folds.csv": "212394830e35754a31c80ead76b5c8322745a7cc8ec40b7d8de46f098a176c52",
+    "features.csv": "59c36db0d77fc46c227e57193f7e37a673d9ccabb39cca453bc0295f85a82caa",
+    "cv.csv": "473054ebaef1363449192ec21b581be72c02e0d6cb9e54308be7546255ab8fc9",
+    "ml_factors.csv": "02481bdab9633376083ee4588b864113fbb7991a479a7325626b1caaaff496ea",
+    "training_inputs.json": "3926a9d15d376e7c38c4221cce2f3394c051ea9fb0fe7d9597bbe4f9cc0655e9"
+  }
+}

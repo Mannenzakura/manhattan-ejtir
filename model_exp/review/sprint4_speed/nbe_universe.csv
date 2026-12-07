@@ -1,0 +1,27 @@
+corridor,name,pool,stable,result,whole_model_links,matched_path_links
+4329472,LINCOLN TUNNEL E SOUTH TUBE - NJ - NY,,True,"other/mixed facility, cross-river or portal",,0
+4329473,LINCOLN TUNNEL E CENTER TUBE NJ - NY,,True,"other/mixed facility, cross-river or portal",,0
+4329507,LINCOLN TUNNEL W NORTH TUBE NY - NJ,,True,"other/mixed facility, cross-river or portal",,0
+4329508,LINCOLN TUNNEL W CENTER TUBE NY - NJ,,True,"other/mixed facility, cross-river or portal",,0
+4456450,FDR N - TBB E 116TH STREET - MANHATTAN TRUSS,,True,cannot verify geometry for 4456450,,0
+4456452,TBB W - FDR S MANHATTAN TRUSS - E116TH STREET,,True,cannot verify geometry for 4456452,,0
+4456494,West St S Spring St - BBT Manhattan Portal outbound,West Side,True,no unique-supported same-facility full chain under geometry limits,,0
+4456501,BBT W Toll Plaza - Manhattan Portal,,True,"other/mixed facility, cross-river or portal",,0
+4456502,BBT E Manhattan Portal - Toll Plaza,,True,"other/mixed facility, cross-river or portal",,0
+4456511,QMT E Manhattan Side - Toll Plaza,,True,"other/mixed facility, cross-river or portal",,0
+4616323,12th Ave S 57th St - 45th St,West Side,True,matched full named facility,,14
+4616324,12th ave @ 45th - 11 ave ganservoort st,West Side,True,matched full named facility,,41
+4616325,11th ave s ganservoort - west st @ spring st,West Side,True,matched full named facility,,25
+4616328,FDR N Catherine Slip - 25th St,FDR,True,matched full named facility,,68
+4616329,FDR N 25th - 63rd St,FDR,True,matched full named facility,,72
+4616332,FDR S 63rd - 25th St,FDR,True,matched full named facility,,70
+4616333,FDR S 25th St - Catherine Slip,FDR,True,matched full named facility,,68
+4616337,11th ave n ganservoort - 12th ave @ 40th st,West Side,True,matched full named facility,,34
+4616338,12th Ave N 40th - 57th St,West Side,True,matched full named facility,,19
+4616339,BQE N Atlantic Ave - BKN Bridge Manhattan Side,,True,"other/mixed facility, cross-river or portal",,0
+4616340,BQE N Atlantic Ave - MAN Bridge Manhattan Side,,True,cannot verify geometry for 4616340,,0
+4616341,FDR S Catherine Slip - BKN Bridge Manhattan Side,,True,"other/mixed facility, cross-river or portal",,0
+4616342,BKN Bridge Manhattan Side - FDR N Catherine Slip,,True,"other/mixed facility, cross-river or portal",,0
+4616346,Westside Hwy S GWB - 57th St,West Side,True,matched full named facility,,105
+4620298,GWB E LOWER LEVEL PLAZA - CBE E LOWER LEVEL AMSTERDAM AVE,,True,"other/mixed facility, cross-river or portal",,0
+4620343,Westside Hwy N 57th St - GWB,West Side,True,matched full named facility,,110

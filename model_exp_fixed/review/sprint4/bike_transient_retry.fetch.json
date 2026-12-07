@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://data.cityofnewyork.us/resource/mzxg-pwib.geojson?%24where=boro%3D%271%27&%24order=bikeid%2Csegmentid&%24limit=50000",
+    "attempt": 1,
+    "utc": "2026-11-28T16:50:31.786708+00:00",
+    "status": 200,
+    "resolved": "https://data.cityofnewyork.us/resource/mzxg-pwib.geojson?%24where=boro%3D%271%27&%24order=bikeid%2Csegmentid&%24limit=50000",
+    "type": "application/vnd.geo+json; charset=UTF-8",
+    "sha256": "6406b321aa49d31ef02affe8a654a6d377090adb2eb89619ea5dd30861467c99",
+    "bytes": 5474292,
+    "seconds": 8.98
+  },
+  {
+    "url": "https://data.cityofnewyork.us/resource/mzxg-pwib.geojson?%24where=boro%3D%271%27&%24order=bikeid%2Csegmentid&%24limit=50000",
+    "attempt": 2,
+    "utc": "2026-11-28T16:50:40.763414+00:00",
+    "status": 200,
+    "resolved": "https://data.cityofnewyork.us/resource/mzxg-pwib.geojson?%24where=boro%3D%271%27&%24order=bikeid%2Csegmentid&%24limit=50000",
+    "type": "application/vnd.geo+json; charset=UTF-8",
+    "sha256": "6406b321aa49d31ef02affe8a654a6d377090adb2eb89619ea5dd30861467c99",
+    "bytes": 5474292,
+    "seconds": 9.81
+  }
+]

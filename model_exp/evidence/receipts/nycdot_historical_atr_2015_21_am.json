@@ -1,0 +1,19 @@
+{
+  "source": "nycdot_historical_atr_2015_21_am",
+  "url": "https://data.cityofnewyork.us/resource/btm5-ppia.csv?%24select=id%2Csegmentid%2Croadway_name%2C%60from%60%2C%60to%60%2Cdirection%2Cdate%2C_7_00_8_00am%2C_8_00_9_00am%2C_9_00_10_00am&%24where=date+%3E%3D+%272015-01-01T00%3A00%3A00%27+and+date+%3C+%272022-01-01T00%3A00%3A00%27&%24order=id%2Csegmentid%2Cdate%2Cdirection%2Croadway_name%2C%60from%60%2C%60to%60%2C_7_00_8_00am%2C_8_00_9_00am%2C_9_00_10_00am&%24limit=50000",
+  "receipts": [
+    {
+      "status": 200,
+      "utc": "2026-11-28T16:03:04.998684+00:00",
+      "sha256": "c8a5ed8f1a3ff9ea33c9991a59c94a7ea2f35a27d5a836f646f22943d805bf8c",
+      "bytes": 3058548
+    },
+    {
+      "status": 200,
+      "utc": "2026-11-28T16:03:15.453223+00:00",
+      "sha256": "c8a5ed8f1a3ff9ea33c9991a59c94a7ea2f35a27d5a836f646f22943d805bf8c",
+      "bytes": 3058548
+    }
+  ],
+  "rows": 27271
+}

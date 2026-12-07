@@ -1,0 +1,246 @@
+{
+  "p100": {
+    "gate": "G5",
+    "title": "Assignment closes: OD -> path -> link -> time",
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "FTT-1 od_equals_path_sum",
+        "status": "PASS",
+        "detail": "max relative error of sum_p f_p against q_od",
+        "value": 9.8879238130678e-15
+      },
+      {
+        "check": "FTT-1b path_probabilities_sum_to_one",
+        "status": "PASS",
+        "detail": "max |sum_p b_odp - 1|",
+        "value": 3.3306690738754696e-16
+      },
+      {
+        "check": "FTT-2a incidence_paths_resolve",
+        "status": "PASS",
+        "detail": "rows of path_link.csv whose path_id is not in path_flow.csv",
+        "value": 0
+      },
+      {
+        "check": "FTT-2b link_flow_equals_incidence_times_path_flow",
+        "status": "PASS",
+        "detail": "max relative error of A^T f_P against the submitted f_L (largest absolute discrepancy 0.000000 veh/h)",
+        "value": 4.1417514400599507e-16
+      },
+      {
+        "check": "FTT-3 link_time_equals_vdf",
+        "status": "PASS",
+        "detail": "max relative error of t_L against the declared phi(f_L)",
+        "value": 8.478460988836645e-14
+      },
+      {
+        "check": "FTT-4 path_time_equals_sum_of_link_times",
+        "status": "PASS",
+        "detail": "max relative error of A t_L against the submitted t_P",
+        "value": 1.7139657692626682e-15
+      },
+      {
+        "check": "FTT-5 od_time_equals_B_times_path_time",
+        "status": "PASS",
+        "detail": "max relative error of B t_P against the submitted t_OD",
+        "value": 5.820916388273649e-16
+      },
+      {
+        "check": "path_flow_total_equals_od_total",
+        "status": "PASS",
+        "detail": "relative error of sum_p f_p against sum_od q_od",
+        "value": 1.3329531512367164e-16
+      },
+      {
+        "check": "flows_non_negative",
+        "status": "PASS",
+        "detail": "negative path or link flows",
+        "value": 0
+      }
+    ]
+  },
+  "p70": {
+    "gate": "G5",
+    "title": "Assignment closes: OD -> path -> link -> time",
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "FTT-1 od_equals_path_sum",
+        "status": "PASS",
+        "detail": "max relative error of sum_p f_p against q_od",
+        "value": 1.5084894975600882e-14
+      },
+      {
+        "check": "FTT-1b path_probabilities_sum_to_one",
+        "status": "PASS",
+        "detail": "max |sum_p b_odp - 1|",
+        "value": 0.0
+      },
+      {
+        "check": "FTT-2a incidence_paths_resolve",
+        "status": "PASS",
+        "detail": "rows of path_link.csv whose path_id is not in path_flow.csv",
+        "value": 0
+      },
+      {
+        "check": "FTT-2b link_flow_equals_incidence_times_path_flow",
+        "status": "PASS",
+        "detail": "max relative error of A^T f_P against the submitted f_L (largest absolute discrepancy 0.000000 veh/h)",
+        "value": 4.725511369489243e-16
+      },
+      {
+        "check": "FTT-3 link_time_equals_vdf",
+        "status": "PASS",
+        "detail": "max relative error of t_L against the declared phi(f_L)",
+        "value": 8.402566836762659e-14
+      },
+      {
+        "check": "FTT-4 path_time_equals_sum_of_link_times",
+        "status": "PASS",
+        "detail": "max relative error of A t_L against the submitted t_P",
+        "value": 2.1267362881991696e-15
+      },
+      {
+        "check": "FTT-5 od_time_equals_B_times_path_time",
+        "status": "PASS",
+        "detail": "max relative error of B t_P against the submitted t_OD",
+        "value": 3.8184243957651724e-16
+      },
+      {
+        "check": "path_flow_total_equals_od_total",
+        "status": "PASS",
+        "detail": "relative error of sum_p f_p against sum_od q_od",
+        "value": 0.0
+      },
+      {
+        "check": "flows_non_negative",
+        "status": "PASS",
+        "detail": "negative path or link flows",
+        "value": 0
+      }
+    ]
+  },
+  "p80": {
+    "gate": "G5",
+    "title": "Assignment closes: OD -> path -> link -> time",
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "FTT-1 od_equals_path_sum",
+        "status": "PASS",
+        "detail": "max relative error of sum_p f_p against q_od",
+        "value": 9.8879238130678e-15
+      },
+      {
+        "check": "FTT-1b path_probabilities_sum_to_one",
+        "status": "PASS",
+        "detail": "max |sum_p b_odp - 1|",
+        "value": 1.1102230246251565e-16
+      },
+      {
+        "check": "FTT-2a incidence_paths_resolve",
+        "status": "PASS",
+        "detail": "rows of path_link.csv whose path_id is not in path_flow.csv",
+        "value": 0
+      },
+      {
+        "check": "FTT-2b link_flow_equals_incidence_times_path_flow",
+        "status": "PASS",
+        "detail": "max relative error of A^T f_P against the submitted f_L (largest absolute discrepancy 0.000000 veh/h)",
+        "value": 4.725511369489243e-16
+      },
+      {
+        "check": "FTT-3 link_time_equals_vdf",
+        "status": "PASS",
+        "detail": "max relative error of t_L against the declared phi(f_L)",
+        "value": 4.8361987815110994e-14
+      },
+      {
+        "check": "FTT-4 path_time_equals_sum_of_link_times",
+        "status": "PASS",
+        "detail": "max relative error of A t_L against the submitted t_P",
+        "value": 1.5390751778920718e-15
+      },
+      {
+        "check": "FTT-5 od_time_equals_B_times_path_time",
+        "status": "PASS",
+        "detail": "max relative error of B t_P against the submitted t_OD",
+        "value": 3.8323467902476855e-16
+      },
+      {
+        "check": "path_flow_total_equals_od_total",
+        "status": "PASS",
+        "detail": "relative error of sum_p f_p against sum_od q_od",
+        "value": 1.3329531512367164e-16
+      },
+      {
+        "check": "flows_non_negative",
+        "status": "PASS",
+        "detail": "negative path or link flows",
+        "value": 0
+      }
+    ]
+  },
+  "p90": {
+    "gate": "G5",
+    "title": "Assignment closes: OD -> path -> link -> time",
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "FTT-1 od_equals_path_sum",
+        "status": "PASS",
+        "detail": "max relative error of sum_p f_p against q_od",
+        "value": 9.8879238130678e-15
+      },
+      {
+        "check": "FTT-1b path_probabilities_sum_to_one",
+        "status": "PASS",
+        "detail": "max |sum_p b_odp - 1|",
+        "value": 0.0
+      },
+      {
+        "check": "FTT-2a incidence_paths_resolve",
+        "status": "PASS",
+        "detail": "rows of path_link.csv whose path_id is not in path_flow.csv",
+        "value": 0
+      },
+      {
+        "check": "FTT-2b link_flow_equals_incidence_times_path_flow",
+        "status": "PASS",
+        "detail": "max relative error of A^T f_P against the submitted f_L (largest absolute discrepancy 0.000000 veh/h)",
+        "value": 4.725511369489243e-16
+      },
+      {
+        "check": "FTT-3 link_time_equals_vdf",
+        "status": "PASS",
+        "detail": "max relative error of t_L against the declared phi(f_L)",
+        "value": 7.32920668600201e-14
+      },
+      {
+        "check": "FTT-4 path_time_equals_sum_of_link_times",
+        "status": "PASS",
+        "detail": "max relative error of A t_L against the submitted t_P",
+        "value": 1.7051062951322185e-15
+      },
+      {
+        "check": "FTT-5 od_time_equals_B_times_path_time",
+        "status": "PASS",
+        "detail": "max relative error of B t_P against the submitted t_OD",
+        "value": 5.280658207609502e-16
+      },
+      {
+        "check": "path_flow_total_equals_od_total",
+        "status": "PASS",
+        "detail": "relative error of sum_p f_p against sum_od q_od",
+        "value": 1.3329531512367164e-16
+      },
+      {
+        "check": "flows_non_negative",
+        "status": "PASS",
+        "detail": "negative path or link flows",
+        "value": 0
+      }
+    ]
+  }
+}

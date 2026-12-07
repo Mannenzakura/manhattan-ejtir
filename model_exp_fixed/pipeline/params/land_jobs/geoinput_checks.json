@@ -1,0 +1,42 @@
+[
+  {
+    "file": "zcta.geojson",
+    "bytes": 1693642,
+    "sha256": "74502fac9d4ba367d35273fa32e4e536ab453fc789ea9963154e4b574d83ec99",
+    "url": "https://data.cityofnewyork.us/resource/35j5-n34v.geojson?%24limit=500",
+    "pulls": [
+      {
+        "status": 200,
+        "utc": "2026-11-28T16:09:51.685629+00:00",
+        "bytes": 1693642,
+        "checksum": "74502fac9d4ba367d35273fa32e4e536ab453fc789ea9963154e4b574d83ec99"
+      },
+      {
+        "status": 200,
+        "utc": "2026-11-28T16:09:54.409652+00:00",
+        "bytes": 1693642,
+        "checksum": "74502fac9d4ba367d35273fa32e4e536ab453fc789ea9963154e4b574d83ec99"
+      }
+    ]
+  },
+  {
+    "file": "pluto.json",
+    "bytes": 5561335,
+    "sha256": "fcd3bc6743759f04d1ce03105bdc53e5dfdc2a438571ef8f8dfee670ba8f55cd",
+    "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Clatitude%2Clongitude%2Cbldgarea%2Cresarea%2Cversion&%24where=borough%3D%27MN%27+AND+longitude+IS+NOT+NULL+AND+latitude+IS+NOT+NULL&%24order=bbl&%24limit=50000",
+    "pulls": [
+      {
+        "status": 200,
+        "utc": "2026-11-28T16:09:52.433920+00:00",
+        "bytes": 5561335,
+        "checksum": "fcd3bc6743759f04d1ce03105bdc53e5dfdc2a438571ef8f8dfee670ba8f55cd"
+      },
+      {
+        "status": 200,
+        "utc": "2026-11-28T16:10:00.495137+00:00",
+        "bytes": 5561335,
+        "checksum": "fcd3bc6743759f04d1ce03105bdc53e5dfdc2a438571ef8f8dfee670ba8f55cd"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "url": "https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/8/query?objectIds=270%2C272%2C275%2C277%2C278%2C280%2C285%2C286%2C287%2C291%2C300%2C304%2C306%2C452%2C458%2C459%2C465%2C466%2C469%2C473%2C475%2C479%2C503&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+  "checksum": "115a69720efff852ec66a2747414dc2a6989f2b49c10b0588d7fbb4da8b63789",
+  "bytes": 1505830,
+  "fetched_utc": "2026-11-28T05:59:37.626697+00:00",
+  "http_status": 200,
+  "method": "GET",
+  "definition": "stable_objectids"
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "43nn-pn8j",
+  "source_sha256": "585c08e2cd6850c8c052337e38f2f18318c77dbb8067437c6e1391b49038ab54",
+  "wac_source_sha256": {
+    "ny_wac_S000_JT01_2024": "b754a4d61437b879108ee4c4bb7c622ec44e3b5db351edab6e4e96d4f040515a",
+    "nj_wac_S000_JT01_2024": "1e13e282aa702cc2709d579a23f4902e235dbd4c68d2ac9f11d23cc8eb8c9be7"
+  },
+  "census_block_map_sha256": "430ba15f40faafb45984285b0a0202413fc9685fc1d85651059def662a604699",
+  "core_cells": 47,
+  "all_frozen_zone_job_totals_reproduced": 90,
+  "core_cohort_permits": 6001,
+  "core_county_sector72_primary_jobs": 169584,
+  "core_all_sector_primary_jobs_all_counties": 2204219,
+  "core_sector72_primary_jobs_outside_new_york_county": 0,
+  "core_permit_zero_cells": 0,
+  "core_sector72_zero_cells": 0,
+  "county_36061_wac": {
+    "total_primary_jobs": 2338090,
+    "sector72_primary_jobs": 179107,
+    "wac_positive_blocks": 3129
+  },
+  "cohort": {
+    "response_rows": 6362,
+    "unique_permits": 6362,
+    "allocation": {
+      "core": 6001,
+      "unlocated": 136,
+      "buffer": 224,
+      "outside_frozen": 1
+    },
+    "invalid_position_rows": {
+      "empty_or_invalid_position_rows": 40,
+      "zero_or_outside_NYC_bounds_rows": 96
+    }
+  },
+  "spearman_rho_47_cells": 0.9325160609876926,
+  "spearman_after_omitting_one_cell_range": [
+    0.9282630309437444,
+    0.9513323626982105
+  ],
+  "total_variation_of_core_normalized_shares": 0.1793395159994642,
+  "observation_scope": "2024 inspections of establishments still active at dataset extraction; restaurant positions vs 2024 accommodation-and-food-services primary jobs. No direct validation of total jobs or travel demand."
+}

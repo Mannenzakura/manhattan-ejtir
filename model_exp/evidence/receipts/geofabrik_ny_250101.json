@@ -1,0 +1,9 @@
+{
+  "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-250101.osm.pbf",
+  "checksum": "918bcd164fb4f95c94ef9d647c4e02478ab4a65f6eb7d12c6f954fc222f6b933",
+  "bytes": 458548655,
+  "fetched_utc": "2026-11-28T07:59:52.861250+00:00",
+  "http_status": 200,
+  "repeat_verified_utc": "2026-11-28T07:55:40.369399+00:00",
+  "repeat_mode": "Same fixed URL independently retrieved as 28 HTTP 206 byte intervals and reassembled in order; full SHA-256 and file length independently confirmed."
+}

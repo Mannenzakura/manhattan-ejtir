@@ -1,0 +1,14 @@
+{
+  "estimate_and_moe_values_checked_per_vintage": 13020,
+  "counties": 1,
+  "tracts": 310,
+  "years": [
+    "2017–2021",
+    "2020–2024"
+  ],
+  "query2021": "https://data.census.gov/api/access/data/table?d=ACS+5-Year+Estimates+Detailed+Tables&g=050XX00US36061%241400000&tid=ACSDT5Y2021.B08301",
+  "query2021_sha256": "84cdb7602853f4af30ddff4a0ebed09665817d04ab473c718393fcdf4d559731",
+  "national_file_2024": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08301.dat",
+  "national_file2024_sha256": "552b24c135b6e7c566910914a861cda6fc798ba0cd47801b1eb64295a128c2ee",
+  "all_fields_match": true
+}

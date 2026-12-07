@@ -1,0 +1,10 @@
+{
+  "source": "m21_transfers_subway_2024",
+  "fetched_utc": "2026-11-28T11:42:59.340884+00:00",
+  "http_status": 200,
+  "url": "https://data.ny.gov/resource/i9wp-a4ja.csv?$limit=5000&$order=complex_id,gtfs_stop_id,entrance_longitude,entrance_latitude,entrance_type",
+  "sha256": "802738a669f60c7e4b93828fb6464af07a3a89b4beaa89daee02e4d780f5d87b",
+  "repeat_sha256": "802738a669f60c7e4b93828fb6464af07a3a89b4beaa89daee02e4d780f5d87b",
+  "bytes": 343785,
+  "retrieved_utc": "2026-11-28T11:42:59.340884+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "layer": "nycdot_manual_classes_2023_25_0710",
+  "url": "https://data.cityofnewyork.us/resource/96ay-ea4r.csv?%24select=%60segmentid%60%2C%60roadway_name%60%2C%60from%60%2C%60to%60%2C%60direction%60%2C%60date%60%2C%60veh_class_type%60%2C%60_7_00_8_00am%60%2C%60_8_00_9_00am%60%2C%60_9_00_10_00am%60&%24where=date+%3E%3D+%272023-01-01%27+and+date+%3C+%272026-01-01%27+AND+_7_00_8_00am+IS+NOT+NULL+AND+_8_00_9_00am+IS+NOT+NULL+AND+_9_00_10_00am+IS+NOT+NULL&%24order=%60segmentid%60%2C%60roadway_name%60%2C%60from%60%2C%60to%60%2C%60direction%60%2C%60date%60%2C%60veh_class_type%60%2C%60_7_00_8_00am%60%2C%60_8_00_9_00am%60%2C%60_9_00_10_00am%60&%24limit=50000",
+  "sha256": "329810276699715197e31c1c3dc6539ffb3591339280b6d8e0f24e5cf4cebea8",
+  "http": [
+    200,
+    200
+  ],
+  "hashes": [
+    "329810276699715197e31c1c3dc6539ffb3591339280b6d8e0f24e5cf4cebea8",
+    "329810276699715197e31c1c3dc6539ffb3591339280b6d8e0f24e5cf4cebea8"
+  ],
+  "accessed_utc": [
+    "2026-11-28T13:29:25.266681+00:00",
+    "2026-11-28T13:29:30.367023+00:00"
+  ],
+  "rows": 10437,
+  "bytes": 1149532
+}

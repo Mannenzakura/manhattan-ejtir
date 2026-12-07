@@ -1,0 +1,93 @@
+{
+  "required": 3686,
+  "changed": [
+    {
+      "type": "node",
+      "id": 14397852061,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852062,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852063,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852064,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852065,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852066,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852067,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "node",
+      "id": 14397852068,
+      "version": 2,
+      "utc": "2026-11-23T15:37:25Z",
+      "archive_present": false
+    },
+    {
+      "type": "way",
+      "id": 8028082,
+      "version": 60,
+      "utc": "2026-11-20T00:34:10Z",
+      "archive_present": true
+    },
+    {
+      "type": "way",
+      "id": 9702602,
+      "version": 62,
+      "utc": "2026-11-20T00:34:10Z",
+      "archive_present": true
+    },
+    {
+      "type": "way",
+      "id": 49032026,
+      "version": 42,
+      "utc": "2026-11-20T00:34:10Z",
+      "archive_present": true
+    },
+    {
+      "type": "way",
+      "id": 49036344,
+      "version": 49,
+      "utc": "2026-11-20T00:34:10Z",
+      "archive_present": true
+    }
+  ],
+  "dates": [
+    "2026-11-20T00",
+    "2026-11-23T15"
+  ]
+}

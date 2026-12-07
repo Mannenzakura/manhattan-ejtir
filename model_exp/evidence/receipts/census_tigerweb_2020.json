@@ -1,0 +1,18 @@
+{
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/2/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CPOP100%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID%20ASC&f=pjson",
+  "fetched_utc": "2026-11-28T05:51:24Z",
+  "sha256": "fc0ca19393ab35c4a2f3935690c78a6a2cef2db17e8cf9b0732ee9a392c6e747",
+  "bytes": 1977061,
+  "count_query_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/2/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnCountOnly=true&f=json",
+  "expected_rows": 13598,
+  "downloaded_rows": 13598,
+  "status_code": 200,
+  "product": "US Census Bureau Census2020 TIGERweb 2020 Census Blocks POP100",
+  "license": "US government public domain",
+  "bounds": [
+    -74.0427628,
+    40.6766716,
+    -73.899709,
+    40.8875616
+  ]
+}

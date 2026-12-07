@@ -1,0 +1,110 @@
+[
+  {
+    "fips": "36061",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_36061_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "8d18d2586fa154c5fe8a30f8cff2c7bca8bbd6f860e21f2874ffb903232b72cc",
+        "bytes": 37215,
+        "time_utc": "2026-11-28T16:00:22.426660+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "8d18d2586fa154c5fe8a30f8cff2c7bca8bbd6f860e21f2874ffb903232b72cc",
+        "bytes": 37215,
+        "time_utc": "2026-11-28T16:00:23.367279+00:00"
+      }
+    ]
+  },
+  {
+    "fips": "36005",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_36005_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "c87df952d2060836c946793e4e7e4269b1ea5011fb40ddfe37d4ca0da3721ba3",
+        "bytes": 28876,
+        "time_utc": "2026-11-28T16:00:22.454659+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "c87df952d2060836c946793e4e7e4269b1ea5011fb40ddfe37d4ca0da3721ba3",
+        "bytes": 28876,
+        "time_utc": "2026-11-28T16:00:23.507667+00:00"
+      }
+    ]
+  },
+  {
+    "fips": "36047",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_36047_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "94c9743d1b482a62177a3ca81fed404d147f4e2d19da9ed11170fe78117f6a7b",
+        "bytes": 67085,
+        "time_utc": "2026-11-28T16:00:22.397659+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "94c9743d1b482a62177a3ca81fed404d147f4e2d19da9ed11170fe78117f6a7b",
+        "bytes": 67085,
+        "time_utc": "2026-11-28T16:00:23.397107+00:00"
+      }
+    ]
+  },
+  {
+    "fips": "36081",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_36081_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "64b5d7fca0a31a1ea23546cdd3c3b4ca90cd0a7db7224b49ee033343acd7e325",
+        "bytes": 140107,
+        "time_utc": "2026-11-28T16:00:22.790597+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "64b5d7fca0a31a1ea23546cdd3c3b4ca90cd0a7db7224b49ee033343acd7e325",
+        "bytes": 140107,
+        "time_utc": "2026-11-28T16:00:23.866659+00:00"
+      }
+    ]
+  },
+  {
+    "fips": "34017",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_34017_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "85f6131f1a8427b0bf9663dff6eef86a5629df266a46ed5e09ea722d78e0ea4e",
+        "bytes": 143614,
+        "time_utc": "2026-11-28T16:00:22.504660+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "85f6131f1a8427b0bf9663dff6eef86a5629df266a46ed5e09ea722d78e0ea4e",
+        "bytes": 143614,
+        "time_utc": "2026-11-28T16:00:23.721240+00:00"
+      }
+    ]
+  },
+  {
+    "fips": "34003",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_34003_areawater.zip",
+    "pulls": [
+      {
+        "status": 200,
+        "sha256": "ed6579d80e7d659f384dd06c18597654e9b919ca0841ff443ea8f8d5dbecc9f8",
+        "bytes": 412564,
+        "time_utc": "2026-11-28T16:00:22.965937+00:00"
+      },
+      {
+        "status": 200,
+        "sha256": "ed6579d80e7d659f384dd06c18597654e9b919ca0841ff443ea8f8d5dbecc9f8",
+        "bytes": 412564,
+        "time_utc": "2026-11-28T16:00:24.345416+00:00"
+      }
+    ]
+  }
+]

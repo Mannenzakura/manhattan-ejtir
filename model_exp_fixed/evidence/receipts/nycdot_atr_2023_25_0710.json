@@ -1,0 +1,19 @@
+{
+  "layer": "nycdot_atr_2023_25_0710",
+  "url": "https://data.cityofnewyork.us/resource/7ym2-wayt.csv?%24where=boro%3D%27Manhattan%27+AND+yr+between+2023+and+2025+AND+hh+between+7+and+9&%24order=yr%2Cm%2Cd%2Csegmentid%2Cdirection%2Crequestid%2Chh%2Cmm%2Cvol%2Cwktgeom%2Cstreet%2Cfromst%2Ctost&%24limit=50000",
+  "sha256": "c522c98480248b3704e508bfa9b0b99a7932f617bbcde8baf6668ac621bf650c",
+  "http": [
+    200,
+    200
+  ],
+  "hashes": [
+    "c522c98480248b3704e508bfa9b0b99a7932f617bbcde8baf6668ac621bf650c",
+    "c522c98480248b3704e508bfa9b0b99a7932f617bbcde8baf6668ac621bf650c"
+  ],
+  "accessed_utc": [
+    "2026-11-28T13:26:02.966387+00:00",
+    "2026-11-28T13:26:06.289747+00:00"
+  ],
+  "rows": 7030,
+  "bytes": 1181785
+}

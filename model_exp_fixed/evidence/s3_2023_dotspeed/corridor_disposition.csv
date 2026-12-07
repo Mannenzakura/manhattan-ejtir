@@ -1,0 +1,181 @@
+sid,name,status
+203055,57th St - westbound - QBB UL Entrance to 2 Ave,"accepted (1 links, 100.0% proj_cov)"
+55203,57th St - eastbound - 2 Ave to QBB UL Entrance,"accepted (1 links, 100.0% proj_cov)"
+58054,57th Street - Eastbound - 9th Ave to 8th Ave,"accepted (1 links, 100.0% proj_cov)"
+52054,57th Street - Westbound - Broadway to 8th Ave,"accepted (1 links, 78.1% proj_cov)"
+56052,57th Street - Westbound - 7th Ave to Broadway,"accepted (1 links, 95.3% proj_cov)"
+52056,57th Street - Eastbound - Broadway to 7th Ave,"accepted (1 links, 99.0% proj_cov)"
+12015,49th Street - Westbound - Madison Ave to 5th Ave,"accepted (1 links, 99.5% proj_cov)"
+54058,57th Street - Westbound - 8th Ave to 9th Ave,"accepted (1 links, 99.5% proj_cov)"
+13016,57th Street - Eastbound - 5th Ave to Madison Ave,"accepted (1 links, 99.6% proj_cov)"
+58077,57th Street - Westbound - 9th Ave (Columbus Ave) to 10th Ave (Amsterdam Ave),"accepted (1 links, 99.6% proj_cov)"
+16013,57th Street - Westbound - Madison Ave to 5th Ave,"accepted (1 links, 99.7% proj_cov)"
+39085,49th Street - Westbound - 9th Ave to 10th Ave,"accepted (1 links, 99.8% proj_cov)"
+77058,57th Street - Eastbound - 10th Ave (Amsterdam Ave) to 9th Ave (Columbus Ave),"accepted (1 links, 99.9% proj_cov)"
+55046,2nd Avenue  - Southbound - 57th St to 49th St,"accepted (10 links, 99.8% proj_cov)"
+188189,5th Avenue  - Southbound - 96 St to 86 St,"accepted (12 links, 99.9% proj_cov)"
+40041,1st Avenue - Northbound - 49th St to 57th St,"accepted (12 links, 99.9% proj_cov)"
+193055,2nd Avenue - Southbound - 72nd St to 57th St,"accepted (15 links, 100.0% proj_cov)"
+54052,57th Street - Eastbound - 8th Ave to Broadway,"accepted (2 links, 96.3% proj_cov)"
+40046,49th Street - Westbound - 1st Ave to 2nd Ave,"accepted (2 links, 98.3% proj_cov)"
+81077,57th Street - Eastbound - 11th Ave to 10th Ave (Amsterdam Ave),"accepted (3 links, 99.7% proj_cov)"
+77081,57th Street - Westbound - 10th Ave (Amsterdam Ave) to 11th Ave,"accepted (3 links, 99.8% proj_cov)"
+85116,49th Street - Westbound - 10th Ave to 11th Ave,"accepted (4 links, 99.3% proj_cov)"
+12013,Madison Avenue - Northbound - 49th St to 57th St,"accepted (7 links, 100.0% proj_cov)"
+16015,5th Avenue - Southbound - 57th St to 49th St,"accepted (8 links, 100.0% proj_cov)"
+56037,7th Avenue - Southbound - 57th St to 49th St,"accepted (8 links, 100.0% proj_cov)"
+192193,2nd Avenue - Southbound - 86th St to 72nd St,"accepted (8 links, 99.7% proj_cov)"
+85077,10th Avenue - Northbound - 49th St to 57th St,"accepted (8 links, 99.8% proj_cov)"
+81116,11th Avenue - Southbound - 57th St to 49th St,"accepted (8 links, 99.9% proj_cov)"
+58039,9th Avenue - Southbound - 57th St to 49th St,"accepted (9 links, 99.8% proj_cov)"
+38054,8th Avenue - Northbound - 49th St to 57th St,"accepted (9 links, 99.9% proj_cov)"
+43058,9th Avenue - Southbound - 72nd St to 57th St,excluded_below_50pct_coverage (13.8%)
+107075,14th Street – westbound – 7th Ave to 11 Ave/Rt 9A,excluded_insufficient_qualifying_days
+171031,Henry Hudson Pkwy - Southbound - 79th St to 57th St,excluded_insufficient_qualifying_days
+172171,Henry Hudson Pkwy - Southbound - 99th St to 79th St,excluded_insufficient_qualifying_days
+172173,Henry Hudson Pkwy - Northbound - 99th St to 125th St,excluded_insufficient_qualifying_days
+173172,Henry Hudson Pkwy - Southbound - 125th St to 99th St,excluded_insufficient_qualifying_days
+173174,Henry Hudson Pkwy - Northbound - 125th St to GWB,excluded_insufficient_qualifying_days
+174173,Henry Hudson Pkwy - Southbound - GWB to 125th St,excluded_insufficient_qualifying_days
+203041,57th St - eastbound - QBB UL Entrance to 1 Ave,excluded_insufficient_qualifying_days
+30171,Henry Hudson Pkwy - Northbound - 57th St to 79th St,excluded_insufficient_qualifying_days
+41203,57th St - westbound - 1 Ave to QBB UL Entrance,excluded_insufficient_qualifying_days
+75107,14th Street – eastbound – 11 Ave/Rt 9A to 7th Ave,excluded_insufficient_qualifying_days
+199200,Battery Park Underpass - West St (Southbound) to FDR Dr (Northbound),excluded_no_matched_b2_links
+200199,Battery Park Underpass - FDR Dr (Southbound) to West St (Northbound),excluded_no_matched_b2_links
+37038,49th Street - Westbound - 7th Ave to 8th Ave,excluded_no_matched_b2_links
+38039,49th Street - Westbound - 8th Ave to 9th Ave,excluded_no_matched_b2_links
+1004,42nd Street - Eastbound - Lexington Ave to 3rd Ave,excluded_training_sid
+105045,23rd Street - Eastbound - 2nd Ave to 1st Ave,excluded_training_sid
+106050,23rd Street - Westbound - 7th Ave to 8th Ave,excluded_training_sid
+118008,34th Street - Eastbound - 5th Ave to Madison Ave,excluded_training_sid
+14011,42nd Street - Eastbound - 5th Ave to Madison Ave,excluded_training_sid
+14017,42nd Street - Westbound - 5th Ave to 6th Ave,excluded_training_sid
+17018,6th Avenue - Northbound - 42nd St to 49th St,excluded_training_sid
+18019,6th Avenue - Northbound - 49th St to 57th St,excluded_training_sid
+20004,3rd Avenue - Northbound - 34th St to 42nd St,excluded_training_sid
+2001,Lexington Avenue - Southbound - 49th St to 42nd St,excluded_training_sid
+21003,Lexington Avenue - Southbound - 72nd St to 57th St,excluded_training_sid
+23017,6th Avenue - Northbound - 34th St to 42nd St,excluded_training_sid
+3002,Lexington Avenue - Southbound - 57th St to 49th St,excluded_training_sid
+4005,3rd Avenue - Northbound - 42nd St to 49th St,excluded_training_sid
+47023,6th Avenue - Northbound - 23rd St to 34th ST,excluded_training_sid
+49053,42nd Street - Eastbound - 9th Ave to 8th Ave,excluded_training_sid
+50106,23rd Street - Eastbound - 8th Ave to 7th Ave,excluded_training_sid
+53049,42nd Street - Westbound - 8th Ave to 9th Ave,excluded_training_sid
+57061,34th Street - Westbound - 8th Ave to 9th Ave,excluded_training_sid
+8118,34th Street - Westbound - Madison Ave to 5th Ave,excluded_training_sid
+1011,42nd Street - Westbound - Lexington Ave to Madison Ave,excluded_training_street_name
+102103,34th Street - Westbound - 1st Ave to 2nd Ave,excluded_training_street_name
+103020,34th Street - Westbound - 2nd Ave to 3rd Ave,excluded_training_street_name
+103102,34th Street - Eastbound - 2nd Ave to 1st Ave,excluded_training_street_name
+104079,23rd Street - Eastbound - 11th Ave to 10th Ave,excluded_training_street_name
+105044,23rd Street - Westbound - 2nd Ave to 3rd Ave,excluded_training_street_name
+106047,23rd Street - Eastbound - 7th Ave to 6th Ave,excluded_training_street_name
+108078,34th Street - Eastbound - 11th Ave to 10th Ave,excluded_training_street_name
+109049,42nd Street - Eastbound - 10th Ave to 9th Ave,excluded_training_street_name
+109080,42nd Street - Westbound - 10th Ave to 11th Ave,excluded_training_street_name
+11001,42nd Street - Eastbound - Madison Ave to Lexington Ave,excluded_training_street_name
+11014,42nd Street - Westbound - Madison Ave to 5th Ave,excluded_training_street_name
+118023,34th Street - Westbound - 5th Ave to 6th Ave,excluded_training_street_name
+17014,42nd Street - Eastbound - 6th Ave to 5th Ave,excluded_training_street_name
+17059,42nd Street - Westbound - 6th Ave to 7th Ave,excluded_training_street_name
+190191,Lexington Ave - Southbound - 96 St to 86 St,excluded_training_street_name
+191021,Lexington Ave - Southbound - 86 St to 72 St,excluded_training_street_name
+20008,34th Street - Westbound - 3rd Ave to Madison Ave,excluded_training_street_name
+20103,34th Street - Eastbound - 3rd Ave to 2nd Ave,excluded_training_street_name
+204044,23rd Street - eastbound - madison ave to 3 ave,excluded_training_street_name
+204047,23rd Street - westbound - madison ave to 6 ave,excluded_training_street_name
+23060,34th Street - Westbound - 6th Ave to 7th Ave,excluded_training_street_name
+23118,34th Street - Eastbound - 6th Ave to 5th Ave,excluded_training_street_name
+4001,42nd Street - Westbound - 3rd Ave to Lexington Ave,excluded_training_street_name
+4042,42nd Street - Eastbound - 3rd Ave to 2nd Ave,excluded_training_street_name
+42004,42nd Street - Westbound - 2nd Ave to 3rd Ave,excluded_training_street_name
+42048,42nd Street - Eastbound - 2nd Ave to 1st Ave,excluded_training_street_name
+44020,3rd Avenue - Northbound - 23rd St to 34th St,excluded_training_street_name
+44105,23rd Street - Eastbound - 3rd Ave to 2nd Ave,excluded_training_street_name
+45105,23rd Street - Westbound - 1st Ave to 2nd Ave,excluded_training_street_name
+47106,23rd Street - Westbound - 6th Ave to 7th Ave,excluded_training_street_name
+47204,23rd Street - eastbound - 6 ave to madison ave,excluded_training_street_name
+48042,42nd Street - Westbound - 1st Ave to 2nd Ave,excluded_training_street_name
+49109,42nd Street - Westbound - 9th Ave to 10th Ave,excluded_training_street_name
+5006,3rd Avenue - Northbound - 49th St to 57th St,excluded_training_street_name
+50082,23rd Street - Westbound - 8th Ave to 9th Ave,excluded_training_street_name
+53059,42nd Street - Eastbound - 8th Ave to 7th Ave,excluded_training_street_name
+57060,34th Street - Eastbound - 8th Ave to 7th Ave,excluded_training_street_name
+59017,42nd Street - Eastbound - 7th Ave to 6th Ave,excluded_training_street_name
+59053,42nd Street - Westbound - 7th Ave to 8th Ave,excluded_training_street_name
+60023,34th Street - Eastbound - 7th Ave to 6th Ave,excluded_training_street_name
+60057,34th Street - Westbound - 7th Ave to 8th Ave,excluded_training_street_name
+61057,34th Street - Eastbound - 9th Ave to 8th Ave,excluded_training_street_name
+61078,34th Street - Westbound - 9th Ave to 10th Ave,excluded_training_street_name
+78061,34th Street - Eastbound - 10th Ave to 9th Ave,excluded_training_street_name
+78108,34th Street - Westbound - 10th Ave to 11th Ave,excluded_training_street_name
+79082,23rd Street - Eastbound - 10th Ave to 9th Ave,excluded_training_street_name
+79104,23rd Street - Westbound - 10th Ave to 11th Ave,excluded_training_street_name
+80109,42nd Street - Eastbound - 11th Ave to 10th Ave,excluded_training_street_name
+8020,34th Street - Eastbound - Madison Ave to 3rd Ave,excluded_training_street_name
+82050,23rd Street - Eastbound - 9th Ave to 8th Ave,excluded_training_street_name
+82079,23rd Street - Westbound - 9th Ave to 10th Ave,excluded_training_street_name
+103105,2nd Avenue - Southbound - 34th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+106107,7th Avenue - Southbound - 23rd St to 14th St,excluded_whole_corridor_intersects_50m_training_buffer
+107083,14th Street – eastbound – 7th Avenue to Union Sqr. East / Broadway,excluded_whole_corridor_intersects_50m_training_buffer
+108104,11th Avenue - Southbound - 34th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+109085,10th Avenue - Northbound - 42nd St to 49th St,excluded_whole_corridor_intersects_50m_training_buffer
+11012,Madison Avenue - Northbound - 42nd St to 49th St,excluded_whole_corridor_intersects_50m_training_buffer
+116080,11th Avenue - Southbound - 49th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+119061,9th Avenue - Southbound - 37th St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+13003,57th Street - Eastbound - Madison Ave to Lexington Ave,excluded_whole_corridor_intersects_50m_training_buffer
+14118,5th Avenue - Southbound - 42nd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+15014,5th Avenue - Southbound - 49th St to 42th St,excluded_whole_corridor_intersects_50m_training_buffer
+15018,49th Street - Westbound - 5th Ave to 6th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+16019,57th Street - Westbound - 5th Ave to 6th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+171172,Henry Hudson Pkwy - Northbound - 79th St to 99th St,excluded_whole_corridor_intersects_50m_training_buffer
+18037,49th Street - Westbound - 6th Ave to 7th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+189022,5th Avenue - Southbound - 86 St to 72 St,excluded_whole_corridor_intersects_50m_training_buffer
+19016,57th Street - Eastbound - 6th Ave to 5th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+19056,57th Street - Westbound - 6th Ave to 7th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+193021,72nd Streeet - Westbound - 2nd Ave to Lexington Ave,excluded_whole_corridor_intersects_50m_training_buffer
+194196,Williamsburg Bridge - Eastbound - Manhattan @ Delancey to Brooklyn @ Bedford Ave,excluded_whole_corridor_intersects_50m_training_buffer
+197195,Williamsburg Bridge - Westbound - Brooklyn @ Bedford Ave to Manhattan @ Delancey,excluded_whole_corridor_intersects_50m_training_buffer
+2012,49th Street - Westbound - Lexington Ave to Madison Ave,excluded_whole_corridor_intersects_50m_training_buffer
+204008,Madison Avenue - northbound - 23 st to 34 st,excluded_whole_corridor_intersects_50m_training_buffer
+21022,72nd Street - Westbound - Lexington Ave to 5th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+21193,72nd Street - Eastbound - Lexington Ave to 2nd Ave,excluded_whole_corridor_intersects_50m_training_buffer
+22016,5th Avenue - Southbound - 72nd St to 57th St,excluded_whole_corridor_intersects_50m_training_buffer
+22021,72nd Street - Eastbound - 5th Ave to Lexington Ave,excluded_whole_corridor_intersects_50m_training_buffer
+3006,57th Street - Eastbound - Lexington Ave to 3rd Ave,excluded_whole_corridor_intersects_50m_training_buffer
+3013,57th Street - Westbound - Lexington Ave to Madison Ave,excluded_whole_corridor_intersects_50m_training_buffer
+37059,7th Avenue - Southbound - 49th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+39049,9th Avenue - Southbound - 49th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+42103,2nd Avenue -  Southbound - 42nd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+43051,72nd Street - Westbound - Columbus Ave (9th Ave) to Broadway,excluded_whole_corridor_intersects_50m_training_buffer
+44204,23rd Street- westbound - 3 ave to madison ave,excluded_whole_corridor_intersects_50m_training_buffer
+45102,1st Avenue - Northbound - 23rd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+46005,49th Street - Westbound - 2nd Ave to 3rd Ave,excluded_whole_corridor_intersects_50m_training_buffer
+46042,2nd Avenue - Southbound - 49th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+48040,1st Avenue - Northbound - 42nd St to 49th St,excluded_whole_corridor_intersects_50m_training_buffer
+49119,9th Avenue - Southbound - 42nd St to 37th St,excluded_whole_corridor_intersects_50m_training_buffer
+5002,49th Street - Westbound - 3rd Ave to Lexington Ave,excluded_whole_corridor_intersects_50m_training_buffer
+50057,8th Avenue - Northbound - 23rd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+51043,72nd Street - Eastbound - Broadway to Columbus Ave (9th Ave),excluded_whole_corridor_intersects_50m_training_buffer
+51052,Broadway - Southbound - 72nd St to 57th St,excluded_whole_corridor_intersects_50m_training_buffer
+53038,8th Avenue - Northbound - 42nd St to 49th St,excluded_whole_corridor_intersects_50m_training_buffer
+55006,57th Street - Westbound - 2nd Ave to 3rd Ave,excluded_whole_corridor_intersects_50m_training_buffer
+56019,57th Street - Eastbound - 7th Ave to 6th Ave,excluded_whole_corridor_intersects_50m_training_buffer
+57053,8th Avenue - Northbound - 34th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+59060,7th Avenue - Southbound - 42nd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+6003,57th Street - Westbound - 3rd Ave to Lexington Ave,excluded_whole_corridor_intersects_50m_training_buffer
+60106,7th Avenue - Southbound - 34th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+6055,57th Street - Eastbound - 3rd Ave to 2nd Ave,excluded_whole_corridor_intersects_50m_training_buffer
+61082,9th Avenue - Southbound - 34th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+75079,10th Avenue - Northbound - 14th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+76045,1st Avenue - Northbound - 14th St to 23rd St,excluded_whole_corridor_intersects_50m_training_buffer
+76083,14th Street – westbound – 1st Avenue to Union Sqr. East / Broadway,excluded_whole_corridor_intersects_50m_training_buffer
+78109,10th Avenue - Northbound - 34th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+79078,10th Avenue - Northbound - 23rd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+80108,11th Avenue - Southbound - 42nd St to 34th St,excluded_whole_corridor_intersects_50m_training_buffer
+8011,Madison Avenue - Northbound - 34th St to 42nd St,excluded_whole_corridor_intersects_50m_training_buffer
+82110,9th Avenue - Southbound - 23rd St to 14th St,excluded_whole_corridor_intersects_50m_training_buffer
+83076,14th Street – eastbound – Union Sqr. East / Broadway to 1st Avenue,excluded_whole_corridor_intersects_50m_training_buffer
+83107,14th Street – westbound – Union Sqr. East / Broadway to 7th Avenue,excluded_whole_corridor_intersects_50m_training_buffer

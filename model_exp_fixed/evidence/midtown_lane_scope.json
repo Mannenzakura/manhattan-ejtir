@@ -1,0 +1,111 @@
+{
+  "original_midtown": {
+    "links": 53,
+    "exact": 33,
+    "model_minus_osm": {
+      "-2": 3,
+      "-1": 8,
+      "0": 33,
+      "1": 9
+    },
+    "unique_osm_way_versions": 50
+  },
+  "larger_midtown": {
+    "links": 166,
+    "exact": 85,
+    "model_minus_osm": {
+      "-2": 18,
+      "-1": 52,
+      "0": 85,
+      "1": 11
+    },
+    "unique_osm_way_versions": 153
+  },
+  "new_links": {
+    "links": 113,
+    "exact": 52,
+    "model_minus_osm": {
+      "-2": 15,
+      "-1": 44,
+      "0": 52,
+      "1": 2
+    },
+    "unique_osm_way_versions": 105
+  },
+  "old_entities_absent": [],
+  "old_entities_changed_observed_value": [],
+  "lane_construction_source_count": {
+    "LION": 166
+  },
+  "source_url": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+  "source_sha256": "08e1f52bbb7c2c349bbfc8c5afad0e45092139be71ba6103473ce30d7127582c",
+  "crop_sha256": "ccf6bbdc0219322ca6cf075b0baabbd237ddc853fb1e830e5d74c4f409c80c92",
+  "bbox_lonlat": [
+    -73.994,
+    40.743,
+    -73.9757,
+    40.7592
+  ],
+  "sample_design": "Smallest rectangle containing both the original Midtown comparison area and the independently requested, southwest-shifted rectangle. All eligible links retained. Five retained spatial samples, <=10 m offset, <=20 degree match, one-way same-name ordinary roads with explicit mapped lanes and no listed municipal source.",
+  "scope": "2026 OSM transfer check of a 2024 Q4 NYC street inventory. OSM total motor lanes may include turn lanes; LION inventories travel lanes. These classifications can differ; OSM ways may share upstream imagery or unknown agency ancestry. Distinct way versions are not independent field surveys. No lane agreement threshold was used for inclusion.",
+  "tag_context": {
+    "bus_tag_absent": {
+      "links": 138,
+      "exact": 77,
+      "model_minus_osm": {
+        "-2": 18,
+        "-1": 32,
+        "0": 77,
+        "1": 11
+      },
+      "unique_osm_way_versions": 129
+    },
+    "bus_tag_present": {
+      "links": 28,
+      "exact": 8,
+      "model_minus_osm": {
+        "-1": 20,
+        "0": 8
+      },
+      "unique_osm_way_versions": 24
+    },
+    "incomplete_explicit_lane_source": {
+      "links": 166,
+      "exact": 85,
+      "model_minus_osm": {
+        "-2": 18,
+        "-1": 52,
+        "0": 85,
+        "1": 11
+      },
+      "unique_osm_way_versions": 153
+    },
+    "turn_tag_absent": {
+      "links": 144,
+      "exact": 79,
+      "model_minus_osm": {
+        "-2": 13,
+        "-1": 43,
+        "0": 79,
+        "1": 9
+      },
+      "unique_osm_way_versions": 120
+    },
+    "turn_tag_present": {
+      "links": 22,
+      "exact": 6,
+      "model_minus_osm": {
+        "-2": 5,
+        "-1": 9,
+        "0": 6,
+        "1": 2
+      },
+      "unique_osm_way_versions": 34
+    }
+  },
+  "tag_context_limits": "Tags may be incomplete. A missing turn or bus tag does not establish absence of that facility. These grouped agreements are descriptive, and overlap across dimensions.",
+  "definition_sources": [
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/lion_metadata.pdf",
+    "https://wiki.openstreetmap.org/wiki/Key%3Alanes"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24where=upper%28borough%29%3D%27MANHATTAN%27%20AND%20link_id%20in%20%28%274616328%27%2C%274616329%27%2C%274616332%27%2C%274616333%27%29%20AND%20data_as_of%20%3E%3D%20%272024-10-09T02%3A00%3A00.000%27%20AND%20data_as_of%20%3C%20%272024-10-09T05%3A00%3A00.000%27&%24order=data_as_of%2Clink_id%2Cid&%24limit=50000",
+  "rowcount_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24where=upper%28borough%29%3D%27MANHATTAN%27%20AND%20link_id%20in%20%28%274616328%27%2C%274616329%27%2C%274616332%27%2C%274616333%27%29%20AND%20data_as_of%20%3E%3D%20%272024-10-09T02%3A00%3A00.000%27%20AND%20data_as_of%20%3C%20%272024-10-09T05%3A00%3A00.000%27&%24select=count%28%2A%29%20as%20n",
+  "source_id": "i4gi-tjb9",
+  "fetched_utc": "2026-11-28T06:24:24.1505545Z",
+  "sha256": "f3f3d596078043ac118b383c0eb50c1a4cedbc2c4c65298d30d4c69e61ce8956",
+  "bytes": 84972,
+  "raw_rows": 144,
+  "local_date": "2024-10-09",
+  "window": "night",
+  "timezone": "America/New_York",
+  "http_status": 200
+}

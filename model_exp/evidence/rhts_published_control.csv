@@ -1,0 +1,7 @@
+scope,item,published_percent,diary_percent,published_figure
+"Region, 28 counties",Auto,66.8,66.80511720697702,"Fig 1-4, p. 7"
+"Region, 28 counties",Rail / ferry,7.4,7.43202080179797,"Fig 1-4, p. 7"
+"Region, 28 counties",Bus,6.8,6.797627243403458,"Fig 1-4, p. 7"
+"Region, 28 counties",Shared ride / taxi,1.0,0.9933412184550131,"Fig 1-4, p. 7"
+"Region, 28 counties",Walk / nonmotorized,17.8,17.782902890869202,"Fig 1-4, p. 7"
+New York County inbound from another known county,Rail / ferry,66,65.95006164378412,"Fig 1-6, p. 9"

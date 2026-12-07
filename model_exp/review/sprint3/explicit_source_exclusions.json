@@ -1,0 +1,64 @@
+[
+  {
+    "excluded": "",
+    "kit_process_returncode": 0,
+    "stage1": 53.27,
+    "failed": [],
+    "warned": [],
+    "V": 8.98,
+    "gate_summary": "8 of 8 passed"
+  },
+  {
+    "excluded": "lodes_od_aux",
+    "kit_process_returncode": 1,
+    "stage1": 52.48,
+    "failed": [
+      "G7"
+    ],
+    "warned": [],
+    "V": 8.98,
+    "gate_summary": "7 of 8 passed (failed: G7)"
+  },
+  {
+    "excluded": "nymtc_njtpa_1997_98_rthis",
+    "kit_process_returncode": 1,
+    "stage1": 50.51,
+    "failed": [
+      "G7"
+    ],
+    "warned": [],
+    "V": 3.79,
+    "gate_summary": "7 of 8 passed (failed: G7)"
+  },
+  {
+    "excluded": "nysdot_lhi",
+    "kit_process_returncode": 1,
+    "stage1": 51.98,
+    "failed": [
+      "G7"
+    ],
+    "warned": [],
+    "V": 8.98,
+    "gate_summary": "7 of 8 passed (failed: G7)"
+  },
+  {
+    "excluded": "osm_overpass_lanes_20250101",
+    "kit_process_returncode": 0,
+    "stage1": 52.18,
+    "failed": [],
+    "warned": [],
+    "V": 7.87,
+    "gate_summary": "8 of 8 passed"
+  },
+  {
+    "excluded": "trmg2_capacity",
+    "kit_process_returncode": 1,
+    "stage1": 51.98,
+    "failed": [
+      "G7"
+    ],
+    "warned": [],
+    "V": 8.98,
+    "gate_summary": "7 of 8 passed (failed: G7)"
+  }
+]

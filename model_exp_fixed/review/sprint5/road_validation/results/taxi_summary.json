@@ -1,0 +1,15 @@
+{
+  "nights": 12,
+  "rows": 7649,
+  "raw_bytes": 1100038,
+  "distinct_trips": 7606,
+  "positive_duration_5_to_300_s": 7309,
+  "both_ends_same_geometry": 45,
+  "directed_at_least_80pct": 4,
+  "qualifying_unique_matches": 2,
+  "distinct_directed_links": 2,
+  "eligible_model_directions_length_and_training": 5761,
+  "max_trips_link_night": 1,
+  "eligible_directions_3trips_per_night_3nights": 0,
+  "all_double_sha256_http200": true
+}

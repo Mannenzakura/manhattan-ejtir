@@ -1,0 +1,22 @@
+{
+  "source": "nysdot_region11_2019_hourly",
+  "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/highway-data-services/hdsb/repository/SC_Volume_AVGWD_R11_2019.zip",
+  "receipts": [
+    {
+      "utc": "2026-11-28T16:29:38.329406+00:00",
+      "status": 200,
+      "returncode": 0,
+      "bytes": 279536,
+      "sha256": "06b02230aa6c4ad932905e216cdca804cb95370c6e4d19a9de94d2a32368d21c",
+      "equals_original": true
+    },
+    {
+      "utc": "2026-11-28T16:29:38.329906+00:00",
+      "status": 200,
+      "returncode": 0,
+      "bytes": 279536,
+      "sha256": "06b02230aa6c4ad932905e216cdca804cb95370c6e4d19a9de94d2a32368d21c",
+      "equals_original": true
+    }
+  ]
+}

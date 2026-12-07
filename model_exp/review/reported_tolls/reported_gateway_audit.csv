@@ -1,0 +1,79 @@
+crossing,direction,period,corrected,diary_rows,expanded_persons,households
+George Washington Bridge,inbound,AM,False,22,8970.2740794485,17
+George Washington Bridge,inbound,AM,True,7,991.2374449156725,5
+George Washington Bridge,inbound,MD,False,10,3126.019385475515,10
+George Washington Bridge,inbound,MD,True,9,3342.5969293625994,8
+George Washington Bridge,inbound,NT,False,15,5462.309970806581,13
+George Washington Bridge,inbound,NT,True,2,144.2020087373809,2
+George Washington Bridge,inbound,PM,False,5,1517.4245098535284,5
+George Washington Bridge,inbound,PM,True,9,3569.002232288571,8
+George Washington Bridge,outbound,AM,False,2,524.0359695056629,2
+George Washington Bridge,outbound,AM,True,1,1016.75023290999,1
+George Washington Bridge,outbound,MD,False,2,720.1437397607751,2
+George Washington Bridge,outbound,NT,False,6,1454.8331278332269,6
+George Washington Bridge,outbound,NT,True,3,171.99807891537012,1
+George Washington Bridge,outbound,PM,False,2,1665.1237789098982,2
+George Washington Bridge,outbound,PM,True,4,480.7540909109318,4
+Henry Hudson Bridge,inbound,AM,False,5,1087.3913135702771,5
+Henry Hudson Bridge,inbound,AM,True,4,856.483612864554,4
+Henry Hudson Bridge,inbound,MD,False,5,4444.560167331584,4
+Henry Hudson Bridge,inbound,NT,False,4,1183.8369828093364,3
+Henry Hudson Bridge,inbound,NT,True,3,234.42519050894697,2
+Henry Hudson Bridge,inbound,PM,False,4,177.49774985080808,4
+Henry Hudson Bridge,inbound,PM,True,6,2802.1457118047083,6
+Henry Hudson Bridge,outbound,AM,False,1,37.6409482099392,1
+Henry Hudson Bridge,outbound,AM,True,5,2176.642859184267,5
+Henry Hudson Bridge,outbound,MD,False,3,1296.4588169992448,3
+Henry Hudson Bridge,outbound,MD,True,1,367.282254698572,1
+Henry Hudson Bridge,outbound,NT,False,9,8023.244176227831,6
+Henry Hudson Bridge,outbound,NT,True,1,507.128431638727,1
+Henry Hudson Bridge,outbound,PM,False,5,1739.1592734409828,4
+Henry Hudson Bridge,outbound,PM,True,5,672.2393362132025,4
+Holland Tunnel,inbound,AM,False,9,1256.0447638755268,9
+Holland Tunnel,inbound,AM,True,3,1682.149102856962,3
+Holland Tunnel,inbound,MD,False,11,2516.6208023153167,10
+Holland Tunnel,inbound,MD,True,3,1670.9444969969659,3
+Holland Tunnel,inbound,NT,False,8,2596.0501776290293,8
+Holland Tunnel,inbound,PM,False,5,2680.2810671996476,5
+Holland Tunnel,outbound,AM,True,1,159.437339937624,1
+Holland Tunnel,outbound,NT,False,3,137.5224872200358,3
+Holland Tunnel,outbound,PM,False,3,640.51535771177,3
+Holland Tunnel,outbound,PM,True,1,1532.4551152079,1
+Hugh L. Carey Tunnel,inbound,AM,False,5,925.0939468801837,4
+Hugh L. Carey Tunnel,inbound,AM,True,5,687.9892039288403,3
+Hugh L. Carey Tunnel,inbound,MD,False,2,1606.4220521566954,2
+Hugh L. Carey Tunnel,inbound,MD,True,1,87.6975761167585,1
+Hugh L. Carey Tunnel,inbound,NT,False,1,37.599573712976,1
+Hugh L. Carey Tunnel,inbound,NT,True,2,427.770209354353,2
+Hugh L. Carey Tunnel,inbound,PM,True,2,971.1063778065401,2
+Hugh L. Carey Tunnel,outbound,MD,True,1,785.576300241502,1
+Hugh L. Carey Tunnel,outbound,NT,True,2,422.805490933884,2
+Hugh L. Carey Tunnel,outbound,PM,False,5,1059.859426059227,4
+Hugh L. Carey Tunnel,outbound,PM,True,5,393.78722376417625,3
+Lincoln Tunnel,inbound,AM,False,13,1122.0624666185568,9
+Lincoln Tunnel,inbound,AM,True,5,2145.612473674188,4
+Lincoln Tunnel,inbound,MD,False,13,2404.323086302377,10
+Lincoln Tunnel,inbound,MD,True,2,177.0162457994979,2
+Lincoln Tunnel,inbound,NT,False,10,2484.6415804969697,10
+Lincoln Tunnel,inbound,NT,True,2,1347.610065635593,2
+Lincoln Tunnel,inbound,PM,False,4,1080.2748286900182,4
+Lincoln Tunnel,inbound,PM,True,1,583.958614101898,1
+Lincoln Tunnel,outbound,MD,False,4,843.8195564260993,3
+Lincoln Tunnel,outbound,NT,False,4,207.51537585458823,3
+Lincoln Tunnel,outbound,NT,True,1,583.958614101898,1
+Lincoln Tunnel,outbound,PM,False,2,393.29370495063523,2
+Queens-Midtown Tunnel,inbound,AM,False,7,6097.359550133034,5
+Queens-Midtown Tunnel,inbound,AM,True,5,2495.053395441456,5
+Queens-Midtown Tunnel,inbound,MD,False,5,1120.9343439359502,4
+Queens-Midtown Tunnel,inbound,NT,False,3,953.267161627486,3
+Queens-Midtown Tunnel,inbound,NT,True,4,5658.607849983267,4
+Queens-Midtown Tunnel,inbound,PM,False,2,3791.549247836915,2
+Queens-Midtown Tunnel,inbound,PM,True,2,239.26801151776078,2
+Queens-Midtown Tunnel,outbound,AM,False,2,1623.3578030602341,2
+Queens-Midtown Tunnel,outbound,AM,True,2,2303.714295979136,2
+Queens-Midtown Tunnel,outbound,MD,False,2,1378.624039630548,2
+Queens-Midtown Tunnel,outbound,MD,True,1,72.537759743746,1
+Queens-Midtown Tunnel,outbound,NT,False,4,1220.0195045644502,4
+Queens-Midtown Tunnel,outbound,NT,True,5,3471.4959739609294,4
+Queens-Midtown Tunnel,outbound,PM,False,5,1999.342479922828,4
+Queens-Midtown Tunnel,outbound,PM,True,3,2013.578846704383,3

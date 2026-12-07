@@ -1,0 +1,10 @@
+{
+  "source": "rhts_gazetteer_us",
+  "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/Gaz_tracts_national.zip",
+  "checksum": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b",
+  "bytes": 2475122,
+  "fetched_utc": "2026-11-28T16:34:05.335727+00:00",
+  "http_status": 200,
+  "status": 200,
+  "detail": "Full publisher fetch observed in review/source_refetch.csv; native reference is recorded."
+}

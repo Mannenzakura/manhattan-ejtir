@@ -1,0 +1,98 @@
+{
+  "rows_raw_mapped": 17499,
+  "model_purpose_by_zone_checks": 360,
+  "raw_to_unbalanced_max_absolute_error": 4.94765117764473e-10,
+  "activities_to_model_max_absolute_error": 4.656612873077393e-10,
+  "full_model_attractions": 9917123.17723772,
+  "core_attractions_by_disjoint_activity": {
+    "dining": 703431.8496166012,
+    "home_school": 384748.2681384168,
+    "home_work": 2212735.6909831148,
+    "remaining": 5135876.75521702
+  },
+  "core_attractions_all": 8436792.563955152,
+  "core_dining_pa_rows": 1225,
+  "distinct_dining_households": 697,
+  "core_dining_direct_arrival_rows": 908,
+  "core_dining_return_home_rows": 317,
+  "core_dining_PA_by_purpose_rows": {
+    "nonhome": 677,
+    "home_other": 548
+  },
+  "core_dining_weight": 703431.8496166012,
+  "core_dining_fraction_of_model_attractions": 0.08337669135328767,
+  "core_permits": 6001,
+  "sensitivity": {
+    "pa_weighted": {
+      "positive_cells": 45,
+      "zones": 47,
+      "rank_rho": 0.8216567962113654,
+      "total_variation": 0.22479877874686105
+    },
+    "pa_records": {
+      "positive_cells": 45,
+      "zones": 47,
+      "rank_rho": 0.8303715015692217,
+      "total_variation": 0.18173229631796062
+    },
+    "arrivals_only_weighted": {
+      "positive_cells": 45,
+      "zones": 47,
+      "rank_rho": 0.8103224025697124,
+      "total_variation": 0.23738267675328917
+    },
+    "return_home_legs_weighted": {
+      "positive_cells": 40,
+      "zones": 47,
+      "rank_rho": 0.7653063337507702,
+      "total_variation": 0.30710289276758884
+    },
+    "home_other_weighted": {
+      "positive_cells": 44,
+      "zones": 47,
+      "rank_rho": 0.7621305894418112,
+      "total_variation": 0.28003237893168026
+    },
+    "nonhome_weighted": {
+      "positive_cells": 42,
+      "zones": 47,
+      "rank_rho": 0.8192444113488905,
+      "total_variation": 0.2534175852784399
+    },
+    "frozen_L10_parents": {
+      "positive_cells": 5,
+      "zones": 5,
+      "rank_rho": 0.8999999999999998,
+      "total_variation": 0.08648240482639635
+    }
+  },
+  "range_leave_one_core_cell_out": {
+    "rank_rho": [
+      0.8103815289277801,
+      0.8405810574696908
+    ],
+    "total_variation": [
+      0.20913282007366607,
+      0.24293267787211806
+    ]
+  },
+  "range_leave_one_dining_household_out": {
+    "rank_rho": [
+      0.7978717265092752,
+      0.8300997629036172
+    ],
+    "total_variation": [
+      0.21840791365717732,
+      0.23473644975254843
+    ]
+  },
+  "source_sha256": {
+    "RHTS": "f87c5e3953030fb66d539e2f4e36d44bd23da2b1249a6bcb9c7957a6fa9ccee4",
+    "gazetteer": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b",
+    "DOHMH": "585c08e2cd6850c8c052337e38f2f18318c77dbb8067437c6e1391b49038ab54",
+    "model_trip_generation": "05ce828117bd09aa758bf335b71607a90cc5a03a5ec886786f42354405016f29",
+    "workplace_controls": "377c4103a49eef911533dcdb939091907ac02bfaf45542dcab1f41d834ea29ff",
+    "island_shoreline": "73a7028d412b0bf2d78da083349dc40c9656778c3432510c1b960c74f51376fa",
+    "study_area_definitions": "c3525ae657d0ab292248d2ad02ffc7e7dd47a73ec02bbd357b1229371e55eadb"
+  }
+}

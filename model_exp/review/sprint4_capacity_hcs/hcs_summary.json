@@ -1,0 +1,110 @@
+{
+  "pages": 29,
+  "groups": 93,
+  "approaches": 71,
+  "no_full_lane_count": [
+    [
+      7,
+      "Eastbound",
+      0,
+      [
+        [
+          "LR",
+          368,
+          1026,
+          0.36
+        ]
+      ]
+    ],
+    [
+      15,
+      "Westbound",
+      0,
+      [
+        [
+          "LR",
+          360,
+          1005,
+          0.36
+        ]
+      ]
+    ],
+    [
+      20,
+      "Westbound",
+      0,
+      [
+        [
+          "LR",
+          423,
+          1180,
+          0.36
+        ]
+      ]
+    ]
+  ],
+  "unique_intersections_matched": 65,
+  "single_source_lanes": 11,
+  "accepted": 10,
+  "nmae": 0.6669470142977292,
+  "equal_lane_count_approaches": 27,
+  "equal_lane_count_per_lane_error": 0.5266558465546046,
+  "pdf_pages": [
+    6,
+    11,
+    12,
+    14,
+    15,
+    18,
+    20,
+    21,
+    24,
+    24
+  ],
+  "source_text_sha256": "59f589126b2877601406dd3791e3ae00afbbf6cae30d99d6bc4357b63495c606",
+  "matched_links": [
+    2756,
+    2855,
+    2811,
+    2762,
+    16458,
+    2918,
+    2866,
+    9618,
+    2880,
+    2926
+  ],
+  "fixed_lane_cohorts": [
+    {
+      "lanes_both_dates": 1,
+      "independent_links": 10,
+      "nmae_totals": 0.6669470142977292,
+      "nmae_per_lane": 0.6669470142977292
+    },
+    {
+      "lanes_both_dates": 2,
+      "independent_links": 14,
+      "nmae_totals": 0.44633797320150903,
+      "nmae_per_lane": 0.44633797320150903
+    },
+    {
+      "lanes_both_dates": 3,
+      "independent_links": 1,
+      "nmae_totals": 1.4249422632794457,
+      "nmae_per_lane": 1.4249422632794455
+    },
+    {
+      "lanes_both_dates": 5,
+      "independent_links": 1,
+      "nmae_totals": 0.02092675635276532,
+      "nmae_per_lane": 0.020926756352765266
+    },
+    {
+      "lanes_both_dates": 6,
+      "independent_links": 1,
+      "nmae_totals": 0.7410549612689045,
+      "nmae_per_lane": 0.7410549612689045
+    }
+  ],
+  "exact_road_names_one_lane": 9
+}

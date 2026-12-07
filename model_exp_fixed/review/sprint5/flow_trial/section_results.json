@@ -1,0 +1,82 @@
+{
+  "source_sha": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+  "policy_sha": [
+    "c6429b76562131faee56098b93ce72336da9f4a2819ef239b058c0346d95ec0a",
+    "d70a03c536d74a784f69520cf041c2d1e830fb670ff18238507d1846300768c8"
+  ],
+  "status_counts": {
+    "trained station vicinity": 150,
+    "no same-name single-direction link": 125,
+    "matched": 102,
+    "trained or tried corridor": 77,
+    "endpoints or span": 21,
+    "ambiguous direction": 8,
+    "broken or branching candidate path": 6,
+    "invalid geometry": 4,
+    "duplicate station": 2
+  },
+  "alignment": {
+    "overlap_metres": 12,
+    "min_link_frac": 0.85,
+    "endpoint_tolerance_m": 25,
+    "min_span": 0.9,
+    "pairing": "one independent measurement per section; no duplication to model links"
+  },
+  "metrics": {
+    "actual_2024_all_complete": {
+      "sections": 23,
+      "roads": 22,
+      "links": 177,
+      "rank": 0.5804882609455041,
+      "chain_footprint_share": 0.0014467471750404892,
+      "one_intensity_per_section_divided_by_total": 0.00019191513428543718,
+      "zero_model": 10
+    },
+    "actual_2024_no_intermediate_exchange": {
+      "sections": 2,
+      "roads": 2,
+      "links": 3,
+      "rank": null,
+      "chain_footprint_share": 0.0,
+      "one_intensity_per_section_divided_by_total": 0.0,
+      "zero_model": 2
+    },
+    "actual_2024_multi_link_no_intermediate_exchange": {
+      "sections": 1,
+      "roads": 1,
+      "links": 2,
+      "rank": null,
+      "chain_footprint_share": 0.0,
+      "one_intensity_per_section_divided_by_total": 0.0,
+      "zero_model": 1
+    },
+    "including_factored_all_complete": {
+      "sections": 100,
+      "roads": 81,
+      "links": 610,
+      "rank": 0.5101828695776599,
+      "chain_footprint_share": 0.006686541406200732,
+      "one_intensity_per_section_divided_by_total": 0.0011086055234869824,
+      "zero_model": 52
+    },
+    "including_factored_no_intermediate_exchange": {
+      "sections": 22,
+      "roads": 21,
+      "links": 55,
+      "rank": 0.5728557891884992,
+      "chain_footprint_share": 0.0004716860676459403,
+      "one_intensity_per_section_divided_by_total": 0.00013564785014262969,
+      "zero_model": 17
+    },
+    "including_factored_multi_link_no_intermediate_exchange": {
+      "sections": 9,
+      "roads": 9,
+      "links": 42,
+      "rank": 0.22821773229381923,
+      "chain_footprint_share": 0.0004217434014420825,
+      "one_intensity_per_section_divided_by_total": 8.570518393877198e-05,
+      "zero_model": 7
+    }
+  },
+  "denominator": 5844986.273062411
+}

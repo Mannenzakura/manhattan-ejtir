@@ -1,0 +1,29 @@
+{
+  "observations": [
+    {
+      "station": 41140,
+      "source_segment": "0032507",
+      "source_link": "0032507_W",
+      "nearest_excluded_road_m": 167.01912683651292,
+      "original_corridor_guard": true,
+      "station_unique": true,
+      "physical_segment_unique": true,
+      "point_distance_to_link_m": 3.3299380145464475e-11
+    },
+    {
+      "station": 42044,
+      "source_segment": "0032464",
+      "source_link": "0032464_W",
+      "nearest_excluded_road_m": 241.47663088217539,
+      "original_corridor_guard": true,
+      "station_unique": true,
+      "physical_segment_unique": true,
+      "point_distance_to_link_m": 3.968453263343436e-10
+    }
+  ],
+  "distance_between_two_new_stations_m": 2658.375880515199,
+  "policy_sha256": [
+    "c6429b76562131faee56098b93ce72336da9f4a2819ef239b058c0346d95ec0a",
+    "d70a03c536d74a784f69520cf041c2d1e830fb670ff18238507d1846300768c8"
+  ]
+}

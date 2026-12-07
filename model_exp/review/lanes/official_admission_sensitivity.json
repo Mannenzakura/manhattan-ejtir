@@ -1,0 +1,128 @@
+{
+  "submitted": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "stage1": 48.91,
+    "D": 20.0,
+    "N": 17.66,
+    "E": 11.25,
+    "V": 2.55,
+    "rows": [
+      {
+        "evidence_source": "osm_overpass_lanes_20250101",
+        "n_compared": 3140,
+        "coverage": 1.0,
+        "recomputed_value": 0.7028662420382166,
+        "scored": true,
+        "refused": null
+      },
+      {
+        "evidence_source": "osm_midtown_extended",
+        "n_compared": null,
+        "coverage": 0.0,
+        "recomputed_value": null,
+        "scored": false,
+        "refused": "osm_midtown_extended is not named as a source on the network_lanes row of the evidence matrix"
+      }
+    ],
+    "withdrawn": []
+  },
+  "submitted_excluded": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "stage1": 48.91,
+    "D": 20.0,
+    "N": 17.66,
+    "E": 11.25,
+    "V": 2.55,
+    "rows": [
+      {
+        "evidence_source": "osm_overpass_lanes_20250101",
+        "n_compared": 3140,
+        "coverage": 1.0,
+        "recomputed_value": 0.7028662420382166,
+        "scored": true,
+        "refused": null
+      },
+      {
+        "evidence_source": "osm_midtown_extended",
+        "n_compared": null,
+        "coverage": 0.0,
+        "recomputed_value": null,
+        "scored": false,
+        "refused": "osm_midtown_extended is not named as a source on the network_lanes row of the evidence matrix"
+      }
+    ],
+    "withdrawn": [
+      "geography_nj_gwb",
+      "geography_nj_holland",
+      "geography_nj_lincoln",
+      "geography_nj_lincoln_landfall",
+      "geography_nj_lincoln_manhattan_portal",
+      "geography_osm_relation_3954665",
+      "osm_midtown",
+      "osm_midtown_extended"
+    ]
+  },
+  "both": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "stage1": 47.82,
+    "D": 20.0,
+    "N": 17.16,
+    "E": 10.66,
+    "V": 2.4,
+    "rows": [
+      {
+        "evidence_source": "osm_overpass_lanes_20250101",
+        "n_compared": 3140,
+        "coverage": 1.0,
+        "recomputed_value": 0.7028662420382166,
+        "scored": true,
+        "refused": null
+      },
+      {
+        "evidence_source": "osm_midtown_extended",
+        "n_compared": 166,
+        "coverage": 1.0,
+        "recomputed_value": 0.5120481927710844,
+        "scored": true,
+        "refused": null
+      }
+    ],
+    "withdrawn": []
+  },
+  "both_excluded": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "stage1": 47.82,
+    "D": 20.0,
+    "N": 17.16,
+    "E": 10.66,
+    "V": 2.55,
+    "rows": [
+      {
+        "evidence_source": "osm_overpass_lanes_20250101",
+        "n_compared": 3140,
+        "coverage": 1.0,
+        "recomputed_value": 0.7028662420382166,
+        "scored": true,
+        "refused": null
+      },
+      {
+        "evidence_source": "osm_midtown_extended",
+        "n_compared": null,
+        "coverage": 0.0,
+        "recomputed_value": null,
+        "scored": false,
+        "refused": "osm_midtown_extended was excluded by the organizer: its layer did not reproduce on Stage-2 re-fetch"
+      }
+    ],
+    "withdrawn": [
+      "geography_nj_gwb",
+      "geography_nj_holland",
+      "geography_nj_lincoln",
+      "geography_nj_lincoln_landfall",
+      "geography_nj_lincoln_manhattan_portal",
+      "geography_osm_relation_3954665",
+      "osm_midtown",
+      "osm_midtown_extended"
+    ]
+  }
+}

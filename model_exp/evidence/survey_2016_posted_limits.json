@@ -1,0 +1,26 @@
+{
+  "all_fixed_results": {
+    "14609": true,
+    "14610": true,
+    "14611": true,
+    "14612": true,
+    "2070": true,
+    "2262": true,
+    "2555": true
+  },
+  "fixed_links": 7,
+  "historical_geometry_supported_links": 7,
+  "historical_geometry_supported_segments": 5,
+  "historical_geometry_supported_ways": 3,
+  "hourly_archive_sha256": "f26ee66d2016aa2dfc536ca87be1f0d208c8ad757a3c4ca37de8076e3fa39094",
+  "hourly_sequence": 35137,
+  "limits": "Historical 2016 posted limits as input-proxy evidence; seven prospectively fixed matches from prior snapshot. Operating free speed and current legal limits are unmeasured.",
+  "matching_limit_supported_links": 7,
+  "node_versions_in_2016_trace": 23,
+  "survey_changeset_42166412_ways_in_hour": 88,
+  "survey_utc": [
+    "2016-09-15T07:53:35Z",
+    "2016-09-15T07:53:48Z",
+    "2016-09-15T07:54:04Z"
+  ]
+}

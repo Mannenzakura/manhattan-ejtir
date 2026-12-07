@@ -1,0 +1,13 @@
+{
+  "source": "nyc_lion",
+  "edition": "24D",
+  "raw_sha256": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+  "extracted_file": "original_lion_lanes.csv.gz",
+  "extracted_sha256": "a3d3c7fb338ac325ab2ec812ca84c67e831f24974a2c69b23086b115e887c228",
+  "fields": [
+    "SegmentID",
+    "TrafDir",
+    "Number_Travel_Lanes"
+  ],
+  "filter": "Original retained SegmentID, original TrafDir A or W matching directed ID, nonempty Number_Travel_Lanes. Multiple distinct eligible original rows stay visible."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://planet.openstreetmap.org/replication/minute/005/714/519.osc.gz",
+    "http": 200,
+    "bytes": 2219202,
+    "sha256": "6785fc4abd6bd2bfa3dd3f24906f06c03711d37a1a1d22b7f6ce08abe7f1b41c",
+    "utc": "2026-11-28T14:24:57.833583+00:00"
+  },
+  {
+    "url": "https://planet.openstreetmap.org/replication/minute/005/714/519.osc.gz",
+    "http": 200,
+    "bytes": 2219202,
+    "sha256": "6785fc4abd6bd2bfa3dd3f24906f06c03711d37a1a1d22b7f6ce08abe7f1b41c",
+    "utc": "2026-11-28T14:25:01.145167+00:00"
+  }
+]

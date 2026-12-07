@@ -1,0 +1,126 @@
+{
+  "scope": "Local validator diagnostics. Each exclusion is a separate counterfactual. A failed gate makes an entry infeasible.",
+  "kit": {
+    "validator_file_sha256": "a59ddd2ff480953e521f276011592542b2901d947d684ec799ab2d14bc82e363",
+    "validator_tree": {
+      "file_count": 20,
+      "sha256": "534850a5475888da2752f1b310b47d040c9ec204545e196790872a9cc049a305"
+    },
+    "frozen_zone_definition_sha256": "a1b1926822bd83f087a8b665360f4ea783f03ef8f35127542ac2395cbc5d4236"
+  },
+  "inputs": {
+    "connection_manifest.json": "bc69e62eae3814202d29c72eace22de74886451c5040b642927f397e556a4f0d",
+    "evidence_matrix.csv": "0cf825530a7fb61fdbfb103eb53bca30cb671504ee0bbc725047fea92a74fe2c",
+    "pipeline/config.json": "af2218938eb7f5d21b7e516fcfb2198d46e108e892ae8bdb3a2ab2a9d620acc4",
+    "model/": {
+      "file_count": 23,
+      "sha256": "5a82f2a9f645a94a33506e997fccb6950f3388fb87058bdb1fa5aecabf95fa34"
+    },
+    "evidence/": {
+      "file_count": 383,
+      "sha256": "9766135c443ca821524c67916d4885a2468e574860c5167db8338d76cc043a9d"
+    }
+  },
+  "cases": {
+    "baseline": {
+      "stage1_machine_component": 53.71,
+      "v_diagnostic": 13.25,
+      "gate_summary": "8 of 8 passed",
+      "failed": [],
+      "warned": [],
+      "refused_count": 0,
+      "filtered": {},
+      "excluded_layers": []
+    },
+    "am_endpoint": {
+      "stage1_machine_component": 53.71,
+      "v_diagnostic": 12.43,
+      "gate_summary": "8 of 8 passed",
+      "failed": [],
+      "warned": [],
+      "refused_count": 0,
+      "filtered": {
+        "AM": {
+          "endpoint_matched_edges": 13,
+          "nmae": 0.2726431158
+        }
+      },
+      "excluded_layers": []
+    },
+    "both_endpoint": {
+      "stage1_machine_component": 53.71,
+      "v_diagnostic": 12.08,
+      "gate_summary": "8 of 8 passed",
+      "failed": [],
+      "warned": [],
+      "refused_count": 0,
+      "filtered": {
+        "AM": {
+          "endpoint_matched_edges": 13,
+          "nmae": 0.2726431158
+        },
+        "night": {
+          "endpoint_matched_edges": 15,
+          "nmae": 0.4045345675
+        }
+      },
+      "excluded_layers": []
+    },
+    "without_lodes_od_aux": {
+      "stage1_machine_component": 52.92,
+      "v_diagnostic": 13.25,
+      "gate_summary": "7 of 8 passed (failed: G7)",
+      "failed": [
+        "G7"
+      ],
+      "warned": [],
+      "refused_count": 0,
+      "filtered": {},
+      "excluded_layers": [
+        "lodes_od_aux"
+      ]
+    },
+    "without_nymtc_njtpa_1997_98_rthis": {
+      "stage1_machine_component": 50.95,
+      "v_diagnostic": 7.96,
+      "gate_summary": "7 of 8 passed (failed: G7)",
+      "failed": [
+        "G7"
+      ],
+      "warned": [],
+      "refused_count": 5,
+      "filtered": {},
+      "excluded_layers": [
+        "nymtc_njtpa_1997_98_rthis"
+      ]
+    },
+    "without_nysdot_lhi": {
+      "stage1_machine_component": 51.33,
+      "v_diagnostic": 13.23,
+      "gate_summary": "7 of 8 passed (failed: G7)",
+      "failed": [
+        "G7"
+      ],
+      "warned": [],
+      "refused_count": 1,
+      "filtered": {},
+      "excluded_layers": [
+        "nysdot_lhi"
+      ]
+    },
+    "without_trmg2_capacity": {
+      "stage1_machine_component": 52.42,
+      "v_diagnostic": 12.24,
+      "gate_summary": "7 of 8 passed (failed: G7)",
+      "failed": [
+        "G7"
+      ],
+      "warned": [],
+      "refused_count": 1,
+      "filtered": {},
+      "excluded_layers": [
+        "trmg2_capacity"
+      ]
+    }
+  }
+}

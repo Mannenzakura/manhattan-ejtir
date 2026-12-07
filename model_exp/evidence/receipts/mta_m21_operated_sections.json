@@ -1,0 +1,9 @@
+{
+  "url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=year%2Cmonth%2Cday_of_week%2Chour_of_day%2Croute_id%2Cdirection%2Croute_type%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croad_distance%2Caverage_travel_time%2Caverage_road_speed%2Cbus_trip_count&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8&%24order=month%2Cdirection%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croute_type&%24limit=10000",
+  "final_url": "https://data.ny.gov/resource/58t6-89vi.csv?%24select=year%2Cmonth%2Cday_of_week%2Chour_of_day%2Croute_id%2Cdirection%2Croute_type%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croad_distance%2Caverage_travel_time%2Caverage_road_speed%2Cbus_trip_count&%24where=route_id%3D%27M21%27+AND+year%3D2024+AND+month+in+%2810%2C11%29+AND+day_of_week%3D%27Wednesday%27+AND+hour_of_day%3D8&%24order=month%2Cdirection%2Cstop_order%2Ctimepoint_stop_id%2Cnext_timepoint_stop_id%2Croute_type&%24limit=10000",
+  "sha256": "eab1ee73f7ee00f2d62db615d76be2489c68c330d9640a5dbcdb24c5ec97a900",
+  "repeat_sha256": "eab1ee73f7ee00f2d62db615d76be2489c68c330d9640a5dbcdb24c5ec97a900",
+  "bytes": 2573,
+  "fetched_utc": "2026-11-28T12:17:27.500741+00:00",
+  "repeat_utc": "2026-11-28T12:17:29.134571+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://data.ny.gov/resource/rtih-nq26.csv?%24select=date%2Chour%2Cdirection%2Cvehicle_class_category%2Csum%28traffic_count%29+as+crossings&%24where=facility_id%3D%2727%27+AND+date+%3E%3D+%272024-10-01%27+AND+date+%3C+%272024-11-01%27+AND+hour+between+6+and+10&%24group=date%2Chour%2Cdirection%2Cvehicle_class_category&%24order=date%2Chour%2Cdirection%2Cvehicle_class_category&%24limit=50000",
+  "sha256": "7e4be672a48f7720ca784b6967ded546aebc1f629d86bd5e42a2258bfa5f3330",
+  "bytes": 77137,
+  "http_status": 200,
+  "accessed_utc": "2026-11-28T11:11:33.199748+00:00"
+}

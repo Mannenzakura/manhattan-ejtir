@@ -1,0 +1,25 @@
+{
+  "local_bus_speed_fraction": 0.5,
+  "months": {
+    "10": {
+      "eligible_sections": 8,
+      "published_sections": 10,
+      "section_traversals": 180,
+      "section_mae_min_external": 3.317751081696921,
+      "section_mae_min_manhattan_schedule": 1.2173755,
+      "observed_vehicle_hours": 16.7161125,
+      "scheduled_vehicle_hours_at_same_traversals": 14.249999999999998,
+      "predicted_vehicle_hours_at_same_traversals": 7.095434907526807
+    },
+    "11": {
+      "eligible_sections": 8,
+      "published_sections": 10,
+      "section_traversals": 144,
+      "section_mae_min_external": 3.007626414074419,
+      "section_mae_min_manhattan_schedule": 0.9849212500000001,
+      "observed_vehicle_hours": 12.5952788,
+      "scheduled_vehicle_hours_at_same_traversals": 11.4,
+      "predicted_vehicle_hours_at_same_traversals": 5.676347926021445
+    }
+  }
+}

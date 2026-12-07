@@ -1,0 +1,8 @@
+{
+  "source": "nyc_zcta2020_employment_geometry",
+  "url": "https://data.cityofnewyork.us/resource/35j5-n34v.geojson?%24limit=500",
+  "status": 200,
+  "utc": "2026-11-28T16:09:54.409652+00:00",
+  "bytes": 1693642,
+  "checksum": "74502fac9d4ba367d35273fa32e4e536ab453fc789ea9963154e4b574d83ec99"
+}

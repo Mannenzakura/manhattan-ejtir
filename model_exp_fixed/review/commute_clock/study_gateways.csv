@@ -1,0 +1,22 @@
+crossing,zone_id,cell_role
+George Washington Bridge,s2:L13:89c2f6c4,external
+Lincoln Tunnel,s2:L13:89c2582c,external
+Holland Tunnel,s2:L13:89c25754,external
+Henry Hudson Bridge,s2:L13:89c2f3ec,buffer
+Broadway Bridge,s2:L13:89c2f394,external
+University Heights Bridge,s2:L13:89c2f474,external
+Washington Bridge,s2:L13:89c2f414,buffer
+Alexander Hamilton Bridge,s2:L13:89c2f43c,external
+Macombs Dam Bridge,s2:L13:89c2f42c,buffer
+145th Street Bridge,s2:L13:89c2f5d4,buffer
+Madison Avenue Bridge,s2:L13:89c2f5dc,buffer
+Third Avenue Bridge,s2:L13:89c2f5dc,buffer
+Willis Avenue Bridge,s2:L13:89c2f5e4,buffer
+"RFK Bridge, Bronx leg",s2:L13:89c2f5ec,external
+"RFK Bridge, Queens leg",s2:L13:89c25f5c,external
+Ed Koch Queensboro Bridge,s2:L13:89c258d4,external
+Queens-Midtown Tunnel,s2:L13:89c25924,external
+Williamsburg Bridge,s2:L13:89c25be4,external
+Manhattan Bridge,s2:L13:89c25a34,external
+Brooklyn Bridge,s2:L13:89c25a34,external
+Hugh L. Carey Tunnel,s2:L13:89c25a5c,external

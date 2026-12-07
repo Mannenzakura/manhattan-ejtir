@@ -1,0 +1,10 @@
+{
+  "source": "m21_2024sep_stops",
+  "fetched_utc": "2026-11-28T11:38:18.574084+00:00",
+  "http_status": 200,
+  "url": "https://data.ny.gov/resource/2ucp-7wg5.csv?%24select=valid_from%2Cvalid_to%2Croute_id%2Cdirection_id%2Cdirection%2Cstop_id%2Cstop_name%2Clatitude%2Clongitude%2Crevenue_stop%2Ctimepoint%2Cboarding%2Calighting%2Cbundle&%24where=route_id%3D%27M21%27+AND+bundle%3D%272024Sep%27&%24order=direction_id%2Cstop_id%2Cvalid_from%2Cvalid_to&%24limit=10000",
+  "sha256": "1daaf9a8486a296a36137ad36ff2f265193b5cfdc83972dae72c7fcd061cf83c",
+  "repeat_sha256": "1daaf9a8486a296a36137ad36ff2f265193b5cfdc83972dae72c7fcd061cf83c",
+  "bytes": 12634,
+  "retrieved_utc": "2026-11-28T11:38:18.574084+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "pinned_model_flow_sha": "8be4a4d936b73af47ef2cf31bff8631969c9b92999f57e6af076d139d5b68423",
+  "geometry_source_sha": "bb907d7b1257ac685d346022a52366832541ebb0df88f1d09ac60b80f93f22b5",
+  "class31_source_sha": "af13420eeab46ba5c0b628fbaa47c13091fbe66c1b5bfbaa1094057fb2dcde05",
+  "reconciled_source_sha": "1b2681e2e653b9d5d54a00fd6b6a35fa3ece1f1fb6f6f971fb2e5459c3574838",
+  "southbound_carey_link": "14764",
+  "midharbour_geometry": "nine TRANSCom 4456502 latitudinal cuts, 60m tolerance",
+  "carey_class31_preliminary": {
+    "dates": [
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31"
+    ],
+    "available_hours": 36,
+    "complete_days": 12,
+    "mean": 1750.9166666666667
+  },
+  "carey_reconciled": {
+    "dates": [
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31"
+    ],
+    "available_hours": 36,
+    "complete_days": 12,
+    "mean": 1962.9722222222222,
+    "car": 1724.5833333333333
+  },
+  "primary_scope": "both reconciled tunnels compared as all vehicles; separately label Car and class31. Household private trip ownership not observed."
+}

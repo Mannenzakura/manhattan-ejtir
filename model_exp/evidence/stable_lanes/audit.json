@@ -1,0 +1,19 @@
+{
+  "date_geometry": "3edf79f669044623ba1f312cbe67634b34b1715f2a9b807e2be7ea8a15d641d1",
+  "raw_sha": "6785fc4abd6bd2bfa3dd3f24906f06c03711d37a1a1d22b7f6ce08abe7f1b41c",
+  "borough_sha": "be770a4463b68c2bacc0b0443380fe77936be0fb9c1835b5e9de53ff21effc34",
+  "base_source": "nyc_lion",
+  "spatial_scope": "largest mainland polygon for Manhattan Borough with 12m tolerance; all countable lanes from LION",
+  "hour": "2023-08-21T19",
+  "eligible_count": 340,
+  "minute": "2023-08-21T19:26",
+  "matched": 340,
+  "agreed": 267,
+  "ways": 209,
+  "changesets": [
+    "140197766"
+  ],
+  "comparison_universe": 3140,
+  "complement_2025": 2800,
+  "complement_agree": 1940
+}

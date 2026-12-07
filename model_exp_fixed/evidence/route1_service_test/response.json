@@ -1,0 +1,48 @@
+{
+  "source_rows": 28148,
+  "total_withdrawn_trip_runs": 37,
+  "cancelled_in_halo_stop_rows": 941,
+  "withdrawing_rule": "remove even ordinal of chronological scheduled train IDs within each direction on route 1 in original 07:40\u201309:25 schedule halo; entire run withdrawn",
+  "trains_by_direction": {
+    "S": {
+      "original": 40,
+      "kept": 20
+    },
+    "N": {
+      "original": 34,
+      "kept": 17
+    }
+  },
+  "on_route_platforms": 68,
+  "wait_baseline_mean": 2.4534313725490193,
+  "wait_scenario_mean": 5.257475490196079,
+  "baseline_scoped_route1_segment_departures": 957,
+  "remaining_scoped_route1_segment_departures": 482,
+  "wait_only": {
+    "eligible_reachable_ordered_core_pairs": 2070,
+    "increased": 723,
+    "decreased": 0,
+    "stable": 1347,
+    "max_extra_min": 5.19583333333334,
+    "min_delta_min": 0.0,
+    "mean_extra_min": 1.0700986312399354,
+    "median_extra_min": 0.0,
+    "changed_link_type_counts": {
+      "boarding": 68
+    }
+  },
+  "wait_and_surviving_run_times": {
+    "eligible_reachable_ordered_core_pairs": 2070,
+    "increased": 723,
+    "decreased": 0,
+    "stable": 1347,
+    "max_extra_min": 5.19583333333334,
+    "min_delta_min": 0.0,
+    "mean_extra_min": 1.0635507246376812,
+    "median_extra_min": 0.0,
+    "changed_link_type_counts": {
+      "boarding": 68,
+      "in_vehicle": 2
+    }
+  }
+}

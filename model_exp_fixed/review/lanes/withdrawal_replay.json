@@ -1,0 +1,17 @@
+{
+  "identical": true,
+  "sha256": "6a223353099d59fbe2b022dce811f982eab19ffdfc9946db3ed96562252f2176",
+  "inputs": [
+    "NYC LION-derived link table",
+    "NYC Borough Boundaries land geometry",
+    "Geofabrik dated geometry/portable subset",
+    "OSM minute frozen original"
+  ],
+  "source_files_present": [
+    "6785fc4abd6bd2bf_minute_5714519.osc.gz",
+    "be770a4463b68c2b_nyc_boroughs.geojson"
+  ],
+  "original_overpass_present": false,
+  "withdrawn_osm_geometries_present": false,
+  "nysdot_geom_present": false
+}

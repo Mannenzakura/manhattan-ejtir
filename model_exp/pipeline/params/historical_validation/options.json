@@ -1,0 +1,10 @@
+{
+  "quantities": [
+    "mode_share",
+    "tod_factors",
+    "od_matrix",
+    "trip_production",
+    "trip_attraction"
+  ],
+  "carry": true
+}

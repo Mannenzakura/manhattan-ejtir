@@ -1,0 +1,9 @@
+{
+  "url": "https://data.cityofnewyork.us/api/views/7ank-n7rd/files/58a2e365-ad43-4006-9332-17e6d9cf9d39?download=true&filename=EZ_Pass_Readers_2024_Data_Dictionary.xlsx",
+  "final_url": "https://data.cityofnewyork.us/api/views/7ank-n7rd/files/58a2e365-ad43-4006-9332-17e6d9cf9d39?download=true&filename=EZ_Pass_Readers_2024_Data_Dictionary.xlsx",
+  "checksum": "fc456f5ea1500fd355e272553d47afc68e978d9559c1b60ef2e3219cd88a7639",
+  "bytes": 99129,
+  "http_status": 200,
+  "fetched_utc": "2026-11-28T06:34:43.327044+00:00",
+  "note": "Temporary object-storage redirect query string stripped; stable NYC Open Data entry URL and SHA-256 retained."
+}

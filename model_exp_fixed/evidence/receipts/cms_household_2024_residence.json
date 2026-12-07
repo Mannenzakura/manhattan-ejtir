@@ -1,0 +1,28 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5mb3-padx.csv?%24select=hh_id,home_county&%24order=hh_id&%24limit=10000",
+  "source": "cms_household_2024_residence",
+  "sha256": "9c83bb6c141a105d93490dbf63db13c85ad716c19643e4c854761a1272d529cd",
+  "bytes": 66750,
+  "retrieved_utc": "2026-11-28T07:55:00.223383+00:00",
+  "count_url": "https://data.cityofnewyork.us/resource/5mb3-padx.json?%24select=count%28%2A%29+as+n",
+  "count_response": "[{\"n\":\"3512\"}]\n",
+  "count_sha256": "bbcbe02d5748388ca6d87c7717426a8a48034cd1ed127ce325c118b99ae72d45",
+  "households": 3512,
+  "time_span": "2024 NYC Mobility Survey fieldwork May 6 through June 22, 2024",
+  "spatial_extent": "NYC adult survey respondents, residence county only; public anonymized household key",
+  "license": "NYC Open Data Terms of Use, https://opendata.cityofnewyork.us/overview/#termsofuse ; source NYC DOT, no endorsement or warranty.",
+  "fetched_utc": "2026-11-28T07:55:00.223383+00:00",
+  "checksum": "9c83bb6c141a105d93490dbf63db13c85ad716c19643e4c854761a1272d529cd",
+  "selection_script_sha256": "f89d5bc6ab05b56319f5fcfc80e307d4ba66b3a73734a46444cd38e7a30a57e5",
+  "preaggregation_script_sha256": "db617c136c968f128b1b7204d93001b477cff0d558cf5c2c8ee176d1b0af0262",
+  "public_fields": "hh_id, home_county from Household; home_county matches the trip home-purpose endpoint for both directions",
+  "dictionary": {
+    "sha256": "836364733b93edb6f976e594919434d0d51c1e0f5e4d90d6598bb96f795a184b",
+    "url": "https://data.cityofnewyork.us/api/views/wgnh-qwsg/files/c2e15726-bbd7-4057-ade3-cb3712a2ee17?download=true&filename=Citywide_Mobility_Survey-_Datasets-Collections_2024.xlsx",
+    "carried_as": "review/od_scope/cms2024_dictionary.xlsx",
+    "publisher": "NYC DOT",
+    "license": "NYC Open Data Terms of Use, https://opendata.cityofnewyork.us/overview/#termsofuse ; source NYC DOT, no endorsement or warranty.",
+    "time_span": "2024 NYC Mobility Survey",
+    "spatial_extent": "NYC survey field schema"
+  }
+}

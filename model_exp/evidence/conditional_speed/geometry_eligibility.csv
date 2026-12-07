@@ -1,0 +1,34 @@
+entity_id,street,named_candidates,nearest_offset_m,next_offset_m,within_5m,within_12m,within_20m,decision
+1497,WEST 23 STREET,1,0.3714,,1,1,1,matched
+1788,EAST 23 STREET,1,0.2966,,1,1,1,state inventory/geometry record mismatch
+1841,WEST 23 STREET,1,0.8986,,1,1,1,matched
+1877,WEST 23 STREET,1,0.8986,,1,1,1,matched
+1878,WEST 23 STREET,1,0.8986,,1,1,1,matched
+1967,WEST 34 STREET,4,0.2626,305.6943,1,1,1,state inventory/geometry record mismatch
+2076,WEST 42 STREET,2,1.2454,541.9037,1,1,1,state inventory/geometry record mismatch
+2077,WEST 42 STREET,2,1.2455,541.9112,1,1,1,state inventory/geometry record mismatch
+2093,WEST 49 STREET,2,0.7651,735.9062,1,1,1,state inventory/geometry record mismatch
+2128,EAST 34 STREET,2,2.0654,838.011,1,1,1,matched
+2129,EAST 34 STREET,2,2.0654,838.0045,1,1,1,matched
+2202,WEST 57 STREET,2,3.1164,526.8398,1,1,1,matched
+2203,WEST 57 STREET,2,3.1164,526.8471,1,1,1,matched
+2205,WEST 57 STREET,2,21.5311,252.7137,0,0,0,no unique spatial match with observed posted limit
+2246,WEST 42 STREET,2,17.4976,1400.9086,0,0,1,no unique spatial match with observed posted limit
+2247,EAST 42 STREET,1,2.218,,1,1,1,matched
+2248,EAST 42 STREET,1,2.218,,1,1,1,matched
+2266,WEST 49 STREET,2,1.603,359.7425,1,1,1,state inventory/geometry record mismatch
+2297,WEST 57 STREET,2,2.1098,800.7743,1,1,1,matched
+2298,WEST 57 STREET,2,2.1098,800.7814,1,1,1,matched
+2549,EAST 42 STREET,1,2.3856,,1,1,1,matched
+2574,EAST 49 STREET,1,1.7452,,1,1,1,matched
+2672,EAST 49 STREET,1,1.4033,,1,1,1,matched
+2692,WEST 57 STREET,2,2.8899,1385.9579,1,1,1,matched
+2693,WEST 57 STREET,2,2.8899,1385.9795,1,1,1,matched
+2694,EAST 57 STREET,2,2.2369,917.3096,1,1,1,matched
+2695,EAST 57 STREET,2,2.2369,917.3025,1,1,1,matched
+2736,EAST 49 STREET,1,1.4033,,1,1,1,matched
+2812,EAST 57 STREET,2,1.3286,80.3442,1,1,1,matched
+2813,EAST 57 STREET,2,1.3286,80.3439,1,1,1,matched
+9552,EAST 57 STREET,2,1.3413,450.8851,1,1,1,matched
+9591,EAST 57 STREET,2,0.573,286.1325,1,1,1,matched
+18246,EAST 49 STREET,1,0.9927,,1,1,1,matched

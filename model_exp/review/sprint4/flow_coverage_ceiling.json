@@ -1,0 +1,18 @@
+{
+  "total_flow_vph_sum_of_directed_link_loads": 5844986.273062411,
+  "possible_physical_directions": 20776,
+  "perfectly_targeted_unique_physical_directions": {
+    "20": 0.019846312502181836,
+    "35": 0.0333317225419426,
+    "50": 0.04567463110070381,
+    "100": 0.08451237048321095,
+    "150": 0.12016340602801656,
+    "200": 0.1538395073005608,
+    "500": 0.310880881503415
+  },
+  "minimum_distinct_highest_flow_directions_even_with_perfect_selection": {
+    "0.05": 56,
+    "0.2": 278
+  },
+  "scope": "Entire network incl connectors in denominator. Highest modeled physical link loads are a coverage ceiling only; no validation locations were chosen this way."
+}

@@ -1,0 +1,38 @@
+{
+  "nysdot": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+  "lion": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+  "state_features": 1685,
+  "state_parts": 1700,
+  "link_rows": 20776,
+  "distinct_physical_segments": 17391,
+  "state_bbox_26918": [
+    581345.5663164529,
+    4503516.181984784,
+    591835.2217198515,
+    4526000.624269271
+  ],
+  "fc_categories": {
+    "": 7410,
+    "16": 3171,
+    "14": 3028,
+    "17": 1853,
+    "12": 1115,
+    "11": 409,
+    "19": 405
+  },
+  "source_fields": [
+    "SegmentID",
+    "RW_TYPE",
+    "Status",
+    "RB_Layer",
+    "FCC",
+    "Carto_Display_Level",
+    "TRUCK_ROUTE_TYPE",
+    "FeatureTyp",
+    "FC_Text",
+    "RdName",
+    "RCSTA"
+  ],
+  "rules": "stable centeredline geometric and signed DOT road hierarchy; no lane field or output read",
+  "date_semantics": "NYCDCP LION 24D, NYSDOT AADT_2025 structural class only (raw 2024/25 fixed GDB)"
+}

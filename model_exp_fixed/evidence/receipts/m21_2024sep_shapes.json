@@ -1,0 +1,10 @@
+{
+  "source": "m21_2024sep_shapes",
+  "fetched_utc": "2026-11-28T11:38:19.109997+00:00",
+  "http_status": 200,
+  "url": "https://data.ny.gov/resource/bzwk-3hb4.csv?%24select=route_id%2Cdirection_id%2Cdirection%2Cshape_id%2Cgeometry%2Cvalid_from%2Cvalid_to&%24where=route_id%3D%27M21%27+AND+bundle%3D%272024Sep%27&%24order=direction_id%2Cshape_id%2Cvalid_from%2Cvalid_to&%24limit=10000",
+  "sha256": "93f05f22c7cd2d810799ffaabfa1e863f4fa1a3a15d76baa0410003fd45d30b3",
+  "repeat_sha256": "93f05f22c7cd2d810799ffaabfa1e863f4fa1a3a15d76baa0410003fd45d30b3",
+  "bytes": 18632,
+  "retrieved_utc": "2026-11-28T11:38:19.109997+00:00"
+}

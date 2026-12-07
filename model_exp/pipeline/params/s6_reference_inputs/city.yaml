@@ -1,0 +1,34 @@
+submission_id: SZU-Manhattan-sprint5-trackB
+team_id: SZU
+model_id: SZU_Manhattan_survey_LODES_AM
+kit_version: v4.0.3
+study_area:
+  name: Manhattan Island, New York, USA
+  model_year: 2024
+  zones: 90
+  core: 47
+  buffer: 30
+  external: 13
+  index: S2 level 13, frozen organizer definition
+crs: EPSG:4326
+periods:
+  AM: {hours: 3, clock: "07:00-10:00"}
+  MD: {hours: 6, clock: "10:00-16:00"}
+  PM: {hours: 3, clock: "16:00-19:00"}
+  NT: {hours: 12, clock: "19:00-07:00"}
+timezone: America/New_York
+units:
+  length: km
+  travel_time: minutes
+  speed: km per hour
+  demand: person trips per weekday or period
+  road_flow: private vehicles per hour
+  link_capacity: vehicles per hour across directional lanes
+assumptions:
+  demand: Based on the 2010-2011 regional household survey, with 2024 LODES primary-job workplace shares on common support.
+  population: 2020 Decennial Census block internal points assigned to S2 cells.
+  observed_modes: Five diary groups; public transit and active mode demand have wider scope than subway, M21 and bikeway routing.
+  assignment: Scenario-specific hourly AM private vehicle demand with diary-based mode shares at the reference conditions, separable BPR with alpha 0.14993144531249997 and beta 4.03195556640625, free-speed proxy from posted limits.
+  coverage: Island-related household trips, with named gateways for external trips. Commercial, visitor and external-to-external through demand have incomplete coverage.
+  transit: Scheduled weekday subway and M21 service, hour starting 08:00 local, October 9 2024.
+runtime_seconds: 27.271

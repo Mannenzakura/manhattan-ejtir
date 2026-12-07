@@ -1,0 +1,356 @@
+{
+  "available": 68,
+  "train": 33,
+  "test": 35,
+  "classes": {
+    "slow": 41,
+    "other": 27,
+    "insufficient": 1
+  },
+  "train_counts": {
+    "slow": 14,
+    "other": 19
+  },
+  "test_counts": {
+    "slow": 27,
+    "other": 8
+  },
+  "bounds_veh_h": {
+    "all": [
+      1308,
+      2093
+    ],
+    "slow": [
+      1607,
+      2093
+    ],
+    "other": [
+      1308,
+      2030
+    ]
+  },
+  "scores": {
+    "conditional": {
+      "tested": 35,
+      "in_range": 30,
+      "mean_band_width_veh_h": 539.9428571428572,
+      "mean_band_center_mae_veh_h": 155.77142857142857
+    },
+    "unconditional": {
+      "tested": 35,
+      "in_range": 33,
+      "mean_band_width_veh_h": 785,
+      "mean_band_center_mae_veh_h": 254.72857142857143
+    }
+  },
+  "facility": "Queens Midtown Tunnel, eastbound to Queens",
+  "toll_source": "MTA Bridges and Tunnels, facility 27",
+  "probe_source": "NYC DOT, owner NYC_DOT_LIC, corridor 4456511",
+  "eligible_weekdays": 23,
+  "eligible_hours": 69,
+  "primary_travel_time_cutoff_seconds": 300,
+  "minimum_measured_slots": 9,
+  "total_flow_veh_h": 1907.7246376811595,
+  "car_class_veh_h": 1682.8260869565217,
+  "daily_full_am_all_vehicle_range": [
+    1373.6666666666667,
+    2054
+  ],
+  "model_household_auto_veh_h": 1661.4047007232132,
+  "selected_gmns_link": "5361",
+  "accepted_interior_deciles": 5,
+  "geometry": [
+    {
+      "longitude_decile": 1,
+      "longitude": -73.971609001,
+      "within_60m": true,
+      "observed_geometry_lat": 40.745759359346664,
+      "gmns_lat": 40.745926774500035,
+      "north_south_offset_m": 18.616565054810508,
+      "model_link": "11082",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 2,
+      "longitude": -73.96962800200001,
+      "within_60m": false,
+      "observed_geometry_lat": 40.746034812540955,
+      "gmns_lat": 40.74787542969833,
+      "north_south_offset_m": 204.67662790035206,
+      "model_link": "6800",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 3,
+      "longitude": -73.967647003,
+      "within_60m": false,
+      "observed_geometry_lat": 40.745664709694026,
+      "gmns_lat": 40.74731898027306,
+      "north_south_offset_m": 183.95488838829692,
+      "model_link": "6759",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 4,
+      "longitude": -73.965666004,
+      "within_60m": false,
+      "observed_geometry_lat": 40.74499950733438,
+      "gmns_lat": 40.746135515930085,
+      "north_south_offset_m": 126.32415584272394,
+      "model_link": "6756",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 5,
+      "longitude": -73.963685005,
+      "within_60m": false,
+      "observed_geometry_lat": 40.74405180524548,
+      "gmns_lat": 40.744638596039586,
+      "north_south_offset_m": 65.25113630418673,
+      "model_link": "7262",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 6,
+      "longitude": -73.961704006,
+      "within_60m": true,
+      "observed_geometry_lat": 40.74310410315659,
+      "gmns_lat": 40.74305922395273,
+      "north_south_offset_m": 4.990567469513962,
+      "model_link": "7262",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 7,
+      "longitude": -73.95972300700001,
+      "within_60m": true,
+      "observed_geometry_lat": 40.742411577624196,
+      "gmns_lat": 40.74229601591528,
+      "north_south_offset_m": 12.850462031548204,
+      "model_link": "13704",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 8,
+      "longitude": -73.957742008,
+      "within_60m": true,
+      "observed_geometry_lat": 40.74196994037611,
+      "gmns_lat": 40.74186287011658,
+      "north_south_offset_m": 11.90621285988982,
+      "model_link": "7815",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    },
+    {
+      "longitude_decile": 9,
+      "longitude": -73.955761009,
+      "within_60m": true,
+      "observed_geometry_lat": 40.74159224895644,
+      "gmns_lat": 40.74151095938492,
+      "north_south_offset_m": 9.039400352861549,
+      "model_link": "5361",
+      "eastbound_lanes": "2",
+      "modeled_household_auto_vph": 1661.4047007232132
+    }
+  ],
+  "source_corridor_transcom_id": 4456511,
+  "source_corridor_shape_length_km": 1.7910615806895143,
+  "publisher_vs_local_hour_rows": 155,
+  "source_valid_unique_slots": 1831,
+  "threshold_sensitivity": {
+    "240": {
+      "available": 68,
+      "train": 33,
+      "test": 35,
+      "classes": {
+        "slow": 50,
+        "other": 18,
+        "insufficient": 1
+      },
+      "train_counts": {
+        "slow": 18,
+        "other": 15
+      },
+      "test_counts": {
+        "slow": 32,
+        "other": 3
+      },
+      "bounds_veh_h": {
+        "all": [
+          1308,
+          2093
+        ],
+        "slow": [
+          1607,
+          2093
+        ],
+        "other": [
+          1308,
+          2030
+        ]
+      },
+      "scores": {
+        "conditional": {
+          "tested": 35,
+          "in_range": 31,
+          "mean_band_width_veh_h": 506.22857142857146,
+          "mean_band_center_mae_veh_h": 129.9142857142857
+        },
+        "unconditional": {
+          "tested": 35,
+          "in_range": 33,
+          "mean_band_width_veh_h": 785,
+          "mean_band_center_mae_veh_h": 254.72857142857143
+        }
+      }
+    },
+    "360": {
+      "available": 67,
+      "train": 33,
+      "test": 34,
+      "classes": {
+        "other": 64,
+        "slow": 3,
+        "insufficient": 1,
+        "ambiguous": 1
+      },
+      "train_counts": {
+        "other": 32,
+        "slow": 1
+      },
+      "test_counts": {
+        "other": 32,
+        "slow": 2
+      },
+      "bounds_veh_h": {
+        "all": [
+          1308,
+          2093
+        ],
+        "slow": [
+          1984,
+          1984
+        ],
+        "other": [
+          1308,
+          2093
+        ]
+      },
+      "scores": {
+        "conditional": {
+          "tested": 34,
+          "in_range": 30,
+          "mean_band_width_veh_h": 738.8235294117648,
+          "mean_band_center_mae_veh_h": 249.38235294117646
+        },
+        "unconditional": {
+          "tested": 34,
+          "in_range": 32,
+          "mean_band_width_veh_h": 785,
+          "mean_band_center_mae_veh_h": 258.47058823529414
+        }
+      }
+    }
+  },
+  "toll_hour_label_sensitivity": {
+    "-1": {
+      "available": 68,
+      "train": 33,
+      "test": 35,
+      "classes": {
+        "slow": 41,
+        "other": 27,
+        "insufficient": 1
+      },
+      "train_counts": {
+        "slow": 14,
+        "other": 19
+      },
+      "test_counts": {
+        "slow": 27,
+        "other": 8
+      },
+      "bounds_veh_h": {
+        "all": [
+          1211,
+          2093
+        ],
+        "slow": [
+          1551,
+          2093
+        ],
+        "other": [
+          1211,
+          2080
+        ]
+      },
+      "scores": {
+        "conditional": {
+          "tested": 35,
+          "in_range": 33,
+          "mean_band_width_veh_h": 616.7428571428571,
+          "mean_band_center_mae_veh_h": 178.0
+        },
+        "unconditional": {
+          "tested": 35,
+          "in_range": 33,
+          "mean_band_width_veh_h": 882,
+          "mean_band_center_mae_veh_h": 215.65714285714284
+        }
+      }
+    },
+    "1": {
+      "available": 68,
+      "train": 33,
+      "test": 35,
+      "classes": {
+        "slow": 41,
+        "other": 27,
+        "insufficient": 1
+      },
+      "train_counts": {
+        "slow": 14,
+        "other": 19
+      },
+      "test_counts": {
+        "slow": 27,
+        "other": 8
+      },
+      "bounds_veh_h": {
+        "all": [
+          1355,
+          2093
+        ],
+        "slow": [
+          1508,
+          2080
+        ],
+        "other": [
+          1355,
+          2093
+        ]
+      },
+      "scores": {
+        "conditional": {
+          "tested": 35,
+          "in_range": 31,
+          "mean_band_width_veh_h": 609.9428571428572,
+          "mean_band_center_mae_veh_h": 203.71428571428572
+        },
+        "unconditional": {
+          "tested": 35,
+          "in_range": 33,
+          "mean_band_width_veh_h": 738,
+          "mean_band_center_mae_veh_h": 217.71428571428572
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "osm_sha256": "afabf8d2412412bf386680c520a039703783f4ae12cea52613cf627b8e9b4380",
+  "highway_ways": 183,
+  "explicit_numeric_mph": 96,
+  "eligible_named_ways_in_snapshot": 85,
+  "explicit_sign_type": 2,
+  "complete_link_bbox": 182,
+  "results": {
+    "unmatched": 86,
+    "static_explicit_match": 63,
+    "conflicting_speed_or_conditions": 5,
+    "short_link_under_15m": 28
+  },
+  "matched_segments": 50,
+  "matched_street_names": [
+    "5 AVENUE",
+    "7 AVENUE",
+    "AVENUE OF THE AMERICAS",
+    "EAST 40 STREET",
+    "EAST 41 STREET",
+    "EAST 42 STREET",
+    "EAST 45 STREET",
+    "EAST 46 STREET",
+    "MADISON AVENUE",
+    "PARK AVENUE",
+    "VANDERBILT AVENUE",
+    "WEST 37 STREET",
+    "WEST 42 STREET",
+    "WEST 47 STREET"
+  ],
+  "matched_osm_ways": 50,
+  "identical_posted_mph": 63,
+  "mean_absolute_posted_difference_mph": 0.0,
+  "matched_speed_pairs_mph": {
+    "25.0/25.0": 63
+  },
+  "matched_with_explicit_sign_source_tag": 0,
+  "physical_input_fields": [
+    "link_id",
+    "segment_id",
+    "street",
+    "geometry",
+    "free_speed_source",
+    "posted_or_imputed_mph",
+    "free_speed_kph"
+  ],
+  "model_fields_sha256": "6de7a10f19459cc851d7ce4a15b56865587ded0b482eb6b88899684fa509fd15"
+}

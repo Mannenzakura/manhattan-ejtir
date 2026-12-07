@@ -1,0 +1,10 @@
+{
+  "source": "m21_20241009_service",
+  "fetched_utc": "2026-11-28T11:38:19.681282+00:00",
+  "http_status": 200,
+  "url": "https://data.ny.gov/resource/udt9-hvjq.csv?%24select=route_id%2Cdirection%2Cshape_id%2Ctrip_type%2Cstop_sequence%2Cstop_id%2Cschedule_time%2Corigin%2Cdestination%2Crevenue_stop%2Ctimepoint%2Cboarding%2Calighting%2Cdistance_from_start%2Cblock_id%2Cbundle&%24where=route_id%3D%27M21%27+AND+schedule_date%3D%272024-10-09T00%3A00%3A00%27+AND+schedule_time%3E%3D%272024-10-09T06%3A00%3A00%27+AND+schedule_time%3C%272024-10-09T11%3A00%3A00%27+AND+revenue_stop%3D%271%27&%24order=direction%2Cblock_id%2Cschedule_time%2Cstop_sequence%2Cstop_id&%24limit=10000",
+  "sha256": "8c1882f6c51989a7a621ba02b5b98bff278e73cb480fe8264d863d108fc863b3",
+  "repeat_sha256": "8c1882f6c51989a7a621ba02b5b98bff278e73cb480fe8264d863d108fc863b3",
+  "bytes": 20192,
+  "retrieved_utc": "2026-11-28T11:38:19.681282+00:00"
+}

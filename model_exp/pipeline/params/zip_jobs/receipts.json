@@ -1,0 +1,14 @@
+[
+  {
+    "file": "tracts.geojson",
+    "bytes": 398848,
+    "sha256": "96d840bebc246018aecfc5ef98e69d7aad191f6faacca23ccbb4e2e2c5621a4d",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/0/query?where=STATE%3D%2736%27+AND+COUNTY%3D%27061%27&outFields=GEOID&returnGeometry=true&outSR=4326&orderByFields=GEOID&f=geojson"
+  },
+  {
+    "file": "pluto.json",
+    "bytes": 5561335,
+    "sha256": "fcd3bc6743759f04d1ce03105bdc53e5dfdc2a438571ef8f8dfee670ba8f55cd",
+    "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Clatitude%2Clongitude%2Cbldgarea%2Cresarea%2Cversion&%24where=borough%3D%27MN%27+AND+longitude+IS+NOT+NULL+AND+latitude+IS+NOT+NULL&%24order=bbl&%24limit=50000"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "acs_workers": 749303,
+  "commute_tv": {
+    "core_home_cells": 0.02128297181034885,
+    "core_plus_nonportal_buffer": 0.029192264848535716
+  },
+  "complete_direction_days": 61,
+  "eligible_direction_days": 88,
+  "gateway_period_mean_absolute_difference_pp": {
+    "-1": 9.451353840560706,
+    "0": 9.405744465893832,
+    "1": 9.224639047266475
+  },
+  "n_raw_tunnel_hours": 2829
+}

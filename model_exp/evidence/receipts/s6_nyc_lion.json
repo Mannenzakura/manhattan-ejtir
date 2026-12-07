@@ -1,0 +1,10 @@
+{
+  "source": "nyc_lion",
+  "url": "https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/lion/nyclion_24d.zip",
+  "checksum": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+  "bytes": 46173392,
+  "fetched_utc": "2026-11-28T16:34:26.541576+00:00",
+  "http_status": 200,
+  "status": 200,
+  "detail": "Full publisher fetch observed in review/source_refetch.csv; native reference is recorded."
+}

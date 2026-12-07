@@ -1,0 +1,8 @@
+{
+  "adopt_parameters": false,
+  "test_sha": "a372a1a2faf71cb91e7890d69afa41f89746ebfe2bc461ca32df9891bfeeedaf",
+  "selection_locked_sha": "0a763c889f8a4c9d7a2e0a0f882e0221af7551920aa316f4b3c4aa1c2f29fd24",
+  "selected_case": "case00",
+  "reference_case": "case00",
+  "retained_case": "case00"
+}

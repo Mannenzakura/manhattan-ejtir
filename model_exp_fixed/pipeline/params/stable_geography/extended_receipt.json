@@ -1,0 +1,6 @@
+{
+  "checksum": "ccf6bbdc0219322ca6cf075b0baabbd237ddc853fb1e830e5d74c4f409c80c92",
+  "url": "https://download.geofabrik.de/north-america/us/new-york/new-york-261101.osm.pbf",
+  "archive_checksum": "08e1f52bbb7c2c349bbfc8c5afad0e45092139be71ba6103473ce30d7127582c",
+  "crop": "full geometry for named, explicitly tagged roads intersecting the declared rectangle, generated with midtown_extract.py"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://www.nymtc.org/sites/default/files/rfp/AnalysisFiles.zip",
+  "bytes": 18905442,
+  "checksum": "c43320aae74988e2bfbd145d7f2870921e9dc1dc92a99da750e0b4dec85e0dd1",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28T12:46:11.0178893+00:00",
+  "detail": "Official publisher original fetched again with OpenCity/1.0. Byte hash matches original pinned acquisition."
+}

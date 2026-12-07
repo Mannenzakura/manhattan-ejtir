@@ -1,0 +1,4 @@
+road_class,triangle_count_sites,triangle_count_per_site,triangle_assigned_per_site,manhattan_am_household_mean,manhattan_directed_links
+Arterial,1556,8996.932519280206,8778.875199544987,84.55360725137862,100
+MajorArterial,768,25458.684895833332,24887.549250598957,60.8988347405663,7
+MajorCollector,272,5369.117647058823,5139.777904595589,12.72201029459226,13

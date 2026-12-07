@@ -1,0 +1,9 @@
+{
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/ny_xwalk.csv.gz",
+  "checksum": "c542fc2af8a86d3f1fed5942bd496a4edea11e7c39a7821679546fc79f69792c",
+  "bytes": 5210370,
+  "fetched_utc": "2026-11-28T05:56:28.540590+00:00",
+  "http_status": 200,
+  "etag": null,
+  "last_modified": "Wed, 14 Oct 2026 18:09:21 GMT"
+}

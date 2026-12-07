@@ -1,0 +1,43 @@
+{
+  "ada_county_csv_sha256": "753e15af0f0db8b276df8cc91aba577256fc27c839d6144d17410b6a1cf4b6b7",
+  "2024_25_gdb_zip_sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+  "2024_gdb_two_actual_downloads": [
+    {
+      "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+      "attempt": 1,
+      "utc": "2026-11-28T16:36:55.927197+00:00",
+      "status": 200,
+      "resolved": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+      "type": "application/x-zip-compressed",
+      "sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+      "bytes": 52681556,
+      "seconds": 75.38
+    },
+    {
+      "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+      "attempt": 2,
+      "utc": "2026-11-28T16:38:11.307082+00:00",
+      "status": 200,
+      "resolved": "https://www.dot.ny.gov/divisions/engineering/technical-services/hds-respository/Tab/GDB_Shapefile_AADT_2024-2025.gdb.zip",
+      "type": "application/x-zip-compressed",
+      "sha256": "60e06be25df42d681be5b42eac89040d2904cb95c79c301c7f795c2b3f2b3a2d",
+      "bytes": 52681556,
+      "seconds": 75.98
+    }
+  ],
+  "geo_and_filter_controls": {
+    "section_support.csv": "c8b516ed4e79ec28ea26d759778e7108c213753c1c7d7d5ce103a44acb9a54d1",
+    "section_disposition.csv": "0931d578a811047a8a7fbfafef5bf5d12e301989e3ae5a6adedad5f6b6b7c3b0",
+    "section_overlay.py": "1e9ed700be7ed6af7478df750c1c6114cbf3d91da17afce6358483e5f231b3a4"
+  },
+  "official_county_feed_years": [
+    "\"aadt_year\",\"count_1\"",
+    "\"2019\",\"60321\"",
+    "\"2018\",\"60321\"",
+    "\"2017\",\"60321\"",
+    "\"2016\",\"60321\"",
+    "\"2015\",\"60321\"",
+    "\"2014\",\"60321\""
+  ],
+  "2024_county_socrata_rows": 0
+}

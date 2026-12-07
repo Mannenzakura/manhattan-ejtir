@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/sequence-based-SF/data/5_year_seq_by_state/NewYork/Tracts_Block_Groups_Only/g20215ny.csv",
+  "filename": "g20215ny.csv",
+  "sha256": "1c39d89caf596acdca6580c50659b31dbe776cd12b428033bff612bddd24ce39",
+  "bytes": 4670801,
+  "accessed_utc": "2026-11-28T11:16:42.098130+00:00",
+  "http_status": 200,
+  "identical_refetch": true
+}

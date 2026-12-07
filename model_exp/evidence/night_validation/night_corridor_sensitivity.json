@@ -1,0 +1,10 @@
+{
+  "held_out_corridors": 31,
+  "constituent_directed_links": 134,
+  "link_level_nmae": 0.22091492,
+  "corridor_harmonic_mean_nmae": 0.29770117,
+  "single_link_subset_n": 15,
+  "single_link_subset_nmae": 0.40453457,
+  "mean_observed_corridor_kph": 29.2319,
+  "mean_modeled_corridor_kph": 24.9338
+}

@@ -1,0 +1,32 @@
+{
+  "classes": {
+    "n": 105,
+    "road_ids": 27,
+    "road_names": 25,
+    "classes": 3,
+    "urban_nmae": 0.161764402336574,
+    "downtown_nmae": 0.17329967632270016
+  },
+  "one_per_road": {
+    "n": 27,
+    "road_ids": 27,
+    "road_names": 25,
+    "classes": 3,
+    "urban_nmae": 0.16556184966453738,
+    "downtown_nmae": 0.1722131441552748
+  },
+  "historical_hpms": {
+    "intervals": 217,
+    "routes": 207,
+    "model_median": 790.0,
+    "historical_median": 1236.0,
+    "nmae": 0.37352383894164665
+  },
+  "documents": {
+    "14_feis.pdf": "b9687313c26f23e2e872a051b449c9f9eb4c413c696c8d520f52be0e83839468",
+    "www1.nyc.gov.bin": "1675b25066becdb3da3dc348d271c79fb1b6c584973b614b0be63820199ccd9c",
+    "hudson_yards.pdf": "e2d9b51b7d9957b987360edde5db3d9bd0d8c2a7685a414451a3993b0e582b5b",
+    "nycdot_field.pdf": "b2fcd296e2eb567ee19e85204c639049ec79be7ad73df14de5898292d927346b"
+  },
+  "evidence_status": "TRMG2 measures class transfer with no Manhattan per-link capacities. HPMS actual interval-level estimates are on data.transportation.gov, outside v4.0.3 registry. Preserve all local rows for independent review."
+}

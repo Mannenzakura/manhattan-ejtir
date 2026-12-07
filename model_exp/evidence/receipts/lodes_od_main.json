@@ -1,0 +1,8 @@
+{
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_main_JT01_2024.csv.gz",
+  "bytes": 42011759,
+  "checksum": "467be5e20418293c70330be4e065bc803c0ef30f2d7f02da4ec1a42e06bfa98c",
+  "fetched_utc": "2026-11-28T07:32:44.544187+00:00",
+  "http_status": 200,
+  "detail": "Complete statewide compressed original recorded; all original 36061 workplace rows embedded losslessly in pipeline/params/ny_work_od."
+}

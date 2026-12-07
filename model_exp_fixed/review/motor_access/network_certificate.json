@@ -1,0 +1,88 @@
+{
+  "scope": "Current motor graph; the numbered sprint network directories retain their historical model snapshots. The 13,325-row retained_physical_links.csv is the backbone BEFORE access exclusions. Raw municipal records are preserved. The current release excludes all eight primitive directions of these four LION segment identities.",
+  "segments": {
+    "0315141": "CENTRAL PARK BOW BRIDGE",
+    "0315144": "CENTRAL PARK BOW BRIDGE",
+    "0347161": "PEDESTRIAN OVERPASS",
+    "0347164": "PEDESTRIAN OVERPASS"
+  },
+  "removed_macro_ids": [
+    "46198",
+    "46199",
+    "48038",
+    "48039"
+  ],
+  "removed_primitive_ids": [
+    "16198",
+    "16199",
+    "16200",
+    "16201",
+    "18038",
+    "18039",
+    "18040",
+    "18041"
+  ],
+  "nodes": 5882,
+  "links_total": 8407,
+  "physical_directions": 7965,
+  "active_primitive_directions": 13317,
+  "centroid_connectors": 442,
+  "official_gate_summary": "8 of 8 passed",
+  "gate_warnings": [],
+  "local_stage1": 53.71,
+  "local_network_points": 18.71,
+  "local_v_diagnostic": 13.25,
+  "relative_gap_true": 0.00178034,
+  "model_sha256": {
+    "link.csv": "ba47a3e728b7315d4aadbfaa2ede542a5a779f11909f516bfe0dbe7ecbbcb88c",
+    "link_flow.csv": "6db8e53ebd0ca53b19b06e4511209949902eec23e06b9f53103f1a33cddbcb57",
+    "modes/bicycle/link.csv.gz": "284d4034542abf70c0757668192d875bae96bf44000412ae8abecef2f54a9ddc",
+    "modes/bicycle/node.csv.gz": "478a2c4b17b4d5aca4fe5cbdffd6013c1d48818223e5d77a42d02e39026f524c",
+    "modes/bicycle/zone_connector.csv.gz": "83336abe2b4152ffc74daa1d6c5952beba63c4ba8fea8fb4ca81451024e26227",
+    "modes/pedestrian/link.csv.gz": "35584e5a9a9179064cc19609562bd221d0416b9ef01f2843609610343f3cb7b6",
+    "modes/pedestrian/node.csv.gz": "b6517b90775084c8e68c263e05cbb5676bdd1ba5c5bacd78b3b82d79a64c6a8e",
+    "modes/pedestrian/zone_connector.csv.gz": "772027749290651cd9217ac2168c895594b080784f4cc141fa6e96a582e57d18",
+    "modes/transit/link.csv.gz": "38fe364d5d2a382f1ede5c38b5b9d95bde1bff7745de9cba44a87a71e850fb22",
+    "modes/transit/node.csv.gz": "539775850b1da704221d147aa207993798d1c9a9e9037eca0986a85000d50a85",
+    "modes/transit/zone_connector.csv.gz": "e40ecdf78fa11df4f7ba285d7242325434a0f070d3e1eb5477e48530f641f64a",
+    "no_through_nodes.csv": "46c8b835f670927ee4a99a49a75d2dc577cc274eee54f9f993375f24aeacca19",
+    "node.csv": "771816a4d3d5a84863b7857b1e79db44c89c06c5784a48ee333d0dc77072a608",
+    "od_daily_by_purpose.csv": "fbf9ccce0464ac37e3154b12ebe852cb85fe8c3b02c4b959e28d2f666963d07e",
+    "od_daily_by_purpose_mode.csv": "dadf2819034080ea7404733668f2aafde50d81477d5afd3376fba1130ecc5a37",
+    "od_period.csv": "10862f07123e025b4a8c473187d5ae92003e10cab258757ae3de37502db33a52",
+    "od_time.csv": "5394d9459d84899e1493cdbcd6f9a57eef17f9937203eafe87c5d325e068187e",
+    "path_flow.csv": "2aafca2d8f930821e6b53efeee99c1959941f3d12240eb1008830c544dcf4b9a",
+    "path_link.csv": "17a968e31131d682e827c5046f36fd58342628459bc55705c27b59632bdb40fe",
+    "trip_generation.csv": "4d6e172b9514053da4bb58e3f46693b5c7474159fb6241d32ef92fb254ace03f",
+    "zone.csv": "a7ce68493b0eaea5e107605c4404b57ce18ac8b020e9f2671afbc1b3c4fb50ff",
+    "zone_connector.csv": "559cc2e5730236ee2c1c8e5ed29439384985730fd000f21808200f9a7eec8686",
+    "zone_definition.csv": "a1b1926822bd83f087a8b665360f4ea783f03ef8f35127542ac2395cbc5d4236"
+  },
+  "gmns_control_sha256": "1b3f259ebef72f9f297c7244bcad254ed762715044fddabe55a7126ac93650b8",
+  "stage_report_sha256": "1c01e26c9277de10bdc5057bdaf58878e6d657ba23848add7e6761b4d83f6907",
+  "reachable_pairs_no_intermediate_centroid": 8100,
+  "all_removed_links_had_zero_flow_before": true,
+  "removed_links_referenced_in_base_path_incidence": 0,
+  "all_road_V_reference_intersections_empty": true,
+  "behavioral_response_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "road_vkt_per_am_hour": 375412.97973561956,
+  "total_vkt_with_connectors_per_am_hour": 419922.6012502098,
+  "excluded_physical_nodes": [
+    "12780",
+    "12781",
+    "13615",
+    "13617"
+  ],
+  "submitted_path_pool_gap": 0.00193612,
+  "parking_terminal": {
+    "link_id": 7150,
+    "source_segment": "0143811_W",
+    "terminal_node": 70007150,
+    "am_household_vph": 0,
+    "through_paths_using_link": 0,
+    "scope": "Access is for parking customers. No garage-demand category is estimated."
+  }
+}

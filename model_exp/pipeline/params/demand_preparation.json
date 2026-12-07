@@ -1,0 +1,34 @@
+{
+  "survey_record_count": {
+    "county_touching_records": 19999
+  },
+  "raw_weight_accounting": {
+    "county_touching_weight": 11242790.818780964,
+    "no_located_island_end": 720494.5400252338,
+    "unmapped_external_or_unlocated_end": 605173.1015180016
+  },
+  "mapped_records": 17499,
+  "mapped_person_weight": 9917123.177237721,
+  "mapped_weight_by_observed_direction": {
+    "inbound": 2046728.347655239,
+    "outbound": 2039189.007828517,
+    "within": 5831205.821753971
+  },
+  "mapped_weight_by_household_county": {
+    "resident_elsewhere_or_unreported": 4926362.436414573,
+    "New_York_County_resident": 4990760.7408232195
+  },
+  "unmapped_end_breakdown": {
+    "off_island_New_York_County_tract": 577328.3105805047,
+    "unlocated_tract": 6988.194260719738,
+    "unsupported_county_market": 20856.59667677826
+  },
+  "input_fingerprints": {
+    "household_survey/raw/CSV.zip": "f87c5e3953030fb66d539e2f4e36d44bd23da2b1249a6bcb9c7957a6fa9ccee4",
+    "optimization/demand/raw/Gaz_tracts_national.zip": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b",
+    "commute_s2/commuting_od_screen.csv": "3dfbc02b6ee3a9881ff58f736861cc6adb65947992376281894ba5d821fba38e",
+    "official_kit/v4.0.3/OpenCity_Round2/docs/public/study_areas/manhattan_zone_definition.csv": "a1b1926822bd83f087a8b665360f4ea783f03ef8f35127542ac2395cbc5d4236",
+    "official_kit/v4.0.3/OpenCity_Round2/docs/public/study_areas/study_areas.json": "c3525ae657d0ab292248d2ad02ffc7e7dd47a73ec02bbd357b1229371e55eadb",
+    "official_kit/v4.0.3/OpenCity_Round2/docs/public/study_areas/manhattan_boundary.geojson": "73a7028d412b0bf2d78da083349dc40c9656778c3432510c1b960c74f51376fa"
+  }
+}

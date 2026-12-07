@@ -1,0 +1,19 @@
+{
+  "data_set": "NYC DOT Traffic Speeds NBEAM, Socrata i4gi-tjb9",
+  "local_timezone": "America/New_York",
+  "corridors": [4616328, 4616329, 4616332, 4616333],
+  "calibration": ["2024-10-02", "2024-10-16"],
+  "test": ["2024-10-23", "2024-10-30"],
+  "diagnostic": ["2024-10-09"],
+  "windows": {"night": [2,5], "am": [7,10]},
+  "minutes_per_slot": 5,
+  "minimum_eligible_slots": 18,
+  "label": "Arithmetic mean travel_time seconds / 60 across available distinct five-minute slots; measured corridor time.",
+  "simultaneous_rows": "Within each clock slot average the eligible rows; weight each occupied slot equally. Reject exact duplicate corridor timestamps.",
+  "primary_quality_rule": "status == 0, speed > 0 and travel_time > 0",
+  "sensitivity_quality_rule": "speed > 0 and travel_time > 0 regardless of status",
+  "geometry": "Verify every distinct daily source geometry against the same directed October 9 raw reference and its frozen named directed matched LION chain.",
+  "am_benchmark": "Use the median of the two eligible calibration-day AM period averages at the same corridor. Suppress estimate when either date has fewer than 18 distinct populated slots. Test dates and diagnostic date do not enter fitting.",
+  "static_comparison": "Use the unchanged AM assignment time and, at night, the unchanged sum of uncongested link times along the same fractional directed chain.",
+  "reporting": "Per corridor/day times and paired absolute error in minutes. Secondary full-positive re-fit uses only October 2 and 16. Every eligible corridor-day has equal weight. No model fitting across corridors, capacity changes or network-wide claims."
+}

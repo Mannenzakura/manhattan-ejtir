@@ -1,0 +1,11 @@
+{
+  "county_published_zips": 106,
+  "with_area": 69,
+  "postal_employees": 2324365,
+  "employees_in_zips_with_geometry": 2216486,
+  "postal_job_coverage": 0.9535877540747688,
+  "no_floor_fallback_zips": [],
+  "lots": 42065,
+  "cells_above_99pct_geometry": 25,
+  "cells_above_90pct_geometry": 34
+}

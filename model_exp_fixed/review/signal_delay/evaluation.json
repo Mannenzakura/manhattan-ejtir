@@ -1,0 +1,142 @@
+{
+  "training": {
+    "entities": 11,
+    "link_days": 20,
+    "baseline": {
+      "NMAE": 1.1344556531126948,
+      "MAE_kph": 21.25544346263522
+    },
+    "fitted": {
+      "NMAE": 0.41388862998965514,
+      "MAE_kph": 7.754720381034361
+    }
+  },
+  "november": {
+    "entities": 15,
+    "link_days": 29,
+    "baseline": {
+      "NMAE": 1.164906404526767,
+      "MAE_kph": 21.634444779811865
+    },
+    "fitted": {
+      "NMAE": 0.466627444343256,
+      "MAE_kph": 8.66612599789938
+    }
+  },
+  "december": {
+    "entities": 17,
+    "link_days": 31,
+    "baseline": {
+      "NMAE": 1.111858182151931,
+      "MAE_kph": 21.05842879583002
+    },
+    "fitted": {
+      "NMAE": 0.49318372513877695,
+      "MAE_kph": 9.34082648831735
+    }
+  },
+  "paired_official_december_speed": {
+    "baseline": {
+      "value": 1.1118581821117945,
+      "basis": "recomputed normalised_mae over 17 common entities",
+      "meta": {
+        "scale": "one_minus",
+        "coverage": 0.085,
+        "coverage_basis": "entity_count",
+        "coverage_measure": 17.0,
+        "coverage_detail": "17 compared entities against a full-credit sample of 200",
+        "n_compared": 17,
+        "comparison_unit": "entities",
+        "identical_share": 0.0,
+        "full_credit_level": 200.0
+      }
+    },
+    "fitted": {
+      "value": 0.49318372511687125,
+      "basis": "recomputed normalised_mae over 17 common entities",
+      "meta": {
+        "scale": "one_minus",
+        "coverage": 0.085,
+        "coverage_basis": "entity_count",
+        "coverage_measure": 17.0,
+        "coverage_detail": "17 compared entities against a full-credit sample of 200",
+        "n_compared": 17,
+        "comparison_unit": "entities",
+        "identical_share": 0.0,
+        "full_credit_level": 200.0
+      }
+    }
+  },
+  "atr_context_train": {
+    "entities": 10,
+    "baseline": 0.7231223959249441,
+    "fitted": 0.6636728608233936
+  },
+  "atr_context_test": {
+    "entities": 10,
+    "baseline": 0.8622784576554638,
+    "fitted": 0.7771668893570235
+  },
+  "overlapping_historical_33_descriptive_only": {
+    "entities": 33,
+    "link_days": 33,
+    "baseline": {
+      "NMAE": 1.2484900356326545,
+      "MAE_kph": 22.20812497973287
+    },
+    "fitted": {
+      "NMAE": 0.4870724613115959,
+      "MAE_kph": 8.664038787872808
+    }
+  },
+  "baseline_official": {
+    "gate_summary": "8 of 8 passed",
+    "gates_failed": [],
+    "gates_warned": [],
+    "stage1": 53.27,
+    "D_demand_consistency": 20.0,
+    "N_network_quality": 18.27,
+    "E_evidence_completeness": 15.0,
+    "V": 5.72,
+    "speed_component": {
+      "comparisons": 1,
+      "agreement": 0.0,
+      "coverage": 0.165,
+      "v": 0.0,
+      "weight": 3.0
+    }
+  },
+  "fit_official": {
+    "gate_summary": "8 of 8 passed",
+    "gates_failed": [],
+    "gates_warned": [],
+    "stage1": 53.27,
+    "D_demand_consistency": 20.0,
+    "N_network_quality": 18.27,
+    "E_evidence_completeness": 15.0,
+    "V": 5.79,
+    "speed_component": {
+      "comparisons": 1,
+      "agreement": 0.5068,
+      "coverage": 0.085,
+      "v": 0.0431,
+      "weight": 3.0
+    }
+  },
+  "gap": 0.00175702,
+  "same_agency_exclusion_sensitivity": {
+    "V_without_speed": 5.7187,
+    "heldout_speed_weight": 3.0,
+    "remaining_weight": 14.0,
+    "same_publisher_dataset": "NYC DOT 7ank-n7rd; spatial and date holdout within the same public observation system."
+  },
+  "threshold_checks": {
+    "december_target": false,
+    "november_improved": true,
+    "december_improved": true,
+    "atr_no_deterioration": true,
+    "gap_met": true,
+    "no_warning_or_gate_failure": true,
+    "stage1_preserved": true
+  }
+}

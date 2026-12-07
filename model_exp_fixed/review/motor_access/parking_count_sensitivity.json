@@ -1,0 +1,11 @@
+{
+  "aadt_links": 2681,
+  "aadt_unique_sections": 288,
+  "zero_model_links": 905,
+  "observed_weight_share_model_zero": 0.12129153393235034,
+  "spearman_without_zero_model_links": 0.6104250353745776,
+  "rank_on_all_edges": 0.61548218,
+  "equal_section_length_weighted_mean_rank": 0.57154419,
+  "one_per_section_midpoint_rank": 0.53086646,
+  "scope": "Same full submitted section set; zero modeled household vehicles do not imply no traffic. Nonzero-only values are a sensitivity check and are excluded from scoring."
+}

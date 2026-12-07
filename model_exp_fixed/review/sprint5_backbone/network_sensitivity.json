@@ -1,0 +1,56 @@
+{
+  "centroid_pairs": 8100,
+  "reachable_pairs": 8100,
+  "missing": [],
+  "centroids_excluded_as_intermediate": true,
+  "zone_labels": {
+    "external": 13,
+    "buffer": 30,
+    "core": 47
+  },
+  "physical_edges_A": 20776,
+  "physical_edges_B": 15700,
+  "all_model_edges_B": 16306,
+  "physical_nodes_B": 11472,
+  "centroid_connectors_B": 606,
+  "lane_histogram_B": {
+    "1": 5980,
+    "3": 2619,
+    "2": 5825,
+    "4": 1087,
+    "5": 166,
+    "6": 11,
+    "10": 4,
+    "8": 4,
+    "7": 4
+  },
+  "physical_mode_lane_share": 0.38089171974522296,
+  "protected_attributes_difference_count": 0,
+  "first_attribute_differences": [],
+  "modes_digests": {
+    "bicycle/link.csv.gz": "6ef9bdabab23fc867b43d2a12b4cf77c49a56184eb60e243741391e0afac247c",
+    "bicycle/node.csv.gz": "e4cbe8db56d0e93bff5571b5f3c3023ba39562bc03b22f554cc8965407a06f04",
+    "bicycle/zone_connector.csv.gz": "65c02f2dc277963c81210bbb9e7301083a5b56b99f7d4d6ff24cc7cf4fb22eee",
+    "pedestrian/link.csv.gz": "60c9f2b9f22e5f3ae37f44885f3884d76dff36ad9da298c031df04a4f9c79624",
+    "pedestrian/node.csv.gz": "854f3515e1e98b66d83abb144d83a0cd1a3a5748964f0501ddccacd0eb0a695a",
+    "pedestrian/zone_connector.csv.gz": "979ad7c9818fd58fd3d6fcdce943aeec7512a71fc3fa7914c0eeceaa5b1f5c4c",
+    "transit/link.csv.gz": "38fe364d5d2a382f1ede5c38b5b9d95bde1bff7745de9cba44a87a71e850fb22",
+    "transit/node.csv.gz": "539775850b1da704221d147aa207993798d1c9a9e9037eca0986a85000d50a85",
+    "transit/zone_connector.csv.gz": "e40ecdf78fa11df4f7ba285d7242325434a0f070d3e1eb5477e48530f641f64a"
+  },
+  "mode_changed": [],
+  "demand_changed": [],
+  "assigned_od_keys": 1188,
+  "OD_flow_max_abs_diff": 4.547473508864641e-13,
+  "AM_assigned_household_vehicles_per_hour": 54522.12529849126,
+  "mean_time_minutes_A": 10.62144216154666,
+  "mean_time_minutes_B": 11.008994217964705,
+  "mean_time_difference_minutes": 0.387552056418042,
+  "OD_differences_unweighted_min_median_max_minutes": [
+    -0.135027805393781,
+    0.17712990443460974,
+    5.478041708887668
+  ],
+  "longer_0p1min": 695,
+  "shorter_0p1min": 6
+}

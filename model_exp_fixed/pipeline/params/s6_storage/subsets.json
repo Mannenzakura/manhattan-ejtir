@@ -1,0 +1,20 @@
+{
+  "nj_wac_S000_JT01_2024": {
+    "original_url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/wac/nj_wac_S000_JT01_2024.csv.gz",
+    "original_sha256": "1e13e282aa702cc2709d579a23f4902e235dbd4c68d2ac9f11d23cc8eb8c9be7",
+    "all_rows": 58634,
+    "retained_rows": 101,
+    "file": "nj_wac_S000_JT01_2024.scope.csv.gz",
+    "subset_sha256": "5701e42271097a07a967dead1bab55dea70dd88c65a187b2b6f4b003969e13d9",
+    "predicate": "Original rows and all fields with work block in the 90-zone assignment or the entire New York County. Original row order retained."
+  },
+  "ny_wac_S000_JT01_2024": {
+    "original_url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/wac/ny_wac_S000_JT01_2024.csv.gz",
+    "original_sha256": "b754a4d61437b879108ee4c4bb7c622ec44e3b5db351edab6e4e96d4f040515a",
+    "all_rows": 107786,
+    "retained_rows": 3965,
+    "file": "ny_wac_S000_JT01_2024.scope.csv.gz",
+    "subset_sha256": "6324a26e5b00256e8d056554318bdaab9a899fd3e0041157ec6af2f76df6327c",
+    "predicate": "Original rows and all fields with work block in the 90-zone assignment or the entire New York County. Original row order retained."
+  }
+}

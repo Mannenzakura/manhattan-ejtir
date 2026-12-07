@@ -1,0 +1,16 @@
+{
+  "capacity_n": 111,
+  "capacity_road_ids": 20,
+  "capacity_names": 17,
+  "urban_NMAE": 0.20568025652771416,
+  "downtown_NMAE": 0.1473920226575407,
+  "speed_n": 170,
+  "speed_ways": 157,
+  "speed_names": 42,
+  "speed_policy": 170,
+  "speed_source_exclusions": 0,
+  "sign_NMAE": 0.25,
+  "speed_identical_at_model_precision": 0.0,
+  "capacity_note": "111 matched one-lane directions on 20 New York inventory road IDs. Cross-model transferred North Carolina Urban LOS E per-lane planning rates. NYSDOT class is shared with construction; the TRMG2 numerical parameter table was never used in fitting or generating capacity. Fields cover planning assumptions, not Manhattan field saturation flows. Nearby links share rates. A uniform urban crosswalk was fixed in advance; Downtown sensitivity NMAE 0.1474. Admission of this proxy is subject to Stage 2 review.",
+  "speed_note": "170 precisely matched surface directions in one Lower Manhattan statutory slow zone. A pinned December 17, 2024 OSM minute records the NYC DOT / Vision Zero 20 mph amendment. This is an administrative-map transfer, not a physical spot-speed survey. Its geographic sample is correlated and its December mapping date follows the October model reference; block-by-block installation dates in October are unavailable. Regulatory speeds are compared with model effective speeds at its published 1 km/h precision. No model capacity, volume or speed enters site eligibility. City legal source and OSM map publisher are both identified. The independent overnight sensor row is retained. See evidence/s6_road/speed_geography.csv."
+}

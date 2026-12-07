@@ -1,0 +1,64 @@
+{
+  "scope": "Cross-region planning parameters. Distinct links on the same inventory road share road attributes.",
+  "class_crosswalk": {
+    "14": "MajorArterial",
+    "16": "Arterial",
+    "17": "MajorCollector"
+  },
+  "retained": {
+    "links": 120,
+    "distinct_nysdot_roads": 23,
+    "median_model_veh_h_lane": 790.0,
+    "downtown_median_model_to_los_e": 0.861505,
+    "urban_median_model_to_los_e": 0.782953,
+    "below_both_los_e": 120,
+    "above_both_los_e": 0
+  },
+  "stages": {
+    "submitted": 21388,
+    "physical_prelinked_ris": 706,
+    "unique_lhi_row": 237,
+    "attributes_agree": 223,
+    "names_also_agree": 120
+  },
+  "area_scenarios": [
+    "Downtown",
+    "Urban"
+  ],
+  "median": "explicit None",
+  "alternative_distance_threshold_m": {
+    "5": 112,
+    "12": 120,
+    "20": 120
+  },
+  "by_analogue": {
+    "Arterial": {
+      "links": 100,
+      "distinct_nysdot_roads": 14,
+      "median_model_veh_h_lane": 790.0,
+      "downtown_median_model_to_los_e": 0.861505,
+      "urban_median_model_to_los_e": 0.782953,
+      "below_both_los_e": 100,
+      "above_both_los_e": 0
+    },
+    "MajorArterial": {
+      "links": 7,
+      "distinct_nysdot_roads": 2,
+      "median_model_veh_h_lane": 962.5,
+      "downtown_median_model_to_los_e": 0.85328,
+      "urban_median_model_to_los_e": 0.85328,
+      "below_both_los_e": 7,
+      "above_both_los_e": 0
+    },
+    "MajorCollector": {
+      "links": 13,
+      "distinct_nysdot_roads": 7,
+      "median_model_veh_h_lane": 700.0,
+      "downtown_median_model_to_los_e": 0.770925,
+      "urban_median_model_to_los_e": 0.933333,
+      "below_both_los_e": 13,
+      "above_both_los_e": 0
+    }
+  },
+  "qualification": "NYSDOT urban FC14/16/17 are mapped by hierarchy to the NC model's MajorArterial/Arterial/MajorCollector. Local demand, signal timing and adjustment factors can differ. LOS E provides the capacity comparison and LOS D is shown separately. Distinct NC rates are tested for both area classes. No model parameter was changed and no held-out capacity measurement is claimed."
+}

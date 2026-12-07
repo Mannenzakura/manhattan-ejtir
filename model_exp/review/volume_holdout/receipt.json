@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "evidence/sources/67e42b0a78c313e6_atr_weekday_am_2014_2026.csv": "67e42b0a78c313e6bf9be4fe8b29744591a408a997c228dd8e78122e8fb8ba11",
+    "evidence/sources/7e4be672a48f7720_qmt_toll.csv": "7e4be672a48f7720ca784b6967ded546aebc1f629d86bd5e42a2258bfa5f3330",
+    "model/link_flow.csv": "8be4a4d936b73af47ef2cf31bff8631969c9b92999f57e6af076d139d5b68423",
+    "model/link.csv": "9a9203418876c273b90a5cce3b8d374b70bf4a9f6a2efa289f4b8e06536405c6",
+    "historical_workspace/sprint2/sbo/atr_test.csv": "ff0c6463343bd4bf7aecf8a1ea5316ac5318a0add1c011c10c53bf77a1432c94",
+    "historical_workspace/sprint2/sbo/atr_train.csv": "7bae586775e7a0f7d6efe75df21dc2214412702f2f01e90501e0a4d056c07dca",
+    "historical_workspace/volume_study/atr_matched_dates.csv": "70ce524c9648dd8a556b5174b6c2f038c5f5be2329b7a601d4e385b40422649f",
+    "historical_workspace/volume_study/classification_scope.csv": "f89126db10d359251ec7772c18a7e6312f58f431a9b795762e1495c12a25bd97",
+    "evidence/qmt_volume/summary.json": "58dbbb518d2152c17fc9f289b00c9e058715aa768879872402f1837182a8ac13",
+    "official_kit/validator/agreement_recompute.py": "973a22b2a94bf2fc20463cdf30a545cac6a87c361a022586c2d43c362076a6c5"
+  },
+  "strict_years": {
+    "2014": 9,
+    "2026": 1,
+    "2024": 1
+  },
+  "ATR_complete_manual_class_same_date": 0,
+  "ATR_directions_with_complete_manual_class_on_any_date": 6,
+  "eligible_formal_volume_validation": false,
+  "scope": "Independent agency counts include other vehicle and trip classes. Class Car is not household private vehicle. Multiple directions on a segment, hours, and serial QMT links are not independent physical sites."
+}

@@ -1,0 +1,72 @@
+{
+  "url": "https://data.ny.gov/api/views/rtih-nq26",
+  "dataset": "MTA Bridges & Tunnels Hourly Reconciled Crossings: 2019 - 2024",
+  "attribution": "Metropolitan Transportation Authority",
+  "field_definitions": [
+    {
+      "name": "Transit Timestamp",
+      "fieldName": "transit_timestamp",
+      "description": "Timestamp the crossings took place in local time. All crossings here are rounded up to the nearest hour. For example, a crossing that took place at 1:37pm will be reported as having taken place at 1pm."
+    },
+    {
+      "name": "Date",
+      "fieldName": "date",
+      "description": "The date of the crossings without the hourly timestamp."
+    },
+    {
+      "name": "Hour",
+      "fieldName": "hour",
+      "description": "The hour of the crossings (0-23)."
+    },
+    {
+      "name": "Facility ID",
+      "fieldName": "facility_id",
+      "description": "This is a number-coded ID representing each toll plaza. 21 - Robert F. Kennedy Bridge Bronx;  22 - Robert F. Kennedy Bridge Manhattan;  23 - Bronx - Whitestone Bridge;  24 - Henry Hudson Bridge;  25 - Marine Parkway Bridge;  26 - Cross Bay Bridge;  27 - Queens Midtown Tunnel;  28 - Hugh L. Carey Tunnel;  29 - Throgs Neck Bridge;  30 \u2013 Verrazzano - Narrows Bridge"
+    },
+    {
+      "name": "Facility",
+      "fieldName": "facility",
+      "description": "Full name of the toll plaza."
+    },
+    {
+      "name": "Direction",
+      "fieldName": "direction",
+      "description": "The cardinal traffic direction and respective borough name. In the case of the Cross Bay Veterans Memorial Bridge, only the traffic direction is listed as it is within Queens."
+    },
+    {
+      "name": "Vehicle Class",
+      "fieldName": "vehicle_class",
+      "description": "Prior to September 1, 2023 vehicle classes 1-21 were used. Currently classes 31-39 are used. Additional information is available in the overview documentation."
+    },
+    {
+      "name": "Vehicle Class Description",
+      "fieldName": "vehicle_class_description",
+      "description": "Description of vehicle based on class. "
+    },
+    {
+      "name": "Vehicle Class Category",
+      "fieldName": "vehicle_class_category",
+      "description": "Broader category of vehicle class used for reporting."
+    },
+    {
+      "name": "Payment Method",
+      "fieldName": "payment_method",
+      "description": "Latest payment method for the finalized transaction, which depends on whether the toll or fee was fully collected or not. Options include E-ZPass, Tolls by Mail, System Unbillable, or Customer Unbillable."
+    },
+    {
+      "name": "Transaction Type",
+      "fieldName": "transaction_type",
+      "description": "Detail of transaction, respective to the latest payment method: E-ZPass is either posted to a Home agency (New York Customer Service Center, labeled as NYCSC) or Away (non-NYCSC) agency; Tolls by Mail are sent to either a unregistered private video account (PUVA), unregistered business video account (BUVA), or unregistered video account (UVA) account;  Customer or System unbillable transactions are further detailed."
+    },
+    {
+      "name": "Traffic Count",
+      "fieldName": "traffic_count",
+      "description": "The number of vehicle crossings."
+    },
+    {
+      "name": "Revenue Collected",
+      "fieldName": "revenue_collected",
+      "description": "Total tolls and fees collected."
+    }
+  ]
+}

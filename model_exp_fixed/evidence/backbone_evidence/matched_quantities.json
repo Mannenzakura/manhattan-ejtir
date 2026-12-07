@@ -1,0 +1,67 @@
+[
+  {
+    "quantity": "congestion_speed",
+    "source": "nycdot_2023_manhattan_probe_four_wednesdays",
+    "pairs": 20,
+    "metric": "normalised_mae",
+    "full_reference": 0.45264493,
+    "backbone": 0.45528996843867603,
+    "observed_sha256": "323f3ea1874594b8cf08a422806f5050869cba5cc9b3b4e092b3353a8715b752"
+  },
+  {
+    "quantity": "network_lanes",
+    "source": "geofabrik_ny_261101",
+    "pairs": 166,
+    "metric": "agreement_rate",
+    "full_reference": 0.5120481927710844,
+    "backbone": 0.5120481927710844,
+    "observed_sha256": "2cd6b4414171e29094a9803d1c21bba3d848990911275ce9542cd9eb669784f8"
+  },
+  {
+    "quantity": "network_free_speed",
+    "source": "nycdot_midtown_ezpass_night4",
+    "pairs": 23,
+    "metric": "normalised_mae",
+    "full_reference": 0.28999474067530756,
+    "backbone": 0.2899947406753075,
+    "observed_sha256": "66d1fcfa193da93906f719bb140f1c15e20520eefcb141875a850c8172c763bf"
+  },
+  {
+    "quantity": "link_volume",
+    "source": "nycdot_manual_classes_2023_25_0710",
+    "pairs": 35,
+    "metric": "spearman_rank_correlation",
+    "full_reference": 0.04617228,
+    "backbone": 0.38391209131659565,
+    "observed_sha256": "fc040f3cb37b96828ce59dd5663652976826c058f2d890d04e97c246732c2cdb",
+    "backbone_model_mass_share": 0.0015714189321509335
+  },
+  {
+    "quantity": "network_lanes",
+    "source": "geofabrik_ny_250101",
+    "pairs": 2800,
+    "metric": "agreement_rate",
+    "full_reference": 0.6928571428571428,
+    "backbone": 0.6928571428571428,
+    "observed_sha256": "dadadcf68a5708852ae941fa37fbb2464fa5e21e92cacaf506380a79b3ecdcd3"
+  },
+  {
+    "quantity": "network_lanes",
+    "source": "osm_replication_minute_5714519",
+    "pairs": 340,
+    "metric": "agreement_rate",
+    "full_reference": 0.7852941176470588,
+    "backbone": 0.7852941176470588,
+    "observed_sha256": "6a223353099d59fbe2b022dce811f982eab19ffdfc9946db3ed96562252f2176"
+  },
+  {
+    "quantity": "link_volume",
+    "source": "nysdot_region11_2019_hourly",
+    "pairs": 26,
+    "metric": "spearman_rank_correlation",
+    "full_reference": 0.4992221321018298,
+    "backbone": 0.5279343055960344,
+    "observed_sha256": "668d414dc8a56675cd25d520780931d274105d5e3f0d15d6e1703ac57aac81b1",
+    "backbone_model_mass_share": 0.0013094560717537684
+  }
+]

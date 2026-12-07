@@ -1,0 +1,19 @@
+{
+  "original": 2029,
+  "candidate": 3527,
+  "matched": 418,
+  "unique_keys": 3527,
+  "same": {
+    "OBJECTID": 0,
+    "ROUTE_ID": 418,
+    "DOT_ID": 418,
+    "ROADWAY_NAME": 418,
+    "FROM_MEASURE": 418,
+    "TO_MEASURE": 418,
+    "FUNCTIONAL_CLASS_CODE": 418,
+    "DIRECTION_CODE": 418,
+    "ONE_WAY": 418,
+    "POSTED_SPEED_LIMIT_MPH": 408,
+    "paths": 413
+  }
+}

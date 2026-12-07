@@ -1,0 +1,50 @@
+{
+  "note": "Transferred Research Triangle, North Carolina planning-model VDF; local NYC DOT signed limits and observed travel speeds, NYSDOT functional classes, common submitted local volume and capacity. Each eligible direction is counted once; no fitted parameters or independent NYC assignment are claimed.",
+  "studied": 33,
+  "matched": 25,
+  "ris_objects": 6,
+  "maximum_offset_m": 3.1164,
+  "area_scenarios": [
+    "Downtown",
+    "Urban"
+  ],
+  "analogue_counts": {
+    "MajorArterial": 21,
+    "MajorCollector": 4
+  },
+  "unique_spatial_match_by_tolerance_m": {
+    "5": 31,
+    "12": 31,
+    "20": 32
+  },
+  "within_scenario_span": 0,
+  "metrics": {
+    "submitted": {
+      "n": 25,
+      "mean_kph": 22.67970769836887,
+      "mean_observed_kph": 17.67249378177782,
+      "bias_kph": 5.007213916591048,
+      "mae_kph": 8.347833351341679,
+      "nmae": 0.47236306626680863,
+      "model_exceeds_observed": 20
+    },
+    "downtown": {
+      "n": 25,
+      "mean_kph": 33.7926346174023,
+      "mean_observed_kph": 17.67249378177782,
+      "bias_kph": 16.120140835624476,
+      "mae_kph": 16.423522279898673,
+      "nmae": 0.9293268105055458,
+      "model_exceeds_observed": 24
+    },
+    "urban": {
+      "n": 25,
+      "mean_kph": 35.14448302828729,
+      "mean_observed_kph": 17.67249378177782,
+      "bias_kph": 17.471989246509473,
+      "mae_kph": 17.64662317078367,
+      "nmae": 0.9985361086378863,
+      "model_exceeds_observed": 24
+    }
+  }
+}

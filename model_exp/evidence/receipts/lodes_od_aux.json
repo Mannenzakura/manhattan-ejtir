@@ -1,0 +1,9 @@
+{
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_aux_JT01_2024.csv.gz",
+  "checksum": "3fcf62d381583b928a757e0b47cd26e53d1f197c880601efe80e3d700553726d",
+  "bytes": 5191290,
+  "fetched_utc": "2026-11-28T05:56:25.309601+00:00",
+  "http_status": 200,
+  "etag": null,
+  "last_modified": "Wed, 14 Oct 2026 18:06:48 GMT"
+}

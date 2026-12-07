@@ -1,0 +1,57 @@
+{
+  "identity": "Link plus OSM way versions, edit times and directional lane count",
+  "cohorts": {
+    "January 2025 archive": {
+      "source": "geofabrik_ny_250101",
+      "all": {
+        "observations": 3140,
+        "agree": 2207
+      },
+      "unique": {
+        "observations": 3140,
+        "agree": 2207
+      }
+    },
+    "November 2026 extended": {
+      "source": "geofabrik_ny_261101",
+      "all": {
+        "observations": 166,
+        "agree": 85
+      },
+      "unique": {
+        "observations": 166,
+        "agree": 85
+      }
+    },
+    "August 2023 versions": {
+      "source": "osm_replication_minute_5714519",
+      "all": {
+        "observations": 340,
+        "agree": 267
+      },
+      "unique": {
+        "observations": 0,
+        "agree": 0
+      }
+    },
+    "November 2026 original": {
+      "source": "geofabrik_ny_261101",
+      "all": {
+        "observations": 53,
+        "agree": 33
+      },
+      "unique": {
+        "observations": 0,
+        "agree": 0
+      }
+    }
+  },
+  "unique_versioned_observations": 3306,
+  "distinct_model_links": 3151,
+  "transfer_conditions": {
+    "new_way_version_same_value": 141,
+    "new_link": 11,
+    "new_way_version_changed_value": 14
+  },
+  "caveat": "November 1 is an archive date. An updated version may represent an unrelated tag change. All map acquisitions share OSM lineage."
+}

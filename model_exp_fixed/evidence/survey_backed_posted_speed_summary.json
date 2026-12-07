@@ -1,0 +1,34 @@
+{
+  "all_matched_explicit_limit_links": 63,
+  "provenance_combinations": {
+    "undetermined_or_inherited": 37,
+    "survey_imagery_speed_edit|undetermined_or_inherited": 18,
+    "survey_imagery_speed_edit": 7,
+    "municipal_data": 1
+  },
+  "links_all_survey_backed": 7,
+  "all_survey_backed_ids": [
+    "2070",
+    "2262",
+    "2555",
+    "14609",
+    "14610",
+    "14611",
+    "14612"
+  ],
+  "unique_model_segments": 5,
+  "unique_osm_ways": [
+    "167922070",
+    "5672036",
+    "5672991"
+  ],
+  "unique_street_names": [
+    "7 AVENUE",
+    "EAST 42 STREET",
+    "WEST 47 STREET"
+  ],
+  "unique_survey_changesets": [
+    "42166412"
+  ],
+  "all_equal_at_reported_mph": true
+}

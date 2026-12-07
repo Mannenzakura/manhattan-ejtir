@@ -1,0 +1,15 @@
+{
+  "source": "uscb_zbp2023_zip_jobs",
+  "layer": "2023 ZIP Business Patterns all-sector workplace payroll totals",
+  "source_family": "employment",
+  "acquisition_chain": "team_acquired",
+  "license": "US Census Bureau public data, US government work",
+  "url": "https://www2.census.gov/programs-surveys/cbp/datasets/2023/zbp23totals.zip",
+  "checksum": "109c181205bef49a972935fa059d8b067754cb4a0c2fceff7280b4b3c665e6e8",
+  "bytes": 803810,
+  "time_span": "2023, employment in week including March 12",
+  "spatial_extent": "United States 5-digit postal ZIPs; New York County cohort used for interpolation",
+  "redistribution": "Original public Census ZIP totals file; geocoding weights and limitations disclosed",
+  "carried_as": "evidence/sources/cbp_2023_zbp23totals.zip",
+  "fetch_record": "evidence/receipts/uscb_zbp2023_zip_jobs.json"
+}

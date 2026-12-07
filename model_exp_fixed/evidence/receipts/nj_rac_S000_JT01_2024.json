@@ -1,0 +1,9 @@
+{
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/rac/nj_rac_S000_JT01_2024.csv.gz",
+  "checksum": "ec8b15a88cae67be4c3287d55e6f966f417765310587312ea6aade1e626b3e86",
+  "bytes": 3309087,
+  "fetched_utc": "2026-11-28T05:56:19.650692+00:00",
+  "http_status": 200,
+  "etag": null,
+  "last_modified": "Wed, 14 Oct 2026 18:05:11 GMT"
+}

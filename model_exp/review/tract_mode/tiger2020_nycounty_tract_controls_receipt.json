@@ -1,0 +1,9 @@
+{
+  "source_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/0/query?where=STATE%3D%2736%27+AND+COUNTY%3D%27061%27&outFields=GEOID%2CPOP100%2CINTPTLAT%2CINTPTLON&orderByFields=GEOID+ASC&returnGeometry=false&f=pjson",
+  "filename": "tribunepop.pjson",
+  "sha256": "7db5623f612b0adc092031a27c16fc838ba3ff1cc92db99b4a117baba42e399b",
+  "bytes": 44907,
+  "accessed_utc": "2026-11-28T11:15:29.928424+00:00",
+  "http_status": 200,
+  "identical_refetch": true
+}

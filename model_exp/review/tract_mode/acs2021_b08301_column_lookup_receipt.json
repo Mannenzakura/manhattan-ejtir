@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/sequence-based-SF/documentation/user_tools/ACS_5yr_Seq_Table_Number_Lookup.txt",
+  "filename": "lookup2021.txt",
+  "sha256": "7693d2fd10c42950cf062d547679d90d5dbd8aa2808c35105a2ad1efd3fc3d0f",
+  "bytes": 1680003,
+  "accessed_utc": "2026-11-28T11:16:41.707458+00:00",
+  "http_status": 200,
+  "identical_refetch": true
+}

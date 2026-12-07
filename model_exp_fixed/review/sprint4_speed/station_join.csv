@@ -1,0 +1,18 @@
+rcsta,archived_rows,latest_year,historic_latest_locations,historic_diameter_m,coordinates_2022,official_max_shift_m,same_recorder_text,historic_name,location_basis
+041105,2,2019.0,1,0.0,0,,False,WEST STREET,historical coordinates only
+041130,2,2019.0,1,0.0,0,,False,BROADWAY,historical coordinates only
+041140,2,2015.0,1,0.0,0,,False,BROOME STREET,historical coordinates only
+041188,2,2019.0,1,0.0,1,14.65,False,MADISON AVENUE,2022 coordinates
+041190,6,2018.0,1,0.0,1,18.47,False,MANHATTAN AVENUE,2022 coordinates
+041192,3,2016.0,1,0.0,1,24.6,False,MORNINGSIDE AVENUE,2022 coordinates
+041204,2,2019.0,1,0.0,0,,False,UNION SQ WEST,historical coordinates only
+041220,0,0.0,0,0.0,1,,False,,2022 coordinates
+041221,2,2018.0,1,0.0,1,24.87,False,WEST 41 STREET,2022 coordinates
+041224,4,2018.0,1,0.0,1,11.03,False,WEST 65 STREET,2022 coordinates
+041237,3,2019.0,1,0.0,1,4.75,False,QBORO BR L ROAD,2022 coordinates
+041250,0,0.0,0,0.0,0,,False,,no unique site
+044049,6,2019.0,1,0.0,1,35.17,False,CENTRAL PK NORTH,2022 coordinates
+044069,4,2018.0,1,0.0,1,1.69,False,DOWNING STREET,2022 coordinates
+044115,4,2019.0,1,0.0,0,,False,EAST 5 STREET,historical coordinates only
+044132,4,2019.0,1,0.0,1,1.39,False,EAST 96 STREET SPUR,2022 coordinates
+046041,0,0.0,0,0.0,1,,False,,2022 coordinates

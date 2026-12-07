@@ -1,0 +1,44 @@
+{
+  "diagnostic_baseline": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "computable": 48.91,
+    "evidence_points": 11.25,
+    "diagnostic_V": 2.27,
+    "attraction_evidence_row": {
+      "quantity": "trip_attraction",
+      "weight": 3.0,
+      "e": 0.5,
+      "e_declared": 1.0,
+      "e_structural": 1.0,
+      "reason": "one carried source; the other is recorded only and is credited at Stage 2",
+      "primary_source": "rhts_diary",
+      "secondary_source": "ny_wac_S000_JT01_2024",
+      "primary_family": "travel_survey",
+      "secondary_family": "employment",
+      "evidence_role": "construction",
+      "primary_provenance": "recorded",
+      "secondary_provenance": "carried"
+    }
+  },
+  "diagnostic_with_poi": {
+    "gates": "8 of 8 passed (1 with warnings: G6)",
+    "computable": 48.91,
+    "evidence_points": 11.25,
+    "diagnostic_V": 2.27,
+    "attraction_evidence_row": {
+      "quantity": "trip_attraction",
+      "weight": 3.0,
+      "e": 0.5,
+      "e_declared": 1.0,
+      "e_structural": 1.0,
+      "reason": "one carried source; the other is recorded only and is credited at Stage 2",
+      "primary_source": "rhts_diary",
+      "secondary_source": "nyc_dohmh_2024_inspected_active_cohort",
+      "primary_family": "travel_survey",
+      "secondary_family": "poi_register",
+      "evidence_role": "construction",
+      "primary_provenance": "recorded",
+      "secondary_provenance": "carried"
+    }
+  }
+}

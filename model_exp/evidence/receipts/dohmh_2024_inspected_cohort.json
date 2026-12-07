@@ -1,0 +1,11 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.csv?%24select=camis%2Clatitude%2Clongitude&%24where=boro%3D%27Manhattan%27%20AND%20inspection_date%20%3E%3D%20%272024-01-01T00%3A00%3A00%27%20AND%20inspection_date%20%3C%20%272025-01-01T00%3A00%3A00%27&%24group=camis%2Clatitude%2Clongitude&%24order=camis%2Clatitude%2Clongitude&%24limit=50000",
+  "count_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24select=count%28distinct%20camis%29%20as%20permits&%24where=boro%3D%27Manhattan%27%20AND%20inspection_date%20%3E%3D%20%272024-01-01T00%3A00%3A00%27%20AND%20inspection_date%20%3C%20%272025-01-01T00%3A00%3A00%27",
+  "permits": 6362,
+  "rows": 6362,
+  "bytes": 299874,
+  "checksum": "585c08e2cd6850c8c052337e38f2f18318c77dbb8067437c6e1391b49038ab54",
+  "retrieved": "2026-11-28T06:36:07.4506672Z",
+  "dataset": "43nn-pn8j",
+  "http_status": 200
+}

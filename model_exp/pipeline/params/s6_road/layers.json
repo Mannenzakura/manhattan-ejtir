@@ -1,0 +1,30 @@
+[
+  {
+    "layer": "December 2024 Lower Manhattan statutory posted-speed change OSM map changes",
+    "source": "osm_minute_6390502_sammyslaw_signs",
+    "source_family": "road_map",
+    "acquisition_chain": "team_acquired",
+    "license": "Open Database License 1.0, \u00a9 OpenStreetMap contributors. https://www.openstreetmap.org/copyright",
+    "url": "https://planet.openstreetmap.org/replication/minute/006/390/502.osc.gz",
+    "checksum": "c9322a7c0009276c824c9152a6d3b05cebe91a34de0ee7f1457e45371dfc948d",
+    "bytes": 769129,
+    "carried_as": "evidence/sources/c9322a7c0009276c_osm_minute_6390502_sammyslaw_signs.osc.gz",
+    "time_span": "Closed changeset and way edits of December 17, 2024",
+    "spatial_extent": "Global minute; admitted original NYC changeset 160312809, Manhattan south of Canal",
+    "redistribution": "Exact original OpenStreetMap bytes. Regulatory value and source geography attributed by mapper to NYC DOT Vision Zero; annual Jan 1 Geofabrik frozen way geometry used only for location."
+  },
+  {
+    "layer": "December 2024 Lower Manhattan statutory posted-speed change OSM edit attribution",
+    "source": "osm_speed_changeset_160312809",
+    "source_family": "road_map",
+    "acquisition_chain": "team_acquired",
+    "license": "Open Database License 1.0, \u00a9 OpenStreetMap contributors. https://www.openstreetmap.org/copyright",
+    "url": "https://api.openstreetmap.org/api/0.6/changeset/160312809.json",
+    "checksum": "0f1cea9932e30786eda43ef6e0d5cf32d20bf6223600f0b2bcaa20ab25074266",
+    "bytes": 947,
+    "carried_as": "evidence/sources/0f1cea9932e30786_osm_speed_changeset_160312809.json",
+    "time_span": "Closed changeset and way edits of December 17, 2024",
+    "spatial_extent": "December Lower Manhattan slow zone, Day/John Streets and south",
+    "redistribution": "Exact original OpenStreetMap bytes. Regulatory value and source geography attributed by mapper to NYC DOT Vision Zero; annual Jan 1 Geofabrik frozen way geometry used only for location."
+  }
+]

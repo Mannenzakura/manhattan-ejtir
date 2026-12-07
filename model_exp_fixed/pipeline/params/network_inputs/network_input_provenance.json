@@ -1,0 +1,163 @@
+{
+  "inputs": [
+    {
+      "file": "pl2020_ny_p00.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=0&resultRecordCount=2000",
+      "sha256": "72b0c161576fd871326dfe78dc7a1b6183d4ce7b9ef4d03d54aef20aee05a8cb",
+      "bytes": 245550,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_ny_p01.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=2000&resultRecordCount=2000",
+      "sha256": "47a934b6778e8b113ea6d723bbb531596ee82cbd90d1a1702d58750a6a3be335",
+      "bytes": 246287,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_ny_p02.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=4000&resultRecordCount=2000",
+      "sha256": "66ad841f261627f93ce2a84fb2c4df8bfdf3ff4c185f1e6532932147d9c1cb73",
+      "bytes": 245492,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_ny_p03.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=6000&resultRecordCount=2000",
+      "sha256": "3ca4953036153dd68291cbcd016f401580d8c36adc0794832d7bac2d7f85f8a5",
+      "bytes": 246663,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_ny_p04.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=8000&resultRecordCount=2000",
+      "sha256": "5cc600991ead3f6fc4fcaf2b05a025dcef8727e6e9a3598e70ba4465cbb7c3af",
+      "bytes": 245243,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_ny_p05.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_York_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=10000&resultRecordCount=2000",
+      "sha256": "ec4ece0ccb6445bd99f1014a42fcc6b532074d3ff51adac8e3915db467767fe8",
+      "bytes": 4873,
+      "rows": 17,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_nj_p00.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_Jersey_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=0&resultRecordCount=2000",
+      "sha256": "0bf2ea2d8a09f3ce6004be8a87f3de7d2782fba385b0d5eda152156c1df29a7f",
+      "bytes": 244557,
+      "rows": 2000,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "pl2020_nj_p01.json",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/New_Jersey_Census_2020_Redistricting_Blocks/FeatureServer/0/query?where=1%3D1&geometry=-74.0427628%2C40.6766716%2C-73.899709%2C40.8875616&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=GEOID%2CP0010001%2CH0010002%2CINTPTLAT%2CINTPTLON&returnGeometry=false&orderByFields=GEOID+ASC&f=json&resultOffset=2000&resultRecordCount=2000",
+      "sha256": "f5af3f7d307df8d46fc1008076a0e97c89a91e6391a0f172af82734844090f1a",
+      "bytes": 194869,
+      "rows": 1581,
+      "census_year": 2020,
+      "producer": "US Census Bureau (2020 PL 94-171), Esri Living Atlas distribution"
+    },
+    {
+      "file": "ny_wac_S000_JT01_2024.csv.gz",
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/wac/ny_wac_S000_JT01_2024.csv.gz",
+      "sha256": "b754a4d61437b879108ee4c4bb7c622ec44e3b5db351edab6e4e96d4f040515a",
+      "bytes": 2684196,
+      "uncompressed_sha256": "a4240cab15b0b2e16de9f40e51c9509c720bca28a682d3fc476e779b4544cf13",
+      "checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/wac/ny_wac_S000_JT01_2024.csv.sha256sum",
+      "reference_year": 2024
+    },
+    {
+      "file": "ny_rac_S000_JT01_2024.csv.gz",
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/rac/ny_rac_S000_JT01_2024.csv.gz",
+      "sha256": "9f5b949e43a20572de64582878914f42fe82b677a95dc98db8c64533d7ba049c",
+      "bytes": 6151040,
+      "uncompressed_sha256": "53cefabe212c5fc398d2628e9e2d3a284d79e69ca9196f40664451871292968d",
+      "checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/rac/ny_rac_S000_JT01_2024.csv.sha256sum",
+      "reference_year": 2024
+    },
+    {
+      "file": "nj_wac_S000_JT01_2024.csv.gz",
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/wac/nj_wac_S000_JT01_2024.csv.gz",
+      "sha256": "1e13e282aa702cc2709d579a23f4902e235dbd4c68d2ac9f11d23cc8eb8c9be7",
+      "bytes": 1427593,
+      "uncompressed_sha256": "c25b7c2b80df69d47004625ae8b8a87446124adb33fc04e84a73a3ccdfdec54d",
+      "checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/wac/nj_wac_S000_JT01_2024.csv.sha256sum",
+      "reference_year": 2024
+    },
+    {
+      "file": "nj_rac_S000_JT01_2024.csv.gz",
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/rac/nj_rac_S000_JT01_2024.csv.gz",
+      "sha256": "ec8b15a88cae67be4c3287d55e6f966f417765310587312ea6aade1e626b3e86",
+      "bytes": 3309087,
+      "uncompressed_sha256": "37893fd76a550557a0d445bf876a35b0b5cfd649e2f5ee0b4e8d42aa95cc5bca",
+      "checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/rac/nj_rac_S000_JT01_2024.csv.sha256sum",
+      "reference_year": 2024
+    },
+    {
+      "path": "optimization\\prekit_hamilton\\recommended\\nodes.csv",
+      "sha256": "41eeb0eba65c756b832819b6628d2ed1737390a4c44bd59705c1e9e4cf2c0497",
+      "bytes": 663706
+    },
+    {
+      "path": "optimization\\prekit_hamilton\\recommended\\links.csv",
+      "sha256": "ff9070a7f8e400c6ab1c941dfa367028661df48c6aa15dae01ba2c362a031314",
+      "bytes": 1556471
+    },
+    {
+      "path": "optimization\\prekit_hamilton\\recommended\\parameters.csv",
+      "sha256": "6f76ee53897f2c6fa85cf63c3046f47e0257fbae7a4a3de3f7517a49581f6ac9",
+      "bytes": 2384375
+    },
+    {
+      "path": "optimization\\prekit_hamilton\\recommended\\gateway_nodes.csv",
+      "sha256": "4f2ce03949e128a4d389c2a70d6151cb1cccf2e1a28b2f50afa46ab67420f381",
+      "bytes": 5804
+    },
+    {
+      "path": "atr_links\\nyclion_24d.zip",
+      "sha256": "3b1863e5decca38391f97c67c1900a11db983ede0aa2eba48e7b4b4c10596fa1",
+      "bytes": 46173392
+    },
+    {
+      "path": "optimization\\network\\nj_landfall\\extension_geometry.geojson",
+      "sha256": "d29f52f15c0b82d7c5ac40ec8d064eb9d3b65b8ae9b63b16f2b556fdedbfdb63",
+      "bytes": 5004
+    },
+    {
+      "path": "official_kit\\transition_20261128\\gateway_crosswalk_v403.csv",
+      "sha256": "e249d13b21ac17925baf6365cf17bb86862813d205f3b337d0428600e4e49f53",
+      "bytes": 11738
+    },
+    {
+      "path": "optimization\\assignment\\mixed_calibrated\\local_connectors.csv",
+      "sha256": "a372c4df0e9c284fe0053bb946947cca025534efa102baa15a9215be88d2a65a",
+      "bytes": 10677
+    },
+    {
+      "path": "optimization\\network\\island.geojson",
+      "sha256": "3cd4be21995381d766d338da926f4e03afcf38cf0d371c539f97e2a609e5d78c",
+      "bytes": 91363
+    },
+    {
+      "path": "official_kit\\OpenCity_StarterKit_4.0.3.zip",
+      "sha256": "be86c577d412bbbe3a5e427d9fed34d4769b02be570d2fd462fe8270215f2ea7",
+      "bytes": 29329071
+    }
+  ],
+  "block_in_frozen": 5340
+}

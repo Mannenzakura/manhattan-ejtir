@@ -1,0 +1,14 @@
+{
+  "train_test_streets_disjoint": true,
+  "dates_disjoint": true,
+  "links_disjoint": true,
+  "readers_disjoint": true,
+  "independent_mae_recalculation": true,
+  "improved_test_linkdays": 22,
+  "test_linkdays": 29,
+  "downstream_aps": {
+    "train": 5,
+    "test": 4
+  },
+  "aps_sha256": "a5aca5385829df16fabbb90edb316dc06ee32a8a8c75d2247e3705f4e2de230f"
+}

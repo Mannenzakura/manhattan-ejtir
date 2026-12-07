@@ -1,0 +1,46 @@
+{
+  "test_inputs": {
+    "2024-11-06": {
+      "rows": 5661,
+      "reader_ids": 37,
+      "unique_geometry": 24,
+      "eligible": 15,
+      "eligible_slots": 11,
+      "sha256": "d637fce958a9f0b7c1eb8ab70894503f9aafaaf22b620b4dfb72ac0e310a3e9d"
+    },
+    "2024-11-13": {
+      "rows": 5698,
+      "reader_ids": 37,
+      "unique_geometry": 24,
+      "eligible": 14,
+      "eligible_slots": 11,
+      "sha256": "80977c77df3b3aa1c5d6827c75847526579dcc03ffcf355b62bfd801bd39c18b"
+    }
+  },
+  "frozen_fit_sha256": "8aca3ed9aa2435b39484578f76d0a4f122068efde0ce8d89795f6ef5c5313599",
+  "heldout_linkdays": 29,
+  "heldout_unique_links": 15,
+  "n_street_days": 4,
+  "fit_s": 28.493871400000003,
+  "balanced": {
+    "baseline": {
+      "time_mae_s": 33.159493992424245,
+      "time_bias_s": -33.06694490151515,
+      "speed_mae_kph": 22.198783740782673,
+      "speed_bias_kph": 22.05139292645211
+    },
+    "fitted": {
+      "time_mae_s": 19.20056021098485,
+      "time_bias_s": -4.5730735015151485,
+      "speed_mae_kph": 6.427050902834238,
+      "speed_bias_kph": -2.349972192948429
+    },
+    "uniform_signal_scenario": {
+      "time_mae_s": 24.280445978787878,
+      "time_bias_s": -21.81694490151515,
+      "speed_mae_kph": 9.71012064377251,
+      "speed_bias_kph": 6.5326139183443175
+    }
+  },
+  "primary_threshold_met": true
+}

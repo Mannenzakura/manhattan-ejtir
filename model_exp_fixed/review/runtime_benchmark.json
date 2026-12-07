@@ -1,0 +1,100 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "declared_seconds": 6.2,
+  "timing_method": "One clean output directory per invocation; new interpreter processes, single-build measurements with inherited four-CPU affinity and an aggregate Windows Job Object memory cap. Filesystem caches were not flushed. Official scorer compared 11 neutral tables in each declaration run; the separate paired experiment compared all 23.",
+  "paired_unloaded_4cpu_shared_host_runs": [
+    {
+      "version": "prior",
+      "seconds": 19.7514,
+      "equal_tables": 23
+    },
+    {
+      "version": "current",
+      "seconds": 11.5924,
+      "equal_tables": 23
+    },
+    {
+      "version": "current",
+      "seconds": 10.9296,
+      "equal_tables": 23
+    },
+    {
+      "version": "prior",
+      "seconds": 19.7074,
+      "equal_tables": 23
+    },
+    {
+      "version": "prior",
+      "seconds": 19.3742,
+      "equal_tables": 23
+    },
+    {
+      "version": "current",
+      "seconds": 11.8857,
+      "equal_tables": 23
+    }
+  ],
+  "paired_run_memory_limit_enforced": false,
+  "reference_zip_sha256": "6401ae13d33c3b97b4f4d420369eff2b6370a893518f869a31146c5f3902dec3",
+  "implementation_sha256": {
+    "pipeline/run.py": "93515ad5ac39d7e0477a8eec6ac17ce03767fff438e3b22497da8884eae3c14b",
+    "pipeline/build_modes.py": "e7dba1a0306d97ed0795a84dd645152eea758fe60bbb375f137d72988e2e1d9f",
+    "pipeline/build_network.py": "8eb0bb63f368b7cdbc1714f62760a9e2307d18546001d9128a8e6b4eb23b51b7",
+    "pipeline/params/network_inputs/series_apply.py": "bee5685133edd84af8fb30ddf78a6b06d49cab7e2eba6ad7dac4849036a3fb5c"
+  },
+  "prior_performance_only_declaration": {
+    "seconds": [
+      10.9,
+      11.2,
+      12.5
+    ],
+    "cpus": 4,
+    "job_limit_gib": 16.0,
+    "official_tables_per_run": [
+      11,
+      11,
+      11
+    ]
+  },
+  "declaration_runs": {
+    "protocol": {
+      "python": "3.11.9",
+      "cpus": 4,
+      "job_limit_gib": 16,
+      "statistic": "Median of three official neutral runtime readings rounded to one decimal second. Single build with separate target directory per run; filesystem cache not flushed.",
+      "term": "R1_pipeline_regenerates_tables.rerun_seconds",
+      "source_sha256": {
+        "run.py": "93515ad5ac39d7e0477a8eec6ac17ce03767fff438e3b22497da8884eae3c14b",
+        "build_modes.py": "e7dba1a0306d97ed0795a84dd645152eea758fe60bbb375f137d72988e2e1d9f",
+        "build_network.py": "8eb0bb63f368b7cdbc1714f62760a9e2307d18546001d9128a8e6b4eb23b51b7"
+      },
+      "model_link_sha256": "ba47a3e728b7315d4aadbfaa2ede542a5a779f11909f516bfe0dbe7ecbbcb88c",
+      "kit_scorer_sha256": "f2b7a32399dd4e38369909f574aba95b8bdcd5f15105bda7669cb328323e6a0c"
+    },
+    "trials": [
+      {
+        "seconds": 6.2,
+        "tables": 11,
+        "sha256": "d8c7b8bb24389e8dce35aa5a9d9f945b0b1739f4e1923120534010bdb62891c1",
+        "start_utc": "2026-11-29T15:52:09.822093+00:00"
+      },
+      {
+        "seconds": 6.4,
+        "tables": 11,
+        "sha256": "18512ea38745145874c2b63e1c3adeeede0286bb66d6a03502fde5c02ef8c915",
+        "start_utc": "2026-11-29T15:52:16.993224+00:00"
+      },
+      {
+        "seconds": 6.1,
+        "tables": 11,
+        "sha256": "602d7d4bbac91bf470cfd26a0f275eb0454e5133a4c5f8dd36255d3ecd335302",
+        "start_utc": "2026-11-29T15:52:24.351053+00:00"
+      }
+    ],
+    "declared_seconds": 6.2,
+    "peak_job_memory_bytes": 388591616
+  },
+  "paired_run_scope": "Paired tests in this file measure the performance-only implementation on the predecessor graph. The three declaration runs used the current graph, including a dedicated W 39 St parking terminal."
+}

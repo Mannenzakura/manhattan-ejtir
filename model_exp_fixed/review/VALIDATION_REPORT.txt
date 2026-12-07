@@ -1,0 +1,127 @@
+========================================================================
+                         CITY MODEL VALIDATION                          
+                  model: SZU_Manhattan_survey_LODES_AM                  
+========================================================================
+
+Zones ............................ 90
+Nodes ............................ 5882
+Links ............................ 8407
+Network length (km) .............. 969.56
+Trip purposes .................... 4
+Modes ............................ 5
+Time periods ..................... 4
+
+Population source ................ 2020_Census_PL94_block_internal_point
+Employment source ................ 2024_LODES_JT01_WAC_block_internal_point
+Network source ................... LION
+
+home_other production ............ 3,368,475
+home_other attraction ............ 3,368,475
+home_other P/A discrepancy ....... 0.00%  OK
+home_other unbalanced residual ... 0.0%
+home_school production ........... 457,476
+home_school attraction ........... 457,476
+home_school P/A discrepancy ...... 0.00%  OK
+home_school unbalanced residual .. 0.0%
+home_work production ............. 2,395,239
+home_work attraction ............. 2,395,239
+home_work P/A discrepancy ........ 0.00%  OK
+home_work unbalanced residual .... 0.0%
+nonhome production ............... 3,695,933
+nonhome attraction ............... 3,695,933
+nonhome P/A discrepancy .......... 0.00%  OK
+nonhome unbalanced residual ...... 0.0%
+
+Daily person trips ............... 9,917,123
+Trips per capita ................. 4.8
+Mode share ....................... auto 11.2% for_hire 3.6% other 0.4% transit 47.3% walk_bike 37.5%
+Assigned period / mode ........... AM / auto
+Vehicle-km travelled ............. 419,923
+Links over capacity .............. 94
+
+------------------------------------------------------------------------
+GATES
+------------------------------------------------------------------------
+G0 Every field is a legal value of its own field  PASS
+G1 Zone system exists and connects to the network  PASS
+G2 Productions and attractions are declared and balanced  PASS
+G3 The OD matrix reproduces the productions and attractions  PASS
+G4 Mode split and the P-A to O-D conversion close  PASS
+G5 Assignment closes: OD -> path -> link -> time  PASS
+G6 Network attributes are coded, not defaulted  PASS
+G7 Evidence is sufficient and independent  PASS
+
+------------------------------------------------------------------------
+EVIDENCE
+------------------------------------------------------------------------
+  zone_population        w=3    e=1    two independent families and publishers (census, gridded_population)
+  zone_employment        w=3    e=1    two independent families and publishers (employment, poi_register)
+  trip_production        w=3    e=1    two independent families and publishers (travel_survey, census)
+  trip_attraction        w=3    e=1    two independent families and publishers (travel_survey, poi_register)
+  od_matrix              w=4    e=1    two independent families and publishers (employment_od, travel_survey)
+  mode_share             w=2    e=1    two independent families and publishers (travel_survey, census)
+  tod_factors            w=2    e=1    two independent families and publishers (travel_survey, traffic_count)
+  network_lanes          w=3    e=1    two independent families and publishers (roadway_inventory, road_map)
+  network_free_speed     w=2    e=1    two independent families and publishers (road_map, probe_speed)
+  network_capacity       w=4    e=1    two independent families and publishers (roadway_inventory, planning_model)
+  link_volume            w=4    e=1    two independent families and publishers (traffic_count, planning_model)
+  congestion_speed       w=3    e=1    two independent families and publishers (probe_speed, planning_model)
+  transit_supply         w=2    e=1    two independent families and publishers (transit_schedule, planning_model)
+
+Evidence completeness E .......... 1.000  (minimum to rank 0.35)
+Network readiness score .......... 89.3 / 100  (ready at 70)  READY
+
+------------------------------------------------------------------------
+OPENSCORE   (gates decide validity; this decides quality)
+------------------------------------------------------------------------
+  D_demand_consistency            20 pts   value 1.0000   ->  20.00
+  N_network_quality               20 pts   value 0.9355   ->  18.71
+  V_external_validation           20 pts   Stage 2   (local diagnostic 13.25)
+  E_evidence_completeness         15 pts   value 1.0000   ->  15.00
+  R_reproducibility               15 pts   Stage 2
+  C_clarity                       10 pts   Stage 2
+Stage-1 machine score D + N + E .. 53.71 / 55  (45 pts scored at Stage 2)
+
+------------------------------------------------------------------------
+EXTERNAL VALIDATION   V = sum_k w_k c_k a_k / sum_k w_k
+------------------------------------------------------------------------
+  zone_population    w=3    a=0.911  c=1.000  ->  v=0.9111   normalised_mae/gridded_population
+      coverage: observation reached 100.0% of modelled mass over 90 entities; full credit at 80%
+  congestion_speed   w=3    a=0.801  c=0.705  ->  v=0.5649   normalised_mae/probe_speed
+      coverage: 141 compared entities against a full-credit sample of 200
+  mode_share         w=2    a=0.927  c=1.000  ->  v=0.9270   l1_distance/travel_survey
+      coverage: observation reached 100.0% of modelled mass over 5 categories; full credit at 100%
+  tod_factors        w=2    a=0.969  c=1.000  ->  v=0.9692   l1_distance/travel_survey
+      coverage: observation reached 100.0% of modelled mass over 4 categories; full credit at 100%
+  od_matrix          w=4    a=0.930  c=0.600  ->  v=0.5580   cpc/travel_survey
+      coverage: observation reached 100.0% of modelled mass over 39 entities; full credit at 50%
+      capability: a travel_survey source is limited for od_matrix, so coverage is capped at 0.60
+  trip_production    w=3    a=0.667  c=1.000  ->  v=0.6666   normalised_mae/travel_survey
+      coverage: observation reached 98.6% of modelled mass over 78 entities; full credit at 80%
+  trip_attraction    w=3    a=0.674  c=1.000  ->  v=0.6745   normalised_mae/travel_survey
+      coverage: observation reached 98.1% of modelled mass over 78 entities; full credit at 80%
+  network_free_speed w=2    a=0.779  c=1.000  ->  v=0.7791   normalised_mae/probe_speed
+      coverage: 134 compared entities against a full-credit sample of 100
+  zone_employment    w=3    a=0.801  c=1.000  ->  v=0.8010   normalised_mae/employment
+      coverage: observation reached 87.0% of modelled mass over 50 entities; full credit at 80%
+  network_lanes      w=3    a=0.785  c=1.000  ->  v=0.7853   agreement_rate/road_map
+      coverage: 340 compared entities against a full-credit sample of 100
+  link_volume        w=4    a=0.616  c=1.000  ->  v=0.6155   spearman_rank_correlation/traffic_count
+      coverage: observation reached 28.2% of modelled mass over 2681 entities; full credit at 20%
+  network_lanes      w=3    a=0.807  c=1.000  ->  v=0.8070   agreement_rate/roadway_inventory
+      coverage: 456 compared entities against a full-credit sample of 100
+  network_capacity   w=4    a=0.794  c=0.600  ->  v=0.4766   normalised_mae/planning_model
+      coverage: 111 compared entities against a full-credit sample of 100
+      capability: a planning_model source is limited for network_capacity, so coverage is capped at 0.60
+  network_free_speed w=2    a=0.750  c=0.600  ->  v=0.4500   normalised_mae/road_map
+      coverage: 170 compared entities against a full-credit sample of 100
+      capability: a road_map source is limited for network_free_speed, so coverage is capped at 0.60
+
+Rows supplied / scored ........... 14 / 14
+Weight validated ................. 36 of 38
+  untested by any independent source: transit_supply
+
+========================================================================
+GATES ............................ 8 of 8 passed
+OVERALL .......................... PASS
+========================================================================

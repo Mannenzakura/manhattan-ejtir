@@ -1,0 +1,84 @@
+{
+  "accept": true,
+  "baseline": {
+    "stage1": 53.27,
+    "V": 9.4,
+    "gates": "8 of 8 passed",
+    "warns": [],
+    "failures": [],
+    "gap": 0.00173009,
+    "raw_metric": {
+      "zone_population": 0.08888497109847412,
+      "congestion_speed": 0.45264497178259033,
+      "mode_share": 0.07304520957148636,
+      "tod_factors": 0.030798123021777396,
+      "od_matrix": 0.9299473677737464,
+      "trip_production": 0.3713276665443699,
+      "trip_attraction": 0.348200559675106,
+      "network_free_speed": 0.2899947406753075,
+      "zone_employment": 0.19896641733587309,
+      "network_lanes": 0.7852941176470588,
+      "link_volume": 0.5126435218659742
+    },
+    "quantity_points": {
+      "zone_population": 1.438578947368421,
+      "congestion_speed": 0.08636842105263158,
+      "mode_share": 0.9757894736842104,
+      "tod_factors": 1.0202105263157895,
+      "od_matrix": 1.1745263157894736,
+      "trip_production": 0.9926842105263158,
+      "trip_attraction": 1.0291578947368423,
+      "network_free_speed": 0.17189473684210527,
+      "zone_employment": 1.2647368421052632,
+      "network_lanes": 1.2399473684210527,
+      "link_volume": 0.0029473684210526317
+    },
+    "official_validation_sha256": "8fb329cec740011e37d93317447c1154e69d810eb24e4bf3c9fccc02c32689ec"
+  },
+  "locked_candidate": {
+    "stage1": 53.27,
+    "V": 9.44,
+    "gates": "8 of 8 passed",
+    "warns": [],
+    "failures": [],
+    "gap": 0.00178307,
+    "raw_metric": {
+      "zone_population": 0.08888497109847412,
+      "congestion_speed": 0.4526449285364974,
+      "mode_share": 0.07304520957148622,
+      "tod_factors": 0.030798123021777327,
+      "od_matrix": 0.9299473677737465,
+      "trip_production": 0.35426640146713567,
+      "trip_attraction": 0.3359625991220766,
+      "network_free_speed": 0.2899947406753075,
+      "zone_employment": 0.19896641733587309,
+      "network_lanes": 0.7852941176470588,
+      "link_volume": 0.5324994329241634
+    },
+    "quantity_points": {
+      "zone_population": 1.438578947368421,
+      "congestion_speed": 0.08636842105263158,
+      "mode_share": 0.9757894736842104,
+      "tod_factors": 1.0202105263157895,
+      "od_matrix": 1.1745263157894736,
+      "trip_production": 1.0195263157894738,
+      "trip_attraction": 1.0484210526315791,
+      "network_free_speed": 0.17189473684210527,
+      "zone_employment": 1.2647368421052632,
+      "network_lanes": 1.2399473684210527,
+      "link_volume": 0.0029473684210526317
+    },
+    "official_validation_sha256": "83929fb3229eac742b10161562bd461cde2fde15694e13ad5f7579aa596e3a7e"
+  },
+  "cv": {
+    "ridge": 1,
+    "blend": 0.25,
+    "mean_fold_share_l1": 0.6842033935720666
+  },
+  "weighted_control_subtotal_change": 0.0,
+  "nmae_reductions": {
+    "trip_production": 0.01706126507723421,
+    "trip_attraction": 0.012237960553029392
+  },
+  "model_lock_sha256": "4626d86de5b34609c15cb879b05f0145a907f59c03d67dfa6905f6cb35303258"
+}

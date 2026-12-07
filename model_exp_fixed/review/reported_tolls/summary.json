@@ -1,0 +1,38 @@
+{
+  "rule": {
+    "BROOKLYN-BATTERY TUNNEL": "Hugh L. Carey Tunnel",
+    "BROOKLYN BATTERY TUNNEL": "Hugh L. Carey Tunnel",
+    "BATTERY TUNNEL": "Hugh L. Carey Tunnel",
+    "HUGH L. CAREY TUNNEL": "Hugh L. Carey Tunnel",
+    "MIDTOWN TUNNEL": "Queens-Midtown Tunnel",
+    "QUEENS MIDTOWN TUNNEL": "Queens-Midtown Tunnel",
+    "QUEENS-MIDTOWN TUNNEL": "Queens-Midtown Tunnel",
+    "GEORGE WASHINGTON BRIDGE": "George Washington Bridge",
+    "HENRY HUDSON BRIDGE": "Henry Hudson Bridge",
+    "LINCOLN TUNNEL": "Lincoln Tunnel",
+    "HOLLAND TUNNEL": "Holland Tunnel"
+  },
+  "counts": {
+    "eligible_mapped_external_auto": 1615,
+    "explicit_consistent": 351,
+    "corrected": 119,
+    "confirmed": 232,
+    "explicit_other_market": 12
+  },
+  "old_sha256": "ea081690023814d88da442614caccc4998b5cfd5cae68cbb8643867913175799",
+  "new_sha256": "c1e0d59f7e5b515ed2908bf41fa9ac2ae009e1fb87bdb21b82f43b75d0832e4e",
+  "matched_inputs": {
+    "rhts_diary": "f87c5e3953030fb66d539e2f4e36d44bd23da2b1249a6bcb9c7957a6fa9ccee4",
+    "rhts_gazetteer_us": "d1f4f1037e7d96d073a5b7c155289b7a974483b638f045d568848bde5219ad3b"
+  },
+  "totals_before": [
+    17499,
+    9917123.177237596,
+    799584.0687164313
+  ],
+  "totals_after": [
+    17499,
+    9917123.177237596,
+    799584.0687164315
+  ]
+}

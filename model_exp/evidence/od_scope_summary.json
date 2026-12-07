@@ -1,0 +1,32 @@
+{
+  "all_model_positive_hbw_workplace_cells_checked": 82,
+  "cms_complete_journeys": 2391,
+  "cms_households": 682,
+  "cms_people": 682,
+  "cms_trip_weight_allocation": "One expansion weight per reconstructed linked journey; zonal and citywide sensitivities shown. Balance non-holiday weekdays with corresponding day-table weights. Last-leg and single-leg sensitivities shown.",
+  "counties": 5,
+  "diagnostic_cms_stages": {
+    "excluded_reported_home_differs_from_household_county": 3,
+    "included_complete_journeys": 2391,
+    "included_differing_zonal_leg_weights": 2,
+    "included_multileg": 1834,
+    "incomplete_or_mixed_survey_day": 4922
+  },
+  "diagnostic_tv_borough_origin_shares": 0.052153490795055324,
+  "lodes_2024_nyc_to_nyc_county_primary_jobs": 1506092,
+  "max_abs_reconciliation_error_trips": 3.4924596548080444e-10,
+  "model_ambiguous_age_pa": 40157.132436425476,
+  "model_known_19plus_pa": 1587731.1609731454,
+  "model_reconciled_pa_all_regional_homes": 2275777.8052590312,
+  "model_reconciled_workplace_cells": 65,
+  "modeled_weighted_rhts_workplace_groups_matched": 363,
+  "nonexternal_cells_used_for_outside_workplaces": 6,
+  "outside_workplace_pa_in_nonexternal_gateway_cells": 28935.312606615713,
+  "scope": "Five borough home counties, weekday home/work person trips, all modes, both directions in PA orientation. Model workplace on island, CMS work endpoint in New York County. Model 19+ compared to CMS 18+, with age and linked-trip sensitivities. No full-purpose model OD agreement metric, independent OD coverage score or estimated all-OD accuracy.",
+  "source_checksums": {
+    "cms_cms2024_days": "5451467595db79447c0a40ba5b08b049f1c8c229522aed324413b8efb80ce446",
+    "cms_cms2024_trips": "96a83ce24991726a8bafc5562e860274cdeaf8f9f65d846122e549293b10097e",
+    "cms_household_2024_residence": "9c83bb6c141a105d93490dbf63db13c85ad716c19643e4c854761a1272d529cd",
+    "lodes_od_main": "467be5e20418293c70330be4e065bc803c0ef30f2d7f02da4ec1a42e06bfa98c"
+  }
+}

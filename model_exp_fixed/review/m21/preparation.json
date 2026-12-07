@@ -1,0 +1,286 @@
+{
+  "segments": 38,
+  "stops": 40,
+  "run_count": {
+    "E": 14,
+    "W": 14
+  },
+  "excluded": [
+    {
+      "direction": "W",
+      "stop_id": 404895,
+      "offset_m": 301.3201923811874
+    }
+  ],
+  "access_links": 7,
+  "zones": 2,
+  "transfers": 48,
+  "missing_zone": [
+    {
+      "zone": "s2:L13:89c2597c",
+      "centroid": 90000029,
+      "stop": "401598",
+      "walk_m": 181.5336971777144
+    },
+    {
+      "zone": "s2:L13:89c2597c",
+      "centroid": 90000029,
+      "stop": "401599",
+      "walk_m": 210.94955251760348
+    },
+    {
+      "zone": "s2:L13:89c2597c",
+      "centroid": 90000029,
+      "stop": "405350",
+      "walk_m": 217.79668619632616
+    },
+    {
+      "zone": "s2:L13:89c2597c",
+      "centroid": 90000029,
+      "stop": "403808",
+      "walk_m": 229.76886054195046
+    }
+  ],
+  "calls": [
+    {
+      "direction": "E",
+      "stop_id": "404990",
+      "reference": true,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "403851",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "400917",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "404132",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402022",
+      "reference": true,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402023",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402024",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "405172",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402027",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "E",
+      "stop_id": "402028",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402029",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "401787",
+      "reference": true,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402032",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402033",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "402034",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "404100",
+      "reference": true,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "403808",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "401598",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "401599",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "E",
+      "stop_id": "401600",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "E",
+      "stop_id": "803115",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "405372",
+      "reference": true,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "W",
+      "stop_id": "405352",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "W",
+      "stop_id": "403380",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "W",
+      "stop_id": "401624",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "405350",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "403303",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "402067",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "402068",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "405311",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "403731",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "W",
+      "stop_id": "402071",
+      "reference": false,
+      "scheduled_calls": 4
+    },
+    {
+      "direction": "W",
+      "stop_id": "404155",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "405361",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "400720",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "403323",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "400719",
+      "reference": true,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "405575",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "403853",
+      "reference": false,
+      "scheduled_calls": 5
+    },
+    {
+      "direction": "W",
+      "stop_id": "403854",
+      "reference": true,
+      "scheduled_calls": 4
+    }
+  ]
+}

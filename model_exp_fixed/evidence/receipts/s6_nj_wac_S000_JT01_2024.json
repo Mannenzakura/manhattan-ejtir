@@ -1,0 +1,10 @@
+{
+  "source": "nj_wac_S000_JT01_2024",
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/nj/wac/nj_wac_S000_JT01_2024.csv.gz",
+  "checksum": "1e13e282aa702cc2709d579a23f4902e235dbd4c68d2ac9f11d23cc8eb8c9be7",
+  "bytes": 1427593,
+  "fetched_utc": "2026-11-28T16:33:43.382146+00:00",
+  "http_status": 200,
+  "status": 200,
+  "detail": "Full publisher fetch observed in review/source_refetch.csv; native reference is recorded."
+}

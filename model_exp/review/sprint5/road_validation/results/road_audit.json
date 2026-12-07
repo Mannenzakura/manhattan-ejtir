@@ -1,0 +1,127 @@
+{
+  "urban_one_lane_lookup": {
+    "official_numeric_only": 0.20379575237234523,
+    "basis": "recomputed normalised_mae over 113 common entities",
+    "details": {
+      "scale": "one_minus",
+      "coverage": 1.0,
+      "coverage_basis": "entity_count",
+      "coverage_measure": 113.0,
+      "coverage_detail": "113 compared entities against a full-credit sample of 100",
+      "n_compared": 113,
+      "comparison_unit": "entities",
+      "identical_share": 0.0,
+      "full_credit_level": 100.0
+    },
+    "source_role_as_shipped": null,
+    "official_chain_refusal": "the network_capacity evidence row declares evidence_role='construction'; only data held back from construction can validate",
+    "diagnostic_sha256": "e422e281d4a7a8500abe3911ea120c51e35df775e2aa21dcd69bc3aee4aaa62e",
+    "equal_road_NMAE": 0.17630057803468208
+  },
+  "downtown_one_lane_lookup": {
+    "official_numeric_only": 0.14882516617715255,
+    "basis": "recomputed normalised_mae over 113 common entities",
+    "details": {
+      "scale": "one_minus",
+      "coverage": 1.0,
+      "coverage_basis": "entity_count",
+      "coverage_measure": 113.0,
+      "coverage_detail": "113 compared entities against a full-credit sample of 100",
+      "n_compared": 113,
+      "comparison_unit": "entities",
+      "identical_share": 0.0,
+      "full_credit_level": 100.0
+    },
+    "source_role_as_shipped": null,
+    "official_chain_refusal": "the network_capacity evidence row declares evidence_role='construction'; only data held back from construction can validate",
+    "diagnostic_sha256": "1286225a72aba226a8c02dfca5f4e656dc464328f5575e1d60ba36fb54f39287",
+    "equal_road_NMAE": 0.16849015317286653
+  },
+  "capacity_structure": {
+    "input_sha256": "4b953871513f0128c99bf0d34691283b28df6b42304882b8bf5fce9a1de61ff2",
+    "n_links": 113,
+    "inventory_roads": 21,
+    "street_names": 17,
+    "independent_NYC_measured_capacities": 0,
+    "classes": {
+      "Arterial": 100,
+      "MajorCollector": 13
+    }
+  },
+  "osm": {
+    "registered_hour_sha256": "f26ee66d2016aa2dfc536ca87be1f0d208c8ad757a3c4ca37de8076e3fa39094",
+    "worldwide_raw_edits": {
+      "all_way_edits": 12038,
+      "edits_with_highway": 3124,
+      "edits_with_maxspeed": 362,
+      "edits_in_survey_changeset": 88
+    },
+    "matched_local_model_links": 7,
+    "physical_local_segments": 5,
+    "matched_local_ways": {
+      "5672036": {
+        "name": "West 47th Street",
+        "maxspeed": "25 mph",
+        "changeset": "42166412"
+      },
+      "5672991": {
+        "name": "East 42nd Street",
+        "maxspeed": "25 mph",
+        "changeset": "42166412"
+      },
+      "167922070": {
+        "name": "7th Avenue",
+        "maxspeed": "25 mph",
+        "changeset": "42166412"
+      }
+    },
+    "utc_source_changesets": 1,
+    "broader_snapshot_context": {
+      "unmatched": 86,
+      "static_explicit_match": 63,
+      "conflicting_speed_or_conditions": 5,
+      "short_link_under_15m": 28
+    },
+    "all_signs_identical_to_LION": true,
+    "local_model_speed_inputs": {
+      "LION_posted; posted or class speed as free-flow proxy; NYC train-only effective intersection time, Midtown surface approaches": 4,
+      "LION_posted; posted or class speed as free-flow proxy": 3
+    }
+  },
+  "posted_limit_context": {
+    "official_numeric_only": 0.2756587244776221,
+    "basis": "recomputed normalised_mae over 7 common entities",
+    "details": {
+      "scale": "one_minus",
+      "coverage": 0.07,
+      "coverage_basis": "entity_count",
+      "coverage_measure": 7.0,
+      "coverage_detail": "7 compared entities against a full-credit sample of 100",
+      "n_compared": 7,
+      "comparison_unit": "entities",
+      "identical_share": 0.0,
+      "full_credit_level": 100.0
+    },
+    "source_role_as_shipped": null,
+    "official_chain_refusal": "osm_hour_35137_speed_survey is not named as a source on the network_free_speed row of the evidence matrix",
+    "diagnostic_sha256": "e5fd278bd7d88b1985e5dbd26bceb7a5d86f9557b63053f94814bca520747b85"
+  },
+  "admitted_night_speed": {
+    "official_numeric_only": 0.2899947406753075,
+    "basis": "recomputed normalised_mae over 23 common entities",
+    "details": {
+      "scale": "one_minus",
+      "coverage": 0.23,
+      "coverage_basis": "entity_count",
+      "coverage_measure": 23.0,
+      "coverage_detail": "23 compared entities against a full-credit sample of 100",
+      "n_compared": 23,
+      "comparison_unit": "entities",
+      "identical_share": 0.0,
+      "full_credit_level": 100.0
+    },
+    "source_role_as_shipped": "probe_speed",
+    "official_chain_refusal": null,
+    "diagnostic_sha256": "66d1fcfa193da93906f719bb140f1c15e20520eefcb141875a850c8172c763bf"
+  }
+}

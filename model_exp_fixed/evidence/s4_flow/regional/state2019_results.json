@@ -1,0 +1,52 @@
+{
+  "all_diagnostic": {
+    "n": 61,
+    "rho": 0.256647903,
+    "NMAE": 0.837448869,
+    "GEH5": 0.03278688524590164,
+    "mass": 0.0011927060147658827,
+    "c": 0.005963530073829413,
+    "zero_model": 23
+  },
+  "spatial_holdout": {
+    "n": 48,
+    "rho": 0.297331919,
+    "NMAE": 0.830685125,
+    "GEH5": 0.041666666666666664,
+    "mass": 0.0009914423225009395,
+    "c": 0.0049572116125046976,
+    "zero_model": 16
+  },
+  "corridor_holdout": {
+    "n": 24,
+    "rho": 0.532499433,
+    "NMAE": 0.736799325,
+    "GEH5": 0.08333333333333333,
+    "mass": 0.0005469160804215786,
+    "c": 0.002734580402107893,
+    "zero_model": 10
+  },
+  "source_sha256": "06b02230aa6c4ad932905e216cdca804cb95370c6e4d19a9de94d2a32368d21c",
+  "county_year_rows": 708,
+  "actual_directional_rows": 269,
+  "unfiltered_unique_stations": 187,
+  "screen": {
+    "position and signed model match": 93,
+    "zero or multiple signed named model links within 20m": 79,
+    "named street intersection or offset side mismatch": 1,
+    "missing publisher coordinates": 54,
+    "surveyed offset disagrees with GIS position by >15m": 7,
+    "recorder has no parsed cardinal offset and cross-street": 3,
+    "missing unique registered station road name": 31,
+    "unmatched named offset cross street": 1
+  },
+  "aadt_am_sensitivity": {
+    "combined_unique_stations": 187,
+    "AM3_to_AADT_quantiles_05_50_95": [
+      0.11685076171005603,
+      0.16301785112832604,
+      0.22209380619976643
+    ],
+    "rank_am_vs_aadt": 0.9789059811810495
+  }
+}

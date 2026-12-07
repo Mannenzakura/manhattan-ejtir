@@ -1,0 +1,28 @@
+{
+  "period": "AM",
+  "mode": "auto",
+  "declared_principle": "user_equilibrium",
+  "declaration": "declared as principle='user_equilibrium'",
+  "movement_restrictions": "through traffic blocked at 90 nodes, matching the restriction the solver ran under",
+  "verdict": "SOLVED",
+  "certificate": {
+    "measure": "relative gap at the final link costs",
+    "statement": "every used path carries the minimum travel time for its OD pair",
+    "threshold": 0.01,
+    "relative_gap_true": 0.00173408,
+    "relative_gap_within_submitted_path_pool": 0.00188211,
+    "paths_used": 1949,
+    "od_pairs": 1188,
+    "worst_detour_ratio": 1.078,
+    "worst_detour": {
+      "path_id": "317",
+      "origin_zone_id": "s2:L13:89c258b4",
+      "destination_zone_id": "s2:L13:89c258e4",
+      "flow_vph": 2.4131,
+      "path_time_min": 8.00448,
+      "shortest_time_min": 7.42551
+    }
+  },
+  "detail": "relative gap 0.00173 against a published threshold of 1e-02",
+  "note": "The gap within the submitted path pool is 0.00188. Where that is small and the true gap is not, the path pool is self-consistent and incomplete - the submission is comparing its paths only with each other."
+}

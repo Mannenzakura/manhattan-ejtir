@@ -1,0 +1,22 @@
+{
+  "county": {
+    "ctpp_2017_21_workers": 2443990,
+    "ctpp_county_moe": 12879,
+    "ctpp_wage_workers_inc_incorporated": 2315105,
+    "lodes_2024_primary_jobs": 2338090
+  },
+  "ctpp_tracts": 310,
+  "lodes_tracts": 310,
+  "matched_with_total": 310,
+  "matched_with_wage_classes": 310,
+  "ctpp_tract_worker_sum": 1963395,
+  "matched_wage_vs_primary_jobs_nmae": 0.38906055225675734,
+  "geography": "Direct matching tract IDs in New York County. No conversion to frozen S2 cells. No estimate for a missing or suppressed class.",
+  "scope": "ACS workplace of the respondent including working at home; LODES primary payroll job attributed to reporting establishment. WFH, class, vintage and geocoding differ. This comparison is not formal zone_employment V.",
+  "receipts": {
+    "NY_2017thru2021_B202222_csv.zip": "5b91b8b4b26006e5d98ff001dad536dcfeafc0ed9fd4170dff7e1a1558a7718c",
+    "ny_wac_S000_JT01_2024.csv.gz": "b754a4d61437b879108ee4c4bb7c622ec44e3b5db351edab6e4e96d4f040515a"
+  },
+  "source": "https://downloads.transportation.org/CensusData/",
+  "ctpp_method": "https://ctppdata.transportation.org/CTPP_Methodology_Report.pdf"
+}

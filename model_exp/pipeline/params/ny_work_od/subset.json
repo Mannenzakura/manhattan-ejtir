@@ -1,0 +1,9 @@
+{
+  "original": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/od/ny_od_main_JT01_2024.csv.gz",
+  "source_sha256": "467be5e20418293c70330be4e065bc803c0ef30f2d7f02da4ec1a42e06bfa98c",
+  "predicate": "w_geocode begins with 36061; all rows, fields, order and original line endings preserved",
+  "rows": 1650631,
+  "uncompressed_subset_sha256": "8fe171070e11299e566f4a225c2ebf2e995f4d2b573ff1c601b77a57b6724967",
+  "derived_file": "ny_main_work36061.csv.xz",
+  "derived_sha256": "3c0074a10099569f2ae9f699576521445eb7ab4260261c82ce7bb28a1755393a"
+}

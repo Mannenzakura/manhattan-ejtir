@@ -1,0 +1,19 @@
+{
+  "layer": "trmg2_fc_count_validation",
+  "url": "https://github.com/Triangle-Modeling-and-Analytics/TRMG2/raw/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/docs/data/input/validation/count_comparison_by_fac_type.csv",
+  "sha256": "5402af8d1b5746d282001a8caa48775165af68046345fabed734cb5f4213d8bd",
+  "http": [
+    200,
+    200
+  ],
+  "hashes": [
+    "5402af8d1b5746d282001a8caa48775165af68046345fabed734cb5f4213d8bd",
+    "5402af8d1b5746d282001a8caa48775165af68046345fabed734cb5f4213d8bd"
+  ],
+  "accessed_utc": [
+    "2026-11-28T13:27:45.297821+00:00",
+    "2026-11-28T13:27:45.897649+00:00"
+  ],
+  "rows": 9,
+  "bytes": 487
+}

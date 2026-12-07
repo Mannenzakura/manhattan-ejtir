@@ -1,0 +1,16 @@
+[
+  {
+    "quality_rule": "status0_positive",
+    "available_day_direction_groups": 4,
+    "static_mae_min": 2.9858814490198604,
+    "historic_mae_min": 1.490221616560168,
+    "relative_reduction": 0.5009106550263925
+  },
+  {
+    "quality_rule": "all_positive",
+    "available_day_direction_groups": 4,
+    "static_mae_min": 2.7546936511941795,
+    "historic_mae_min": 1.0679286916786914,
+    "relative_reduction": 0.612323972498453
+  }
+]

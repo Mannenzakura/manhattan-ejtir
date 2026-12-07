@@ -1,0 +1,5 @@
+corridor_id,name,directed_model_links,first_fraction,last_fraction
+4616328,FDR N Catherine Slip - 25th St,68,0.9219946429522823,0.98854754686356
+4616329,FDR N 25th - 63rd St,72,1.0,0.5547461177708191
+4616332,FDR S 63rd - 25th St,70,0.9738453943999802,1.0
+4616333,FDR S 25th St - Catherine Slip,68,1.0,0.9295773274261427

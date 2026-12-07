@@ -1,0 +1,11 @@
+{
+  "publisher_url": "https://download.geofabrik.de/north-america/us/new-york/new-york-250101.osm.pbf",
+  "raw_bytes": 458548655,
+  "sha256": "918bcd164fb4f95c94ef9d647c4e02478ab4a65f6eb7d12c6f954fc222f6b933",
+  "derived_sha256": "3edf79f669044623ba1f312cbe67634b34b1715f2a9b807e2be7ea8a15d641d1",
+  "links": 3140,
+  "ways": 1933,
+  "output_sha256": "b01425543e95380abea02c841b675708af2302aee573d530a06e4956b717cbbc",
+  "agreed": 2207,
+  "full_static_source_fits_archive": false
+}

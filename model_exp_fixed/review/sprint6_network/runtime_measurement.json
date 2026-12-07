@@ -1,0 +1,9 @@
+{
+  "kit": "v4.0.3",
+  "source_archive_sha256": "20b25c38aeffffd07fa174b0aabc5127b0888958b13d1be5bfdf2d63e17737c0",
+  "cpu_count": 4,
+  "job_memory_bytes": 17179869184,
+  "network": "offline Python network block",
+  "rerun_seconds": 10.7,
+  "scope": "Neutral pipeline process elapsed time in the independent official R1 rebuild of the preceding seal. Model and data are unchanged."
+}

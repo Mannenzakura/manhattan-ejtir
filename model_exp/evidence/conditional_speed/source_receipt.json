@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/Triangle-Modeling-and-Analytics/TRMG2/raw/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/ff_speed_alpha_beta.csv",
+  "final_url": "https://raw.githubusercontent.com/Triangle-Modeling-and-Analytics/TRMG2/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/ff_speed_alpha_beta.csv",
+  "checksum": "1cc7d05ed35ddba228421ea9d7dc181b31a822b6ba869b4c4534efbd56bbf887",
+  "bytes": 1735,
+  "refetch_utc": "2026-11-28T11:03:10.993282+00:00",
+  "initial_retrieval_utc": "2026-11-28T10:56:44+00:00",
+  "http_status": 200,
+  "git_commit": "dcf9a5af2e25bf90243b5f6d03f81a3574e280b3"
+}

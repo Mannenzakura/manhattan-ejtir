@@ -1,0 +1,10 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+%28starts_with%28link_name%2C%2749th+%27%29+OR+starts_with%28link_name%2C%2757th+%27%29%29+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-12-04T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-12-04T10%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-12-11T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-12-11T10%3A00%3A00%27%29%29&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=50000",
+  "sha256": "13fdc75542d0b730cb57bad8ef73fb66f5f63b73fff35354442787fb607a11dc",
+  "bytes": 1685133,
+  "repeat_sha256": "13fdc75542d0b730cb57bad8ef73fb66f5f63b73fff35354442787fb607a11dc",
+  "count": 11396,
+  "count_url": "https://data.cityofnewyork.us/resource/7ank-n7rd.json?%24where=borough%3D%27Manhattan%27+AND+%28starts_with%28link_name%2C%2749th+%27%29+OR+starts_with%28link_name%2C%2757th+%27%29%29+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-12-04T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-12-04T10%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-12-11T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-12-11T10%3A00%3A00%27%29%29&%24select=count%28%2A%29+as+n",
+  "fetched_utc": "2026-11-28T12:49:16.535068+00:00",
+  "fit_sha256": "1ab1f0ada10187ad97cb32b0dec983086de41c1e15e9b39239e549468d20c9a9"
+}

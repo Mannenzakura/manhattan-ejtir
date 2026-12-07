@@ -1,0 +1,61 @@
+{
+  "submission_id": "SZU-Manhattan-sprint9-v2",
+  "gates": "8 of 8 passed",
+  "fails": [],
+  "warn": [],
+  "stage1": 53.71,
+  "N": 18.71,
+  "V_diagnostic": 13.25,
+  "nodes": 5885,
+  "links_total": 8411,
+  "segment_directional_primitive": 13325,
+  "macro_directional_physical": 7969,
+  "centroid_connectors": 442,
+  "zone_count": 90,
+  "reachable_pairs_no_intermediate_centroid": 8100,
+  "physical_road_vkt_per_am_hour": 375245.0905,
+  "total_vkt_with_connectors_per_am_hour": 419755.5946,
+  "official_v403_g5_true_gap": 0.00177669,
+  "submitted_path_pool_gap": 0.00193609,
+  "multigraph_min_cost_gap": 0.00196341,
+  "orientation_delay_calibration": {
+    "train_dates": [
+      "2024-10-02",
+      "2024-10-16"
+    ],
+    "train_crosstown_n": 22,
+    "train_crosstown_obs_harmonic_kph": 14.8668,
+    "d_crosstown_s": 33.0,
+    "train_crosstown_pred_kph": 14.9478,
+    "train_avenue_n": 17,
+    "train_avenue_obs_harmonic_kph": 29.993,
+    "d_avenue_s": 5.0,
+    "train_avenue_pred_kph": 29.9496
+  },
+  "min_operating_speed_floor_kph": 15.0,
+  "strict_whole_path_spatial_exclusion": {
+    "aadt_links": 2681,
+    "aadt_sections": 288,
+    "aadt_mass_share": 0.28175234,
+    "am_ezpass_links": 141,
+    "am_ezpass_corridors": 30,
+    "night_ezpass_links": 134,
+    "night_ezpass_corridors": 31
+  },
+  "model_table_sha256": {
+    "zone.csv": "a7ce68493b0eaea5e107605c4404b57ce18ac8b020e9f2671afbc1b3c4fb50ff",
+    "node.csv": "fcf5feda3181653ce615e4b8d88d0d9f15cbf9f80e9c915b819be416c2e7926d",
+    "link.csv": "b03b72820915fe80c1b76fc9d9cb103d2bc19e2e251774c2648807d382fe5a48",
+    "zone_connector.csv": "559cc2e5730236ee2c1c8e5ed29439384985730fd000f21808200f9a7eec8686",
+    "trip_generation.csv": "4d6e172b9514053da4bb58e3f46693b5c7474159fb6241d32ef92fb254ace03f",
+    "od_daily_by_purpose_mode.csv": "dadf2819034080ea7404733668f2aafde50d81477d5afd3376fba1130ecc5a37",
+    "od_period.csv": "10862f07123e025b4a8c473187d5ae92003e10cab258757ae3de37502db33a52",
+    "link_flow.csv": "5fd102b5320470de35a2a0861950063afcfe388b109e18f03c1b2b101cd28e60",
+    "path_flow.csv": "660c679d5b12534c60205dbcca4ba22c72363d5082c58bd28ba09c5cb5b2bcc3",
+    "path_link.csv": "55e450eab60f88ebf82b886f080c9baee8c1e0f6fb605bbbdb5e69fc1e3999ec",
+    "od_time.csv": "89153b463c770023e095eba2fc2f3582f004f0daba6c95a94c62aabf795d3765",
+    "modes/bicycle/link.csv.gz": "284d4034542abf70c0757668192d875bae96bf44000412ae8abecef2f54a9ddc",
+    "modes/pedestrian/link.csv.gz": "35584e5a9a9179064cc19609562bd221d0416b9ef01f2843609610343f3cb7b6",
+    "modes/transit/link.csv.gz": "38fe364d5d2a382f1ede5c38b5b9d95bde1bff7745de9cba44a87a71e850fb22"
+  }
+}

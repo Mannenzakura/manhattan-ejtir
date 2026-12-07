@@ -1,0 +1,8 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+median_calculation_timestamp+%3E%3D+%272024-10-09T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-09T10%3A00%3A00%27&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=50000",
+  "final_url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+median_calculation_timestamp+%3E%3D+%272024-10-09T07%3A00%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-09T10%3A00%3A00%27&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=50000",
+  "checksum": "7f7ad32536e6333aad2bcc1ec21baa2d61bfdeaf015b3236436d0b923319f100",
+  "bytes": 4152346,
+  "http_status": 200,
+  "fetched_utc": "2026-11-28T06:34:38.848300+00:00"
+}

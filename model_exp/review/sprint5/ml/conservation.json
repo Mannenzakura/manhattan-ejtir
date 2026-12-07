@@ -1,0 +1,37 @@
+{
+  "all_fine_pair": {
+    "keys": 5676,
+    "absolute_max_person_trips": 13376.771481913398,
+    "abs_difference_sum": 703550.5932264263,
+    "sum_before": 9917123.177237736,
+    "sum_after": 9917123.17723772
+  },
+  "home_work_fine_pairs": {
+    "keys": 1488,
+    "absolute_max_person_trips": 0.0,
+    "abs_difference_sum": 0.0,
+    "sum_before": 2395239.2011790657,
+    "sum_after": 2395239.2011790657
+  },
+  "purpose_mode": {
+    "keys": 20,
+    "absolute_max_person_trips": 6.984919309616089e-10,
+    "abs_difference_sum": 1.9681465346366167e-09,
+    "sum_before": 9917123.177237723,
+    "sum_after": 9917123.177237723
+  },
+  "period_purpose_mode": {
+    "keys": 80,
+    "absolute_max_person_trips": 1.0477378964424133e-09,
+    "abs_difference_sum": 6.696268428640906e-09,
+    "sum_before": 9917123.177237706,
+    "sum_after": 9917123.177237706
+  },
+  "period_purpose_mode_parent_pair": {
+    "keys": 1804,
+    "absolute_max_person_trips": 1.3969838619232178e-09,
+    "abs_difference_sum": 5.932183633206023e-09,
+    "sum_before": 9917123.177237703,
+    "sum_after": 9917123.177237699
+  }
+}

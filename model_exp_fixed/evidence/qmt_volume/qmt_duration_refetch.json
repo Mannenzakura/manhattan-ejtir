@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=transcom_id%2Cowner%2Clink_name%2Cdate_trunc_ymd%28data_as_of%29%2Cdate_extract_hh%28data_as_of%29%2Ccount%28%2A%29+as+valid_readings%2Cmin%28data_as_of%29+as+first_reading%2Cmax%28data_as_of%29+as+last_reading%2Cavg%28travel_time%3A%3Anumber%29+as+mean_travel_seconds%2Csum%28case%28travel_time%3A%3Anumber+%3E%3D+240%2C+1%2C+true%2C+0%29%29+as+readings_at_least_240s%2Csum%28case%28travel_time%3A%3Anumber+%3E%3D+300%2C+1%2C+true%2C+0%29%29+as+readings_at_least_300s%2Csum%28case%28travel_time%3A%3Anumber+%3E%3D+360%2C+1%2C+true%2C+0%29%29+as+readings_at_least_360s&%24where=transcom_id%3D%274456511%27+AND+data_as_of+%3E%3D+%272024-10-01T00%3A00%3A00%27+AND+data_as_of+%3C+%272024-11-01T00%3A00%3A00%27+AND+date_extract_hh%28data_as_of%29+between+6+and+10+AND+status%3D%270%27+AND+speed%3A%3Anumber%3E0+AND+travel_time%3A%3Anumber%3E0&%24group=transcom_id%2Cowner%2Clink_name%2Cdate_trunc_ymd%28data_as_of%29%2Cdate_extract_hh%28data_as_of%29&%24order=date_trunc_ymd%28data_as_of%29%2Cdate_extract_hh%28data_as_of%29&%24limit=1000",
+  "sha256": "8398488ce94a4b18ea14b40e5799d7f82ebef80fd0fd8f0943a31342219b092e",
+  "bytes": 28549,
+  "http_status": 200,
+  "accessed_utc": "2026-11-28T11:19:45.525838+00:00"
+}

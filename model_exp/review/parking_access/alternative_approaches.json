@@ -1,0 +1,24 @@
+{
+  "scope": "Positive path-flow changes among the affected 20 OD pairs, grouped once by physical Lincoln Tunnel entrance. No individual traveller tracking.",
+  "total_vph": 433.12975468425213,
+  "groups": {
+    "31904": {
+      "named_approach": "9 Avenue",
+      "gross_positive_rerouted_flow_vph": 421.5828673113853,
+      "share": 0.9733408124286349,
+      "positive_path_deltas": 24
+    },
+    "37205": {
+      "named_approach": "West 39 Street",
+      "gross_positive_rerouted_flow_vph": 11.106014402310192,
+      "share": 0.02564131021293234,
+      "positive_path_deltas": 2
+    },
+    "1868": {
+      "named_approach": "West 40 Street",
+      "gross_positive_rerouted_flow_vph": 0.4408729705566491,
+      "share": 0.0010178773584327903,
+      "positive_path_deltas": 1
+    }
+  }
+}

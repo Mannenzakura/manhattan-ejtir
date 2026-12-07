@@ -1,0 +1,73 @@
+{
+  "component": "behavioural_response",
+  "tests": 4,
+  "passed": 4,
+  "failed": 0,
+  "reported_only": [
+    "capacity_lever"
+  ],
+  "seconds": 58.4,
+  "note": "Direction and rough magnitude only. A model is not wrong for predicting a smaller shift than another model; it is wrong for predicting the wrong sign, because the wrong sign means the mechanism is absent.",
+  "results": [
+    {
+      "test": "faster_roads",
+      "status": "PASS",
+      "perturbation": "free-flow speed x1.30 on all 7965 links",
+      "measure": "auto share of daily person trips",
+      "expected": "increase",
+      "baseline": 0.112443,
+      "perturbed": 0.115412,
+      "relative_change": 0.026408,
+      "detail": "responded in the expected direction",
+      "why_it_matters": "Reducing the time cost of driving must not reduce the number of people who drive. If it does, the modes are not being costed independently."
+    },
+    {
+      "test": "cheaper_transit",
+      "status": "PASS",
+      "perturbation": "transit access time 9 -> 4.0 minutes",
+      "measure": "transit share of daily person trips",
+      "expected": "increase",
+      "baseline": 0.472597,
+      "perturbed": 0.487997,
+      "relative_change": 0.032585,
+      "detail": "responded in the expected direction",
+      "why_it_matters": "The intervention every transit agency buys. A model that cannot represent it cannot be used to appraise it."
+    },
+    {
+      "test": "more_population",
+      "status": "PASS",
+      "perturbation": "zone s2:L13:89c258bc population x1.50",
+      "measure": "productions of the zone whose population grew",
+      "expected": "proportional",
+      "baseline": 256373.031685,
+      "perturbed": 347560.26501,
+      "relative_change": 0.355682,
+      "detail": "moved 35.6% against a 50% input change, an elasticity of 0.71",
+      "why_it_matters": "Trip generation is the one relationship in the chain that is close to mechanical. A 50% population increase should move productions by a similar order, damped or amplified but not absent."
+    },
+    {
+      "test": "fewer_lanes",
+      "status": "PASS",
+      "perturbation": "one lane removed from 296 of the busiest roads",
+      "measure": "vehicle-hours of congestion delay",
+      "expected": "increase",
+      "baseline": 333.563337,
+      "perturbed": 1915.893843,
+      "relative_change": 4.743718,
+      "detail": "responded in the expected direction",
+      "why_it_matters": "Removing road space from the busiest corridors must cost travel time somewhere. A model indifferent to how much road there is, is not an assignment."
+    },
+    {
+      "test": "capacity_lever",
+      "status": "INFO",
+      "perturbation": "input capacity x0.50 on the 200 highest-capacity links",
+      "measure": "vehicle-hours of congestion delay",
+      "expected": "lever",
+      "baseline": 333.563337,
+      "perturbed": 364.741503,
+      "relative_change": 0.09347,
+      "detail": "the model reads this input; the response was 9.35%",
+      "why_it_matters": "Reported, not scored. Whether the model reads the capacity column at all determines which interventions it can represent, and that belongs in the model note rather than in a score."
+    }
+  ]
+}

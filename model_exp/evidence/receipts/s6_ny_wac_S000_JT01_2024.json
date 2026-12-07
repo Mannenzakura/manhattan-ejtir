@@ -1,0 +1,10 @@
+{
+  "source": "ny_wac_S000_JT01_2024",
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/wac/ny_wac_S000_JT01_2024.csv.gz",
+  "checksum": "b754a4d61437b879108ee4c4bb7c622ec44e3b5db351edab6e4e96d4f040515a",
+  "bytes": 2684196,
+  "fetched_utc": "2026-11-28T16:33:45.304027+00:00",
+  "http_status": 200,
+  "status": 200,
+  "detail": "Full publisher fetch observed in review/source_refetch.csv; native reference is recorded."
+}

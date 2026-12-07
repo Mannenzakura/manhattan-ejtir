@@ -1,0 +1,11 @@
+{
+  "source_url": "https://data.census.gov/api/access/data/table?d=ACS+5-Year+Estimates+Detailed+Tables&g=050XX00US36061%241400000&tid=ACSDT5Y2024.B08301",
+  "download_url": "https://data.census.gov/api/access/data/table?d=ACS+5-Year+Estimates+Detailed+Tables&g=050XX00US36061%241400000&tid=ACSDT5Y2024.B08301",
+  "accessed_utc": "2026-11-28T11:11:32.948370+00:00",
+  "sha256": "1c5356e5e5bc72cef9bdeabf72371c00388224d757c38d4deb91e2423d1b8011",
+  "bytes": 155990,
+  "http_status": 200,
+  "identical_refetch": true,
+  "filename": "api_csv.json",
+  "checked_utc": "2026-11-28T11:19:35.070023+00:00"
+}

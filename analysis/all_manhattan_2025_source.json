@@ -1,0 +1,4 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/7ym2-wayt.csv?%24select=requestid%2Cyr%2Cm%2Cd%2Csegmentid%2Cstreet%2Cdirection%2Cwktgeom%2Ccount%28%2A%29+as+n%2Ccount%28distinct+hh%2A60%2Bmm%29+as+nclock%2Csum%28vol%29+as+total&%24where=boro%3D%27Manhattan%27+AND+yr%3D2025+AND+hh+between+7+and+9&%24group=requestid%2Cyr%2Cm%2Cd%2Csegmentid%2Cstreet%2Cdirection%2Cwktgeom&%24order=requestid%2Cyr%2Cm%2Cd%2Csegmentid%2Cdirection%2Cwktgeom&%24limit=50000",
+  "sha256": "f3f60abd21f4543a76b2de8d484c74955452ba30477524d0431776403437f0d8"
+}

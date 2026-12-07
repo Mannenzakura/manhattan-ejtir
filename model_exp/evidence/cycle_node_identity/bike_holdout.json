@@ -1,0 +1,10 @@
+{
+  "description": "Hold back 256 geographically distributed pre-existing segment endpoint keys. Predict each orientation directly from the two original geometries and the attributed LION node registry. Both Park Row and Pearl St are excluded. Undetermined matches are separately reported. The controls use the same official inventories, not an external survey.",
+  "sample": 256,
+  "streets": 142,
+  "accepted": 30,
+  "both_keys_correct": 30,
+  "accepted_incorrect": 0,
+  "abstained": 226,
+  "tolerance_m": 0.15
+}

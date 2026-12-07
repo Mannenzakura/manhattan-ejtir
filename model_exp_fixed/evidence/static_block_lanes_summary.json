@@ -1,0 +1,63 @@
+{
+  "regular_matching": "Same all-island five-anchor, 10 m / 20 degree test and source exclusions used for full dated archive.",
+  "selection_rule": "Maximal complete-link coverage among fixed UTC version hours, earliest time on ties. Maximal minute is the same cohort; a minute file is carried because the hour archive exceeds packaging budget. Counts used to rank are independent of lane agreement.",
+  "hour": "2023-08-21T19",
+  "hour_link_count": 340,
+  "minute": "2023-08-21T19:26",
+  "minute_link_count": 340,
+  "source_url": "https://planet.openstreetmap.org/replication/minute/005/714/519.osc.gz",
+  "source_sha256": "6785fc4abd6bd2bfa3dd3f24906f06c03711d37a1a1d22b7f6ce08abe7f1b41c",
+  "snapshot_time": "2025-01-01T21:21:00Z",
+  "included": {
+    "links": 340,
+    "agree": 267,
+    "ways": 209
+  },
+  "source_changesets_by_way": {
+    "140197766": 209
+  },
+  "unique_editors": 1,
+  "changeset_comment": "Revert vandalism (removal of name:ru)",
+  "prior_lane_tag_audit": {
+    "requested": 209,
+    "prior_versions": 209,
+    "lanes_equal": 209,
+    "changeset": "140197766",
+    "changed_tag_counts": {
+      "name:ru": 209
+    }
+  },
+  "latitude_bands": {
+    "40.735-40.765": {
+      "links": 81,
+      "agree": 53,
+      "ways": 67
+    },
+    "40.765-40.800": {
+      "links": 159,
+      "agree": 128,
+      "ways": 78
+    },
+    "40.800 and above": {
+      "links": 53,
+      "agree": 45,
+      "ways": 31
+    },
+    "below 40.735": {
+      "links": 47,
+      "agree": 41,
+      "ways": 37
+    }
+  },
+  "full_island": {
+    "links": 3140,
+    "agree": 2207,
+    "ways": 1933
+  },
+  "extended_midtown": {
+    "links": 166,
+    "agree": 85,
+    "ways": 153
+  },
+  "limits": "Every underlying way had a Russian alternative name restored in the same mapping operation. All 209 lane counts were inherited unchanged. The edit documents exact values and versions but constitutes no new street inspection. The citywide slice and Midtown transfer are also reported. These checks come from the same OSM contributor database; they cannot establish three independent sources or network-wide lane accuracy."
+}

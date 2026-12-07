@@ -1,0 +1,94 @@
+{
+  "history": [
+    {
+      "factor": 1.0,
+      "name": "p100",
+      "objective": 0.1611417799557076,
+      "training_time_nmae": 0.1611417799557076,
+      "training_ATR": 0.6556919455220244,
+      "period": "AM",
+      "occupancy": 1.4067968248591838,
+      "hours": 3,
+      "non_intra_od": 1188,
+      "paths": 1786,
+      "demand_vph": 54585.2463564288,
+      "relative_gap": 0.0019846921590726554,
+      "iterations": 3,
+      "max_path_to_link_error": 3.637978807091713e-12
+    },
+    {
+      "factor": 0.9,
+      "name": "p90",
+      "objective": 0.2549595217085379,
+      "training_time_nmae": 0.16033785074983703,
+      "training_ATR": 0.7030027810013748,
+      "period": "AM",
+      "occupancy": 1.4067968248591838,
+      "hours": 3,
+      "non_intra_od": 1188,
+      "paths": 1703,
+      "demand_vph": 54585.2463564288,
+      "relative_gap": 0.0014011060701973152,
+      "iterations": 2,
+      "max_path_to_link_error": 3.637978807091713e-12
+    },
+    {
+      "factor": 0.8,
+      "name": "p80",
+      "objective": 0.35374610437801457,
+      "training_time_nmae": 0.15982533480184968,
+      "training_ATR": 0.7526523303101068,
+      "period": "AM",
+      "occupancy": 1.4067968248591838,
+      "hours": 3,
+      "non_intra_od": 1188,
+      "paths": 1672,
+      "demand_vph": 54585.2463564288,
+      "relative_gap": 0.0014787859671558303,
+      "iterations": 2,
+      "max_path_to_link_error": 4.547473508864641e-12
+    },
+    {
+      "factor": 0.7,
+      "name": "p70",
+      "objective": 0.5986512436647539,
+      "training_time_nmae": 0.3124374498330714,
+      "training_ATR": 0.7987988424378656,
+      "period": "AM",
+      "occupancy": 1.4067968248591838,
+      "hours": 3,
+      "non_intra_od": 1188,
+      "paths": 1700,
+      "demand_vph": 54585.2463564288,
+      "relative_gap": 0.001407322052566851,
+      "iterations": 2,
+      "max_path_to_link_error": 2.7284841053187847e-12
+    }
+  ],
+  "selected": {
+    "factor": 1.0,
+    "name": "p100",
+    "objective": 0.1611417799557076,
+    "training_time_nmae": 0.1611417799557076,
+    "training_ATR": 0.6556919455220244,
+    "period": "AM",
+    "occupancy": 1.4067968248591838,
+    "hours": 3,
+    "non_intra_od": 1188,
+    "paths": 1786,
+    "demand_vph": 54585.2463564288,
+    "relative_gap": 0.0019846921590726554,
+    "iterations": 3,
+    "max_path_to_link_error": 3.637978807091713e-12
+  },
+  "fit_corridors": [
+    4616328,
+    4616333
+  ],
+  "fit_dates": [
+    "2022-05-11",
+    "2022-11-09"
+  ],
+  "changed_links": 671,
+  "train_protocol_sha256": "5862dc01a233b51051b57f2f148e32387930e46912deaec7c988f72ffaef0079"
+}

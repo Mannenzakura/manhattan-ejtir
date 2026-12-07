@@ -1,0 +1,91 @@
+{
+  "gates": "8 of 8 passed",
+  "fails": [],
+  "warn": [],
+  "stage1": 53.57,
+  "N": 18.57,
+  "relative_gap": 0.0009096,
+  "segment_directional": 15223,
+  "macro_directional": 9521,
+  "zone_count": 90,
+  "reachable_pairs": 8100,
+  "max_OD_free_time_abs_error_min": 3.197442310920451e-14,
+  "max_arc_free_time_abs_error_min": 8.881784197001252e-16,
+  "max_relative_congestion_coefficient_error": 2.2899524374959592e-14,
+  "checksums": [
+    [
+      "zone.csv",
+      "a7ce68493b0eaea5e107605c4404b57ce18ac8b020e9f2671afbc1b3c4fb50ff",
+      "a7ce68493b0eaea5e107605c4404b57ce18ac8b020e9f2671afbc1b3c4fb50ff"
+    ],
+    [
+      "trip_generation.csv",
+      "3e8502d1d5c5ce3eb930691d0a3788788edce3e018ecbab4b07296ded0c80a06",
+      "3e8502d1d5c5ce3eb930691d0a3788788edce3e018ecbab4b07296ded0c80a06"
+    ],
+    [
+      "od_period.csv",
+      "a27832b65b794cb2dd674d0bdfb3a717f880b90c1641b80b10212be211cf62d6",
+      "a27832b65b794cb2dd674d0bdfb3a717f880b90c1641b80b10212be211cf62d6"
+    ],
+    [
+      "od_daily_by_purpose_mode.csv",
+      "532926e81ef442f81b6cad0f81acfc72cf6a667b37c0c0bed1caea0fc8fb4df5",
+      "532926e81ef442f81b6cad0f81acfc72cf6a667b37c0c0bed1caea0fc8fb4df5"
+    ],
+    [
+      "zone_connector.csv",
+      "f764efa746a1f722073dec717f9069e4153de7ef5f79f1796fe8abe2f04b4f1f",
+      "f764efa746a1f722073dec717f9069e4153de7ef5f79f1796fe8abe2f04b4f1f"
+    ],
+    [
+      "modes/bicycle/link.csv.gz",
+      "6ef9bdabab23fc867b43d2a12b4cf77c49a56184eb60e243741391e0afac247c",
+      "6ef9bdabab23fc867b43d2a12b4cf77c49a56184eb60e243741391e0afac247c"
+    ],
+    [
+      "modes/bicycle/node.csv.gz",
+      "e4cbe8db56d0e93bff5571b5f3c3023ba39562bc03b22f554cc8965407a06f04",
+      "e4cbe8db56d0e93bff5571b5f3c3023ba39562bc03b22f554cc8965407a06f04"
+    ],
+    [
+      "modes/bicycle/zone_connector.csv.gz",
+      "65c02f2dc277963c81210bbb9e7301083a5b56b99f7d4d6ff24cc7cf4fb22eee",
+      "65c02f2dc277963c81210bbb9e7301083a5b56b99f7d4d6ff24cc7cf4fb22eee"
+    ],
+    [
+      "modes/pedestrian/link.csv.gz",
+      "60c9f2b9f22e5f3ae37f44885f3884d76dff36ad9da298c031df04a4f9c79624",
+      "60c9f2b9f22e5f3ae37f44885f3884d76dff36ad9da298c031df04a4f9c79624"
+    ],
+    [
+      "modes/pedestrian/node.csv.gz",
+      "854f3515e1e98b66d83abb144d83a0cd1a3a5748964f0501ddccacd0eb0a695a",
+      "854f3515e1e98b66d83abb144d83a0cd1a3a5748964f0501ddccacd0eb0a695a"
+    ],
+    [
+      "modes/pedestrian/zone_connector.csv.gz",
+      "979ad7c9818fd58fd3d6fcdce943aeec7512a71fc3fa7914c0eeceaa5b1f5c4c",
+      "979ad7c9818fd58fd3d6fcdce943aeec7512a71fc3fa7914c0eeceaa5b1f5c4c"
+    ],
+    [
+      "modes/transit/link.csv.gz",
+      "38fe364d5d2a382f1ede5c38b5b9d95bde1bff7745de9cba44a87a71e850fb22",
+      "38fe364d5d2a382f1ede5c38b5b9d95bde1bff7745de9cba44a87a71e850fb22"
+    ],
+    [
+      "modes/transit/node.csv.gz",
+      "539775850b1da704221d147aa207993798d1c9a9e9037eca0986a85000d50a85",
+      "539775850b1da704221d147aa207993798d1c9a9e9037eca0986a85000d50a85"
+    ],
+    [
+      "modes/transit/zone_connector.csv.gz",
+      "e40ecdf78fa11df4f7ba285d7242325434a0f070d3e1eb5477e48530f641f64a",
+      "e40ecdf78fa11df4f7ba285d7242325434a0f070d3e1eb5477e48530f641f64a"
+    ]
+  ],
+  "modal_lane_share": 0.390190106081294,
+  "max_OD_congested_time_abs_error_min_common_macro_assignment": 2.4868995751603507e-14,
+  "modal_capacity_share": 0.32675139166053985,
+  "historical_release_note": "Archived Sprint 6 (9,521-edge) certificate; see review/sprint8_network/network_certificate.json for the active Sprint 8 (7,969-edge B2) certificate."
+}

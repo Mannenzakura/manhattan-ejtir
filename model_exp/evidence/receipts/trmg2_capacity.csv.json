@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/Triangle-Modeling-and-Analytics/TRMG2/raw/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/capacity.csv",
+  "final_url": "https://raw.githubusercontent.com/Triangle-Modeling-and-Analytics/TRMG2/dcf9a5af2e25bf90243b5f6d03f81a3574e280b3/master/networks/capacity.csv",
+  "checksum": "fd7624d4d826686dd43b1a719cf50467643bf9fe9bd045a243153b2bb48a99bc",
+  "bytes": 3023,
+  "fetched_utc": "2026-11-28T06:24:58.965018+00:00",
+  "git_commit": "dcf9a5af2e25bf90243b5f6d03f81a3574e280b3",
+  "git_blob": "9cda390e87e23b9cd2f2a59de3a1ac93347324c0",
+  "http_status": 200
+}

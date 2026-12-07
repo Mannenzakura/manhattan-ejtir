@@ -1,0 +1,180 @@
+{
+  "reference_archive_sha256": "ade1d275ee6dd6a655060fef409ba8e943b7c3e1d1da9eb3c8dbadacc990d6fa",
+  "full_pipeline_sources": {
+    "archive_lane_validation.py": "e277c20685f05c9ee5e492b4902a67d57f4f5a8cb5a3193e12a2ce35da84921d",
+    "assign_period.py": "ad4bbef6b022d8fab7f94d115d9c3573a0123f0d8ff81e89cd7314135686ec78",
+    "audit_lane_attributes.py": "288247be8e5a9615b40247b087153a643dbdb3f2cb1ec310ba0bdd626e9ebc04",
+    "build_demand.py": "5dfb46b9029f3e4be9b240d41572e4683b25a2c67124ea7d77378065340a9cb0",
+    "build_evidence.py": "bfb03a4cc1c4f66cdc1224774520e3ff9ede0df37ea469bb651ca31cd05e4fb1",
+    "build_modes.py": "e9ca40dec6c604fa72d8d5b2131508069b020c43db1b49ee6a8e8bcb5e92d240",
+    "build_network.py": "1f824a2cd143db372d046c0369ee5605a2ab0c426b6faab21c30fea06f0616fb",
+    "capacity_transfer.py": "a936d99494d373273f54c6717d50d987bb31309bcfb5bc3cc1bf5625a491cb87",
+    "check_establishments.py": "d9a5328a0d75b5b04d50348faa37226d7a4e1bb53a54489795bd337a2de458c7",
+    "check_od_scope.py": "9e1cdf6c812ee80e30aafa34bd1b7f80941036e81ba439171da1548e5b542d16",
+    "check_posted_speed.py": "54c00344c28622d9c9e89a4c33a5dd0480515b40bb455cad40b423153eece265",
+    "check_probe_corridors.py": "e69de0ad666d7285133b677cb0df13f22e52cee1865cfe86dbc11ad250515dfb",
+    "check_survey_speed.py": "787f3228557a68bb9a8de736ca918dbe26c02e08542fe9471e487a263873ab25",
+    "classify_speed_provenance.py": "d8506c67ddff3ee6dfd78ef4d309d55ef3de7f0661ecdff174a2b7d001007e67",
+    "commute_and_clock.py": "69821910ea4c974a74a4afa5bc5e29e886b0ad16f6b30eebff1c3e7097815683",
+    "compare_ghsl.py": "d73ee8adda6853e094748d6bd60223eb6da990af9ee9d7c50fbc838da677fdeb",
+    "dated_lane_lineage.py": "fd37d93770e3326a03ca288b60175e155c3b16409128b40d5c8e8938135523f3",
+    "demand_controls.py": "0b970b75db3ff73b306d6287bde8a65e4707fbb55896f6f06894c41f2dcb1fd7",
+    "equilibrium.py": "9365b550b4fb55a875eb2bbe8747437b7d06c02d450e0faccff1011069a6205f",
+    "evidence_observations.py": "8d16167a0d2c08ca8bcabafb2eb0d80672a720b7c6b5dad3f198213ad872ed74",
+    "extended_lane_validation.py": "e86737983d22a3be75f294bc851efb4776b731b9adb9e65cb564ffb38656e030",
+    "extract_capacity_inventory.py": "170283234ed142820108524be99d0a68095d5741794da996bd9568af219a480e",
+    "extract_geometry.py": "473d89ec4236dc52efe60ff048a6eb2fdb1e47fe9bdce1db370f3533737a1f51",
+    "extract_state_gdb.py": "45a847c215d66049a03dbefe2017765bf65a3e8243f17566a4d20a32c6c99680",
+    "five_day_speeds.py": "310f674c6a1e1e972e958cde65ad52a7df96267a1743146022f7be50d9f1f8b0",
+    "flow_validation.py": "9b59ecfbc5d4bcfcdb7bde83300491b5d004bafa87382d05826f8720cc760c21",
+    "history_validation.py": "0186bf41aee18c8d01ba95ba6523853765ed4a4b7b69617d30d62e4a1a9e26aa",
+    "independent_behavior_checks.py": "9522b6d9a3281c7fd8a20027fde819c1300a14dbeeb998bd2ac6a6189a553112",
+    "land_evidence.py": "8d5b3e06b5cf8adb2b98685005c0cae918342441d2b8356664ff6bde2f1c4ad1",
+    "lane_comparison_adjudication.py": "fc1f59c3421ade8657a3791a9faa16df1c22dd5b982aac2e39d2828c1bb642b6",
+    "lodes_area.py": "9e0f7c17afb2df6f4059591ba0cd3f34fbb7001651ebe2e7ed68c38e76e551e7",
+    "m21.py": "3278451805c11e8e3d7521c97c75e571d99597c1bf8f1a31b363143b76c40259",
+    "midtown_extract.py": "8578d5a0d0a8ee85e67557d39c3f7f891b2aa0e53b125a3f2bb8d03888317ed7",
+    "midtown_speeds.py": "0734278522cffb65e7d0fb5843cb3e81d5ad4bb537a5dd18add48721034f3347",
+    "ml_demand.py": "3768a4f318ebb5428f391e550000df7a02e950f9464a815e58b272e9fe2969fd",
+    "night_validation.py": "d1101021148689f80f94e9a57382ac228b64c4ed3f1f4866daa359da3725158c",
+    "platform_wait.py": "34b6a6e2b3e256dc8b8c1707004a0b52712a9bb9b886676665a5d60bcfd26124",
+    "policy_response.py": "e41317c06058c48967b30f59a6b08c9a0179391013974e5d675307c8f648a329",
+    "postal_evidence.py": "9b605733f437707a2edd4c33e398410ef2c39ea833348a4494d278b8d5b8da6f",
+    "prepare_archived_lanes.py": "a67257e07529008d38bfa985400cee44152af6a72c8e8c08f28c0e786c946bd6",
+    "prepare_population_overlap.py": "d2fd06a6a87232ae0a107e0b09537a3254b36443a3b2c56bb2b06264a1626162",
+    "qmt_volume.py": "1e0ed92876aa09cd8d028dd71df6f3ae0d117dc3e3e0674b6f29570da8cc4dba",
+    "release_controls.py": "9bef780a19f079805d2a9638975b104d40a9d05eb0da1604d301d38b6be1f955",
+    "replication_lane_validation.py": "3df897e40f59976d1ed10c888d605b3c71d81fd0ab817e711417c600cdfcad3d",
+    "rhts_scope_control.py": "9560a70e4b5e718cd66fdaa8d0ebfb5f63849a8a5b10e21bb9251a5ffa0f97ab",
+    "run.py": "4e1ddc46d7a093d026ff2f46c9175ac9dc135cbcbceb2808f00a65e628f03955",
+    "s3_dotspeed.py": "78545be9dae6448653839b56850c78324f43cc61d48759d382413bb592957d0c",
+    "s4_counts.py": "cc49255056204f56571dc1d5edebba1dbb6e5537e198b3ab6eb0b36ba3400bd6",
+    "s4_crosscheck.py": "9c5d0c1fc426eba0ecfb0db779a4bfba818b1212d6f1d71854e2d88b96582a07",
+    "s5_flow_address.py": "c48c9a1e876ca6ffccd778e3aae7d58983be4a7ebe74479ff091df2ccfbfac8f",
+    "sbo_observations.py": "fd3de4ce4167156910fbf6c7edcb7321eca5c35ef73d03dc90e12b6cac8c7ece",
+    "shared_streets.py": "fa9d0ac1db7f0c392742e3a8872f3f56272a6845910011e9a60f9bda7286cd51",
+    "sprint3_annotations.py": "76f879dbf82ff7a6cba54e8dfd17c7b13dd248e11531fb2a12d78576de37ab7a",
+    "stable_lanes.py": "aae3c5d24d7491498763fa94af33960f8e76672350ac294477363244e96a8348",
+    "state_diagnostics.py": "76b230794f99ea6e863b4e18c3ac3d96e5be375080d19d936af9f5c54d0ce7c8",
+    "state_params.py": "a6ad5712b2fce466b0a2b3a3a142a40acfaae632d05babc995f454b94528046d",
+    "static_geography.py": "22e459dd3286ce262d81ba3ad7d2a217f854106da0f5ed1df8d6f5710aa4a723",
+    "tract_check.py": "2d1a7fb62a925a8edcf899aa6e671027a44604a46b47ed2c61d6acb7a7ced14e",
+    "transit_prior.py": "5b2add924bd6e750dd75f3c9667d5fd467ffe40eca4e8521e33805c3603c1745",
+    "trmg2_speed.py": "4691742c7780ae9954a9338c904e3b6c12ca71ad5302d0e73612bf85681e5f23"
+  },
+  "frozen_observation_tables": [
+    {
+      "quantity": "zone_population",
+      "source": "jrc_ghs_pop_2020",
+      "observed_file": "evidence/observed_zone_population_ghsl.csv",
+      "rows": "90",
+      "sha256": "5835080cf2cb37c4d4bb8c5587235a9ea7e3996c23c6c753f102a563525a2ac3",
+      "road_table": "0"
+    },
+    {
+      "quantity": "congestion_speed",
+      "source": "nycdot_2023_manhattan_probe_four_wednesdays",
+      "observed_file": "evidence/s3_2023_dotspeed/observed_speed.csv",
+      "rows": "20",
+      "sha256": "323f3ea1874594b8cf08a422806f5050869cba5cc9b3b4e092b3353a8715b752",
+      "road_table": "1"
+    },
+    {
+      "quantity": "network_lanes",
+      "source": "geofabrik_ny_261101",
+      "observed_file": "evidence/observed_lanes_2026_new_versions.csv",
+      "rows": "166",
+      "sha256": "2cd6b4414171e29094a9803d1c21bba3d848990911275ce9542cd9eb669784f8",
+      "road_table": "1"
+    },
+    {
+      "quantity": "mode_share",
+      "source": "nymtc_njtpa_1997_98_rthis",
+      "observed_file": "evidence/historical_mode_share.csv",
+      "rows": "5",
+      "sha256": "2e7530a8738619ce493b3befc5fec33878b6c2049d3d284fc33e7d3b78426398",
+      "road_table": "0"
+    },
+    {
+      "quantity": "tod_factors",
+      "source": "nymtc_njtpa_1997_98_rthis",
+      "observed_file": "evidence/historical_tod_factors.csv",
+      "rows": "4",
+      "sha256": "1d6e45b0439ea63a39be108c21de5723fa21355ee342ad0914e47b2e02ccb5cf",
+      "road_table": "0"
+    },
+    {
+      "quantity": "od_matrix",
+      "source": "nymtc_njtpa_1997_98_rthis",
+      "observed_file": "evidence/historical_od_matrix.csv",
+      "rows": "39",
+      "sha256": "2e943ca1e9553b8b2a172d8ab7928b3fffd79695ea9073c04b48a4b18359d8b6",
+      "road_table": "0"
+    },
+    {
+      "quantity": "trip_production",
+      "source": "nymtc_njtpa_1997_98_rthis",
+      "observed_file": "evidence/historical_trip_production.csv",
+      "rows": "78",
+      "sha256": "3a40c9830d3432c068b225ba836a71c85c05ce958a20c9bfa884edcd470148c2",
+      "road_table": "0"
+    },
+    {
+      "quantity": "trip_attraction",
+      "source": "nymtc_njtpa_1997_98_rthis",
+      "observed_file": "evidence/historical_trip_attraction.csv",
+      "rows": "78",
+      "sha256": "dcfeb7ee42231d19f473422049005b10c5edeee5ef097141568bc437a7d4841d",
+      "road_table": "0"
+    },
+    {
+      "quantity": "network_free_speed",
+      "source": "nycdot_midtown_ezpass_night4",
+      "observed_file": "evidence/night_validation/night_free_speed.csv",
+      "rows": "23",
+      "sha256": "66d1fcfa193da93906f719bb140f1c15e20520eefcb141875a850c8172c763bf",
+      "road_table": "1"
+    },
+    {
+      "quantity": "zone_employment",
+      "source": "uscb_zbp2023_zip_jobs",
+      "observed_file": "evidence/postal_employment.csv",
+      "rows": "50",
+      "sha256": "39ca7d84193377dfadc679fe35db805d81bc0ff45ccc50cbb74766cf3e2f8223",
+      "road_table": "0"
+    },
+    {
+      "quantity": "link_volume",
+      "source": "nycdot_manual_classes_2023_25_0710",
+      "observed_file": "evidence/s3_flow/observed_auto.csv",
+      "rows": "35",
+      "sha256": "fc040f3cb37b96828ce59dd5663652976826c058f2d890d04e97c246732c2cdb",
+      "road_table": "1"
+    },
+    {
+      "quantity": "network_lanes",
+      "source": "geofabrik_ny_250101",
+      "observed_file": "evidence/stable_lanes/geofabrik_complement.csv",
+      "rows": "2800",
+      "sha256": "dadadcf68a5708852ae941fa37fbb2464fa5e21e92cacaf506380a79b3ecdcd3",
+      "road_table": "1"
+    },
+    {
+      "quantity": "network_lanes",
+      "source": "osm_replication_minute_5714519",
+      "observed_file": "evidence/stable_lanes/minute.csv",
+      "rows": "340",
+      "sha256": "6a223353099d59fbe2b022dce811f982eab19ffdfc9946db3ed96562252f2176",
+      "road_table": "1"
+    },
+    {
+      "quantity": "link_volume",
+      "source": "nysdot_region11_2019_hourly",
+      "observed_file": "evidence/s5_flow_address/observed.csv",
+      "rows": "26",
+      "sha256": "668d414dc8a56675cd25d520780931d274105d5e3f0d15d6e1703ac57aac81b1",
+      "road_table": "1"
+    }
+  ],
+  "scope": "Full LION acquisition and previously fixed observations. Source geometry is independent of the choice to model a macro network."
+}

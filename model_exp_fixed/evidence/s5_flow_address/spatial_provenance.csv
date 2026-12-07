@@ -1,0 +1,27 @@
+station,direction,original_link_id,cohort,placement,observed_value,entity_id
+41102,1,0033854_W,published_coordinate,84 Ft. N/O W 47th Street    ,1635.6666666666667,1996
+41112,1,0032777_W,published_coordinate,139 Ft. N/O E 10 th Street   ,713.6666666666666,1449
+41128,1,0032481_W,published_coordinate,208 Ft. N/O Hester Street   ,400.0,1274
+41160,3,0173079_W,published_coordinate,101 Ft. E/O Park Ave.       ,472.3333333333333,10427
+41161,3,0069288_W,published_coordinate,214 Ft. W/O 2nd Ave.        ,628.6666666666666,4350
+41163,3,0219690_W,published_coordinate,140 Ft. W/O Madison Ave.    ,301.3333333333333,11578
+41172,3,0221034_W,published_coordinate,81 Ft. E/O 1st Ave.         ,810.6666666666666,11601
+41173,7,0036405_A,published_coordinate,263 Ft. W/O 2nd Ave.        ,703.6666666666666,2884
+41208,3,0038636_A,published_coordinate,142 Ft. W/O Frederick Douglass blvd.,442.6666666666667,3885
+41214,3,0072875_A,published_coordinate,128 Ft. E/O 10 th Ave.      ,597.0,5238
+41215,1,0072744_W,published_coordinate,119 Ft. N/O Post Ave.       ,404.3333333333333,5187
+42016,1,0038780_W,published_coordinate,118 Ft. N/O W 140 th Street ,43.333333333333336,3989
+42028,3,0034089_A,published_coordinate,300 Ft. W/O Broadway        ,413.0,2182
+42038,7,0033117_A,published_coordinate,246 Ft. W/O 1 st Ave.       ,205.0,1688
+42049,7,0032458_W,published_coordinate,416 Ft. E/O 8 th Ave.       ,194.66666666666666,1250
+42058,3,0023970_W,published_coordinate,123 Ft. E/O Forsyth St.     ,247.0,453
+44080,3,0034618_W,published_coordinate,301 Ft. E/O Ave. C          ,44.666666666666664,2450
+44109,7,0034197_A,published_coordinate,151 Ft. W/O Madison Ave.    ,357.3333333333333,2259
+44115,7,0310304_A,published_coordinate,138 Ft. W/O 2nd Ave.        ,81.0,15404
+44149,1,0110877_W,published_coordinate,189 Ft. S/O Gold Street     ,247.66666666666666,5454
+44158,3,0164122_A,published_coordinate,113 Ft. W/O Greenwich St.   ,259.3333333333333,8851
+44248,3,0330367_A,published_coordinate,223 Ft. S/O 6th Ave.        ,141.66666666666666,16903
+44347,3,0032599_A,published_coordinate,91 Ft. W/O Greene Street    ,89.33333333333333,1357
+46101,3,0310173_A,published_coordinate,420Ft. W/O 11 th Ave.       ,556.0,15361
+41140,7,0032507_W,published_offset,113 Ft. E/O Elizabeth Street ,452.0,1296
+42044,7,0032464_W,published_offset,268 Ft. W/O 8th Ave.        ,271.0,1256

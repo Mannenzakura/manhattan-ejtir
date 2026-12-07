@@ -1,0 +1,23 @@
+{
+  "url": "https://www.panynj.gov/content/dam/bus-terminals/pabt/pabtr-deis-september-2024/PABTR%20FEIS_APP%20B.4.2_Vehicular_Traffic.pdf",
+  "attempts": [
+    {
+      "time": "2026-11-29T15:46:55.858951+00:00",
+      "status": 200,
+      "sha256": "4840ca15a27b2afa65d571e927e6887cd23a5cd8ba618c32404b4c80fe1ef9fa",
+      "bytes": 9438545,
+      "final_url": "https://www.panynj.gov/content/dam/bus-terminals/pabt/pabtr-deis-september-2024/PABTR%20FEIS_APP%20B.4.2_Vehicular_Traffic.pdf"
+    },
+    {
+      "time": "2026-11-29T15:46:56.890151+00:00",
+      "status": 200,
+      "sha256": "4840ca15a27b2afa65d571e927e6887cd23a5cd8ba618c32404b4c80fe1ef9fa",
+      "bytes": 9438545,
+      "final_url": "https://www.panynj.gov/content/dam/bus-terminals/pabt/pabtr-deis-september-2024/PABTR%20FEIS_APP%20B.4.2_Vehicular_Traffic.pdf"
+    }
+  ],
+  "pdf_page": 15,
+  "printed_page": "B.4.2-15",
+  "report": "September 2024 Final Environmental Impact Statement, Appendix B.4.2 Vehicular Traffic",
+  "use": "Ancillary description of existing terminal network and conditional rooftop parking access. No individual LION-to-ramp-number inference."
+}

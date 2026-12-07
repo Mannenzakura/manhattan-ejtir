@@ -1,0 +1,7 @@
+scope,metric,observed_entities,minimum_hh,median_hh,entities_lt30,fraction_lt30,mass_lt30
+all_island_related,parent_OD,39,2,36.000000,18,0.461538,0.040413
+all_island_related,production,78,2,48.000000,29,0.371795,0.117024
+all_island_related,attraction,78,1,39.500000,28,0.358974,0.094621
+internal_to_internal,parent_OD,25,4,63.000000,12,0.480000,0.031844
+internal_to_internal,production,65,2,38.000000,29,0.446154,0.182739
+internal_to_internal,attraction,65,1,34.000000,28,0.430769,0.128232

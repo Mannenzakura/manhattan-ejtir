@@ -1,0 +1,38 @@
+[
+  {
+    "retrieval": 1,
+    "name": "count",
+    "time_utc": "2026-11-28T13:27:10.875209+00:00",
+    "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.json?%24where=borough%3D%27Manhattan%27+AND+aggregation_period_sec%3D900+AND+n_samples%3E%3D3+AND+median_tt_sec%3E0+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-10-23T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-23T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-10-30T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-30T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-06T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-06T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-13T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-13T05%3A00%3A00%27%29%29&%24select=count%28%2A%29+AS+n",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8a07cb2db023f78ea8b74ef5b93f64c545327ea9f3b9aa32a5efc0c1e0c68717"
+  },
+  {
+    "retrieval": 1,
+    "name": "selected",
+    "time_utc": "2026-11-28T13:27:24.635775+00:00",
+    "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+aggregation_period_sec%3D900+AND+n_samples%3E%3D3+AND+median_tt_sec%3E0+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-10-23T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-23T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-10-30T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-30T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-06T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-06T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-13T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-13T05%3A00%3A00%27%29%29&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=200000",
+    "status": 200,
+    "bytes": 10455719,
+    "sha256": "3cedbfba567d45a05f62f847a13fa134f9588d158a3eb4ddce33ef847e8dbf01"
+  },
+  {
+    "retrieval": 2,
+    "name": "count",
+    "time_utc": "2026-11-28T13:27:26.256730+00:00",
+    "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.json?%24where=borough%3D%27Manhattan%27+AND+aggregation_period_sec%3D900+AND+n_samples%3E%3D3+AND+median_tt_sec%3E0+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-10-23T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-23T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-10-30T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-30T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-06T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-06T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-13T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-13T05%3A00%3A00%27%29%29&%24select=count%28%2A%29+AS+n",
+    "status": 200,
+    "bytes": 16,
+    "sha256": "8a07cb2db023f78ea8b74ef5b93f64c545327ea9f3b9aa32a5efc0c1e0c68717"
+  },
+  {
+    "retrieval": 2,
+    "name": "selected",
+    "time_utc": "2026-11-28T13:27:45.666230+00:00",
+    "url": "https://data.cityofnewyork.us/resource/7ank-n7rd.csv?%24where=borough%3D%27Manhattan%27+AND+aggregation_period_sec%3D900+AND+n_samples%3E%3D3+AND+median_tt_sec%3E0+AND+%28%28median_calculation_timestamp+%3E%3D+%272024-10-23T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-23T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-10-30T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-10-30T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-06T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-06T05%3A00%3A00%27%29+OR+%28median_calculation_timestamp+%3E%3D+%272024-11-13T02%3A15%3A00%27+AND+median_calculation_timestamp+%3C+%272024-11-13T05%3A00%3A00%27%29%29&%24order=median_calculation_timestamp%2Csid%2Clink_name%2Cmedian_tt_sec%2Cn_samples&%24limit=200000",
+    "status": 200,
+    "bytes": 10455719,
+    "sha256": "3cedbfba567d45a05f62f847a13fa134f9588d158a3eb4ddce33ef847e8dbf01"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "input_sha256": "3f83fe09c9334918be51506c6978eaa25a5c6cb92f87fd956e3300a7322b3b47",
+  "method": "Equal weight to each of five held-out streets and two later dates. Each fold fits four different streets, using October 2 and 16 only. October 9 is unused.",
+  "scope": "Retrospective spatial and temporal transfer diagnostic for tagged-vehicle block times; no change to equilibrium route costs or official validation observations.",
+  "held_out_streets": 5,
+  "test_days": [
+    "2024-11-06",
+    "2024-11-13"
+  ],
+  "groups": 10,
+  "link_days": 43,
+  "unique_test_links": 24,
+  "minimum_group_size": 1,
+  "mae_base_s": 53.010010706969695,
+  "mae_corrected_s": 44.8243054425,
+  "improved_groups": 8,
+  "improved_links_days": 34,
+  "per_street": {
+    "23rd": {
+      "allowance_s": 16.6583609375,
+      "baseline_mae_s": 148.665707575,
+      "corrected_mae_s": 132.0073466375
+    },
+    "34th": {
+      "allowance_s": 25.0448346125,
+      "baseline_mae_s": 2.458273649999999,
+      "corrected_mae_s": 22.586560962500002
+    },
+    "42nd": {
+      "allowance_s": 16.6583609375,
+      "baseline_mae_s": 47.607084325,
+      "corrected_mae_s": 31.775733346875004
+    },
+    "49th": {
+      "allowance_s": 25.0448346125,
+      "baseline_mae_s": 31.098846416666667,
+      "corrected_mae_s": 12.652021090625
+    },
+    "57th": {
+      "allowance_s": 20.107397725,
+      "baseline_mae_s": 35.22014156818182,
+      "corrected_mae_s": 25.099865174999998
+    }
+  }
+}

@@ -1,0 +1,15 @@
+link_id,street,facility_type,disposition
+5528,RFK BRIDGE ENTRANCE EAST 124 ST | RFK BRIDGE PED AND BIKE PATH,ramp,manual inter-source review
+6489,PATH BUS TRML ENTRANCE W 40 ST,ramp,retain; PATH/bus-terminal motor facility name
+6490,PATH BUS TRML EXIT 10 AVENUE,ramp,retain; PATH/bus-terminal motor facility name
+7150,PATH BUS TRML ENTRANCE W 39 ST,ramp,retain; PATH/bus-terminal motor facility name
+7156,PATH BUS TRML ENTRANCE 10 AVE,ramp,retain; PATH/bus-terminal motor facility name
+7204,PATH BUS TRML EXIT WEST 40 ST,ramp,retain; PATH/bus-terminal motor facility name
+11209,PATH BUS TRML EXIT 10 AVENUE,ramp,retain; PATH/bus-terminal motor facility name
+31931,PATH BUS TRML ENTRANCE DYER AVE,ramp,retain; PATH/bus-terminal motor facility name
+36491,PATH BUS TRML ENTRANCE 10 AVE,ramp,retain; PATH/bus-terminal motor facility name
+40834,LINCOLN TUNNEL EN PATH BUS TML,ramp,retain; PATH/bus-terminal motor facility name
+46198,CENTRAL PARK BOW BRIDGE,bridge,manual inter-source review
+46199,CENTRAL PARK BOW BRIDGE,bridge,manual inter-source review
+48038,PEDESTRIAN OVERPASS,bridge,manual inter-source review
+48039,PEDESTRIAN OVERPASS,bridge,manual inter-source review

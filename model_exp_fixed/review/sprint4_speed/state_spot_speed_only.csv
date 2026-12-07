@@ -1,0 +1,5 @@
+station,direction,model_link,street,class_code,model_facility,nights,vehicles,point_median_bin_mph,point_p85_bin_mph,model_effective_free_kph
+041188,5,20566,MADISON AVENUE,14,street,3,96,0.0–20.0,20.1–25.0,40
+041192,1,3697,MORNINGSIDE AVENUE,17,street,3,99,20.1–25.0,25.1–30.0,40
+041192,5,3696,MORNINGSIDE AVENUE,17,street,3,85,20.1–25.0,25.1–30.0,40
+044069,7,998,DOWNING STREET,16,street,5,167,0.0–20.0,0.0–20.0,40

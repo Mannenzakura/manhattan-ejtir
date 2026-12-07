@@ -1,0 +1,8 @@
+way_id,tags,geometry
+5669552,"{""bicycle"":""yes"",""destination"":""Robert F. Kennedy Bridge;Bronx;Queens;Randalls lsland"",""destination:ref"":""I 278"",""foot"":""yes"",""hgv"":""local"",""highway"":""motorway_link"",""lanes"":""1"",""oneway"":""yes"",""tiger:cfcc"":""A63"",""tiger:county"":""New York, NY"",""tiger:reviewed"":""no"",""toll"":""yes"",""toll:bicycle"":""no""}","LINESTRING (-73.9340754 40.8020916, -73.9340485 40.8020855, -73.9340222 40.8020828, -73.9339927 40.8020828, -73.933959 40.802085, -73.9338978 40.8020934, -73.9338695 40.8021005, -73.9338263 40.8021141, -73.9337985 40.8021284, -73.9337706 40.8021471)"
+46593663,"{""highway"":""footway"",""surface"":""paved""}","LINESTRING (-73.9458041 40.8471586, -73.9456302 40.8471672, -73.9455902 40.8471515, -73.945566 40.8471252, -73.9455458 40.8470779, -73.9453959 40.8465131, -73.9453595 40.8464321, -73.9453167 40.8464122, -73.9452562 40.8464002)"
+46593664,"{""bridge"":""yes"",""highway"":""footway"",""surface"":""paved""}","LINESTRING (-73.9462328 40.847133, -73.9458041 40.8471586)"
+46593665,"{""highway"":""footway"",""surface"":""paved""}","LINESTRING (-73.9463433 40.8472438, -73.9462411 40.8472481)"
+160061996,"{""highway"":""steps"",""incline"":""up""}","LINESTRING (-73.9462411 40.8472481, -73.9462366 40.8471893, -73.9462328 40.847133)"
+306771373,"{""bridge"":""yes"",""covered"":""no"",""highway"":""footway"",""layer"":""1"",""lit"":""yes"",""name"":""Bow Bridge"",""stroller"":""yes"",""surface"":""wood"",""wheelchair"":""yes""}","LINESTRING (-73.9719075 40.7759305, -73.9716339 40.7755882)"
+849465541,"{""crossing"":""traffic_signals"",""footway"":""crossing"",""highway"":""footway""}","LINESTRING (-73.9339165 40.80203, -73.9338978 40.8020934, -73.9338798 40.8021535)"

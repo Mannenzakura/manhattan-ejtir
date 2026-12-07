@@ -1,0 +1,797 @@
+{
+  "id" : "7ank-n7rd",
+  "name" : "EZ Pass Readers 2024",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1790281665,
+  "description" : "E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets. The collected data was used to plan traffic calming and reorganizations of NYC streets. Projects like Midtown in Motion (MIM), a congestion management program served midtown Manhattan from 1st to 9th Avenue between 42nd to 57th Streets was conducted to make best adjustments for driver's needs.\nData ranges from Jan 1, 2024 to December 31, 2024.\nFor a full list of annual EZ Pass Readers datasets please follow <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=DOT+EZ+Pass+Readers&sortBy=relevance&page=1&pageSize=20\">this link</a>.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 15,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 42605033,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1791040927,
+  "publicationGroup" : 20636954,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1791346072,
+  "rowsUpdatedBy" : "8xiq-st2k",
+  "tableId" : 20636954,
+  "totalTimesRated" : 0,
+  "viewCount" : 124,
+  "viewLastModified" : 1793285759,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1793284259,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7832469,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1793284224,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1793284259,
+      "failureCount" : 0,
+      "startedAt" : 1793284259,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 647880640,
+    "name" : "sid",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sid",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 172563581,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "99097",
+      "null" : "0",
+      "top" : [ {
+        "item" : "13016",
+        "count" : "444744"
+      }, {
+        "item" : "5006",
+        "count" : "444744"
+      }, {
+        "item" : "3002",
+        "count" : "444744"
+      }, {
+        "item" : "12013",
+        "count" : "444744"
+      }, {
+        "item" : "4005",
+        "count" : "444744"
+      }, {
+        "item" : "8020",
+        "count" : "444744"
+      }, {
+        "item" : "8011",
+        "count" : "444744"
+      }, {
+        "item" : "15018",
+        "count" : "444744"
+      }, {
+        "item" : "16019",
+        "count" : "444744"
+      }, {
+        "item" : "2001",
+        "count" : "444743"
+      }, {
+        "item" : "2012",
+        "count" : "444743"
+      }, {
+        "item" : "1004",
+        "count" : "444743"
+      }, {
+        "item" : "5002",
+        "count" : "444743"
+      }, {
+        "item" : "6055",
+        "count" : "444743"
+      }, {
+        "item" : "3013",
+        "count" : "444743"
+      }, {
+        "item" : "11001",
+        "count" : "444743"
+      }, {
+        "item" : "4042",
+        "count" : "444743"
+      }, {
+        "item" : "20008",
+        "count" : "444742"
+      }, {
+        "item" : "19016",
+        "count" : "444742"
+      }, {
+        "item" : "19056",
+        "count" : "444742"
+      } ],
+      "smallest" : "100098",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880641,
+    "name" : "link_name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "link_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 172563582,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "Woodhaven Blvd - Southbound - Union Turnpike to Myrtle Ave",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3rd Avenue - Northbound - 49th St to 57th St",
+        "count" : "444744"
+      }, {
+        "item" : "3rd Avenue - Northbound - 42nd St to 49th St",
+        "count" : "444744"
+      }, {
+        "item" : "49th Street - Westbound - 5th Ave to 6th Ave",
+        "count" : "444744"
+      }, {
+        "item" : "34th Street - Eastbound - Madison Ave to 3rd Ave",
+        "count" : "444744"
+      }, {
+        "item" : "Madison Avenue - Northbound - 34th St to 42nd St",
+        "count" : "444744"
+      }, {
+        "item" : "57th Street - Eastbound - 5th Ave to Madison Ave",
+        "count" : "444744"
+      }, {
+        "item" : "Lexington Avenue - Southbound - 57th St to 49th St",
+        "count" : "444744"
+      }, {
+        "item" : "Madison Avenue - Northbound - 49th St to 57th St",
+        "count" : "444744"
+      }, {
+        "item" : "57th Street - Westbound - 5th Ave to 6th Ave",
+        "count" : "444744"
+      }, {
+        "item" : "57th Street - Eastbound - 3rd Ave to 2nd Ave",
+        "count" : "444743"
+      }, {
+        "item" : "Lexington Avenue - Southbound - 49th St to 42nd St",
+        "count" : "444743"
+      }, {
+        "item" : "42nd Street - Eastbound - Lexington Ave to 3rd Ave",
+        "count" : "444743"
+      }, {
+        "item" : "49th Street - Westbound - 3rd Ave to Lexington Ave",
+        "count" : "444743"
+      }, {
+        "item" : "49th Street - Westbound - Lexington Ave to Madison Ave",
+        "count" : "444743"
+      }, {
+        "item" : "57th Street - Westbound - Lexington Ave to Madison Ave",
+        "count" : "444743"
+      }, {
+        "item" : "42nd Street - Eastbound - Madison Ave to Lexington Ave",
+        "count" : "444743"
+      }, {
+        "item" : "42nd Street - Eastbound - 3rd Ave to 2nd Ave",
+        "count" : "444743"
+      }, {
+        "item" : "34th Street - Westbound - 3rd Ave to Madison Ave",
+        "count" : "444742"
+      }, {
+        "item" : "49th Street - Westbound - 6th Ave to 7th Ave",
+        "count" : "444742"
+      }, {
+        "item" : "49th Street - Westbound - 7th Ave to 8th Ave",
+        "count" : "444742"
+      } ],
+      "smallest" : "10th Avenue - Northbound - 14th St to 23rd St",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880642,
+    "name" : "borough",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "borough",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 172563583,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "Staten Island",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Manhattan",
+        "count" : "80052499"
+      }, {
+        "item" : "Queens",
+        "count" : "39581071"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "20457650"
+      }, {
+        "item" : "Staten Island",
+        "count" : "16010376"
+      } ],
+      "smallest" : "Brooklyn",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880643,
+    "name" : "polyline",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "polyline",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 172563584,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "_zxwFbtqaM~Q{G",
+      "null" : "0",
+      "top" : [ {
+        "item" : "apuwFxxpbMdCyHjCmIfC_I",
+        "count" : "444744"
+      }, {
+        "item" : "_pxwF~_obMoGdS",
+        "count" : "444744"
+      }, {
+        "item" : "opuwFnxpbM}JsGqJmG_G}D",
+        "count" : "444744"
+      }, {
+        "item" : "ukwwFfmobMk^{U",
+        "count" : "444744"
+      }, {
+        "item" : "ybxwF`bnbM??vRxMzJfG",
+        "count" : "444744"
+      }, {
+        "item" : "aoxwFr`obMtAkEp@uB",
+        "count" : "444744"
+      }, {
+        "item" : "}owwFhwobMoGdS",
+        "count" : "444744"
+      }, {
+        "item" : "icvwFhcobMgCyAoVgP",
+        "count" : "444744"
+      }, {
+        "item" : "a_wwFfonbMq^aV",
+        "count" : "444744"
+      }, {
+        "item" : "ecwwFdynbMlZhS",
+        "count" : "444743"
+      }, {
+        "item" : "agvwFxmobMfCeI",
+        "count" : "444743"
+      }, {
+        "item" : "gcxwFvanbM_CpHoCrI",
+        "count" : "444743"
+      }, {
+        "item" : "qovwFxapbMxCiJtBuG",
+        "count" : "444743"
+      }, {
+        "item" : "a_wwFfonbMcC|H",
+        "count" : "444743"
+      }, {
+        "item" : "ecwwFdynbMgC~HgC~H",
+        "count" : "444743"
+      }, {
+        "item" : "_~wwFhxmbMxD}L",
+        "count" : "444743"
+      }, {
+        "item" : "ybvwFrcobM|DaM",
+        "count" : "444743"
+      }, {
+        "item" : "eduwFzyobMeCbIgCbIgC`I",
+        "count" : "444742"
+      }, {
+        "item" : "mxwwFpkpbMoF|P",
+        "count" : "444742"
+      }, {
+        "item" : "ooxwFh`obMdC`B|BxAxB`BzB~A`CpAvFtD|BxA",
+        "count" : "444742"
+      } ],
+      "smallest" : "aauwFpysbMcj@m^",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880644,
+    "name" : "link_length_ft",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "link_length_ft",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 172563585,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "20229.18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "711.89",
+        "count" : "889476"
+      }, {
+        "item" : "910.15",
+        "count" : "889468"
+      }, {
+        "item" : "509.36",
+        "count" : "444744"
+      }, {
+        "item" : "1021.19",
+        "count" : "444744"
+      }, {
+        "item" : "2105.67",
+        "count" : "444744"
+      }, {
+        "item" : "2109.11",
+        "count" : "444744"
+      }, {
+        "item" : "1532.57",
+        "count" : "444744"
+      }, {
+        "item" : "2101.21",
+        "count" : "444744"
+      }, {
+        "item" : "2092.07",
+        "count" : "444744"
+      }, {
+        "item" : "1021.13",
+        "count" : "444744"
+      }, {
+        "item" : "1847.0",
+        "count" : "444744"
+      }, {
+        "item" : "1014.02",
+        "count" : "444743"
+      }, {
+        "item" : "703.44",
+        "count" : "444743"
+      }, {
+        "item" : "1021.15",
+        "count" : "444743"
+      }, {
+        "item" : "1836.18",
+        "count" : "444743"
+      }, {
+        "item" : "1013.97",
+        "count" : "444743"
+      }, {
+        "item" : "501.04",
+        "count" : "444743"
+      }, {
+        "item" : "514.26",
+        "count" : "444743"
+      }, {
+        "item" : "509.39",
+        "count" : "444742"
+      }, {
+        "item" : "885.4",
+        "count" : "444742"
+      } ],
+      "smallest" : "239.57",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880645,
+    "name" : "aggregation_period_sec",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "aggregation_period_sec",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 172563586,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "900",
+      "null" : "0",
+      "top" : [ {
+        "item" : "900",
+        "count" : "109697444"
+      }, {
+        "item" : "0",
+        "count" : "46404152"
+      } ],
+      "smallest" : "0",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880646,
+    "name" : "n_samples",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "n_samples",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 172563587,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "782",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "46404152"
+      }, {
+        "item" : "2",
+        "count" : "7453703"
+      }, {
+        "item" : "4",
+        "count" : "5205467"
+      }, {
+        "item" : "3",
+        "count" : "4888647"
+      }, {
+        "item" : "6",
+        "count" : "3932412"
+      }, {
+        "item" : "5",
+        "count" : "3847810"
+      }, {
+        "item" : "8",
+        "count" : "3237560"
+      }, {
+        "item" : "7",
+        "count" : "3198885"
+      }, {
+        "item" : "10",
+        "count" : "2786924"
+      }, {
+        "item" : "9",
+        "count" : "2776671"
+      }, {
+        "item" : "11",
+        "count" : "2451001"
+      }, {
+        "item" : "12",
+        "count" : "2433853"
+      }, {
+        "item" : "13",
+        "count" : "2177812"
+      }, {
+        "item" : "14",
+        "count" : "2153000"
+      }, {
+        "item" : "15",
+        "count" : "1954537"
+      }, {
+        "item" : "16",
+        "count" : "1926311"
+      }, {
+        "item" : "17",
+        "count" : "1765977"
+      }, {
+        "item" : "18",
+        "count" : "1744932"
+      }, {
+        "item" : "19",
+        "count" : "1620060"
+      }, {
+        "item" : "20",
+        "count" : "1600053"
+      } ],
+      "smallest" : "0",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880647,
+    "name" : "median_calculation_timestamp",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "median_calculation_timestamp",
+    "position" : 8,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 172563588,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "2024-12-31T23:59:07.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024-11-03T05:59:38.000",
+        "count" : "610"
+      }, {
+        "item" : "2024-01-01T00:03:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:18:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:05:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:06:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:08:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:09:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:10:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:11:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:12:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:13:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:15:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:16:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:17:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:04:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:19:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:20:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:22:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:23:59.000",
+        "count" : "351"
+      }, {
+        "item" : "2024-01-01T00:02:59.000",
+        "count" : "351"
+      } ],
+      "smallest" : "2024-01-01T00:01:59.000",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880648,
+    "name" : "median_tt_sec",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "median_tt_sec",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 172563589,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "3599.0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "46410620"
+      }, {
+        "item" : "66.0",
+        "count" : "549426"
+      }, {
+        "item" : "65.0",
+        "count" : "549023"
+      }, {
+        "item" : "67.0",
+        "count" : "547723"
+      }, {
+        "item" : "64.0",
+        "count" : "547313"
+      }, {
+        "item" : "68.0",
+        "count" : "546641"
+      }, {
+        "item" : "69.0",
+        "count" : "538712"
+      }, {
+        "item" : "63.0",
+        "count" : "536158"
+      }, {
+        "item" : "62.0",
+        "count" : "526118"
+      }, {
+        "item" : "70.0",
+        "count" : "517489"
+      }, {
+        "item" : "61.0",
+        "count" : "512855"
+      }, {
+        "item" : "71.0",
+        "count" : "497839"
+      }, {
+        "item" : "60.0",
+        "count" : "497018"
+      }, {
+        "item" : "72.0",
+        "count" : "493301"
+      }, {
+        "item" : "73.0",
+        "count" : "490133"
+      }, {
+        "item" : "74.0",
+        "count" : "484529"
+      }, {
+        "item" : "75.0",
+        "count" : "483050"
+      }, {
+        "item" : "76.0",
+        "count" : "478977"
+      }, {
+        "item" : "59.0",
+        "count" : "478370"
+      }, {
+        "item" : "77.0",
+        "count" : "466018"
+      } ],
+      "smallest" : "0.0",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  }, {
+    "id" : 647880649,
+    "name" : "median_speed_fps",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "median_speed_fps",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 172563590,
+    "cachedContents" : {
+      "non_null" : "156101596",
+      "largest" : "40396.02",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "46410620"
+      }, {
+        "item" : "27.18",
+        "count" : "82469"
+      }, {
+        "item" : "24.46",
+        "count" : "76904"
+      }, {
+        "item" : "16.34",
+        "count" : "74049"
+      }, {
+        "item" : "22.24",
+        "count" : "64902"
+      }, {
+        "item" : "13.44",
+        "count" : "64793"
+      }, {
+        "item" : "15.76",
+        "count" : "64751"
+      }, {
+        "item" : "14.38",
+        "count" : "64342"
+      }, {
+        "item" : "30.58",
+        "count" : "63316"
+      }, {
+        "item" : "20.02",
+        "count" : "63279"
+      }, {
+        "item" : "14.18",
+        "count" : "63199"
+      }, {
+        "item" : "13.62",
+        "count" : "62224"
+      }, {
+        "item" : "14.8",
+        "count" : "62041"
+      }, {
+        "item" : "32.44",
+        "count" : "59304"
+      }, {
+        "item" : "13.99",
+        "count" : "58973"
+      }, {
+        "item" : "9.66",
+        "count" : "58775"
+      }, {
+        "item" : "15.24",
+        "count" : "58689"
+      }, {
+        "item" : "9.8",
+        "count" : "58105"
+      }, {
+        "item" : "16.95",
+        "count" : "57971"
+      }, {
+        "item" : "18.77",
+        "count" : "57964"
+      } ],
+      "smallest" : "0.0",
+      "count" : "156101596",
+      "cardinality" : "156101596"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "EZ_Pass_Readers_2024_Data_Dictionary.xlsx",
+      "assetId" : "58a2e365-ad43-4006-9332-17e6d9cf9d39",
+      "name" : "EZ_Pass_Readers_2024_Data_Dictionary.xlsx"
+    } ],
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "DOT EZ Pass Readers"
+      },
+      "Update" : {
+        "Automation" : "Yes",
+        "Date Made Public" : "1/31/2023",
+        "Update Frequency" : "Historical data"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Transportation (DOT)"
+      }
+    },
+    "rowIdentifier" : 647880650,
+    "rowLabel" : "Speed of a Vehicle Traveled Between End Points",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "8xiq-st2k",
+    "displayName" : "DOTOpenData",
+    "screenName" : "DOTOpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "8xiq-st2k",
+    "displayName" : "DOTOpenData",
+    "screenName" : "DOTOpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "traffic", "speed", "midtown", "central business district", "cbd", "ez pass" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "nysdot_static_2025_inventory",
+  "roads": {
+    "considered": 10011,
+    "default": 9305,
+    "matched": 706,
+    "unique_fid": 118,
+    "candidate_geometries": 150
+  },
+  "all_comparison": {
+    "links": 120,
+    "roads": 23,
+    "road_names": 19,
+    "external_class_cells": 3,
+    "downtown_los_e_NMAE": 0.14874326750448832,
+    "urban_los_e_NMAE": 0.20005736169925598
+  },
+  "single_lane": {
+    "links": 113,
+    "roads": 21,
+    "road_names": 17,
+    "external_class_cells": 2,
+    "downtown_los_e_NMAE": 0.14882516617715258,
+    "urban_los_e_NMAE": 0.20379575237234523
+  },
+  "pedestrian_signals": 18,
+  "speed_matched": 25,
+  "speed_studied": 33,
+  "old_live_layer_present": false
+}

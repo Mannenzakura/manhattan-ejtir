@@ -1,0 +1,20 @@
+{
+  "all": {
+    "n": 26,
+    "rho": 0.4992221321018298,
+    "model_mass_share": 0.0005469160804215864,
+    "model_zeros": 12
+  },
+  "published_coordinate": {
+    "n": 24,
+    "rho": 0.5324994329241634,
+    "model_mass_share": 0.0005469160804215864,
+    "model_zeros": 10
+  },
+  "published_offset": {
+    "n": 2,
+    "rho": null,
+    "model_mass_share": 0.0,
+    "model_zeros": 2
+  }
+}
